@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#071923">
+  <meta name="theme-color" content="#071B43">
   <meta name="description" content="Free thread graphics, portrait overlays, prompt fragments, and roleplay tools for the Salt Glass Horizon shared fantasy world.">
   <meta property="og:title" content="Salt Glass Horizon Creator Kit">
   <meta property="og:description" content="Assets and tools for stories written at the edge of a glass-bright sea.">
@@ -11,6 +11,9 @@
   <meta property="og:image" content="assets/site/og-card.svg">
   <title>Salt Glass Horizon Creator Kit</title>
   <link rel="icon" href="assets/site/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
@@ -28,10 +31,11 @@
         <span></span><span></span><span></span><span class="sr-only">Toggle navigation</span>
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Primary navigation" data-nav>
+        <a href="wiki.html">World archive</a>
+        <a href="reference.html">Reference gallery</a>
         <a href="#assets">Assets</a>
+        <a href="#templates">Templates</a>
         <a href="#thread-kit">Thread kit</a>
-        <a href="#prompts">Image prompts</a>
-        <a href="#use">How to use</a>
         <a class="nav-cta" href="https://www.reddit.com/r/SaltGlassHorizon/" target="_blank" rel="noreferrer">Visit the world <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
@@ -40,7 +44,7 @@
       <section class="hero" id="top" aria-labelledby="hero-title">
         <div class="hero-stars" aria-hidden="true"></div>
         <div class="hero-copy">
-          <p class="eyebrow"><span></span> A shared world on the brink of war</p>
+          <p class="eyebrow"><span></span> Beyond the horizon, a thousand stories await</p>
           <h1 id="hero-title">Make something that<br><em>leaves a mark.</em></h1>
           <p class="hero-lede">Thread graphics, character frames, worldbuilding cards, and practical tools for stories written where salt holds magic and the horizon is made of glass.</p>
           <div class="hero-actions">
@@ -48,7 +52,7 @@
             <a class="button button-ghost" href="#thread-kit">Build an RP thread</a>
           </div>
           <dl class="hero-stats" aria-label="Creator kit summary">
-            <div><dt data-asset-count>20</dt><dd>archive assets</dd></div>
+            <div><dt data-asset-count>21</dt><dd>archive assets</dd></div>
             <div><dt>4</dt><dd>prompt recipes</dd></div>
             <div><dt>∞</dt><dd>stories to tell</dd></div>
           </dl>
@@ -100,6 +104,42 @@
           <p>Try another search or clear the active filter.</p>
           <button class="text-button" type="button" data-clear-filters>Clear filters</button>
         </div>
+      </section>
+
+      <section class="section template-section" id="templates" aria-labelledby="templates-title">
+        <div class="section-heading template-heading">
+          <div>
+            <p class="eyebrow"><span></span> Ready-made foundations</p>
+            <h2 id="templates-title">Templates</h2>
+          </div>
+          <p>Reusable layouts built to the official 3:4 character-sheet format, with fine gold borders, generous spacing, and room for each denizen to remain unmistakably their own.</p>
+        </div>
+        <article class="template-showcase">
+          <div class="template-visual">
+            <span class="template-ratio">3:4 portrait format</span>
+            <img src="assets/templates/character-introduction-template.webp" alt="Salt Glass Horizon Character Introduction Template" loading="lazy">
+          </div>
+          <div class="template-copy">
+            <p class="asset-category">Character introductions</p>
+            <h3>Character Introduction Template</h3>
+            <p>A finished SGH layout for introducing a new character with a portrait, name, title or role, signature line, origin, occupation, kin, and pronouns.</p>
+            <dl>
+              <div><dt>Original size</dt><dd>1086 × 1448 PNG</dd></div>
+              <div><dt>Best for</dt><dd>Character Introduction posts</dd></div>
+              <div><dt>Editing</dt><dd>Canva, Photoshop, Photopea, or any layered image workflow</dd></div>
+            </dl>
+            <ol>
+              <li><span>01</span>Place your portrait inside the left frame.</li>
+              <li><span>02</span>Replace the example headings and profile details.</li>
+              <li><span>03</span>Export and post with Character Introduction flair.</li>
+            </ol>
+            <div class="template-actions">
+              <a class="button button-primary" href="assets/templates/character-introduction-template.png" download>Download full-resolution PNG</a>
+              <button class="button template-secondary" type="button" data-copy-template-link>Copy image link</button>
+              <button class="button template-secondary" type="button" data-copy-template-markdown>Copy Reddit Markdown</button>
+            </div>
+          </div>
+        </article>
       </section>
 
       <section class="section thread-section" id="thread-kit" aria-labelledby="thread-title">
@@ -171,7 +211,7 @@
 
     <footer class="site-footer">
       <div class="footer-brand"><span class="brand-mark small" aria-hidden="true">◇</span><div><strong>Salt Glass Horizon</strong><p>A shared fantasy roleplay world. The next chapter is yours to write.</p></div></div>
-      <div class="footer-links"><a href="https://www.reddit.com/r/SaltGlassHorizon/">Reddit</a><a href="https://github.com/FelixGeekFox/salt-glass-horizon">GitHub</a><a href="#top">Back to top ↑</a></div>
+      <div class="footer-links"><a href="wiki.html">World Archive</a><a href="reference.html">References</a><a href="https://www.reddit.com/r/SaltGlassHorizon/">Reddit</a><a href="https://github.com/FelixGeekFox/salt-glass-horizon">GitHub</a><a href="#top">Back to top ↑</a></div>
       <p class="footer-fineprint">Made for the denizens of the horizon. Site assets are community resources; individual credits and usage notes apply.</p>
     </footer>
   </div>

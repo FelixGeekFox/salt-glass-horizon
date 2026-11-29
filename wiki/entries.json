@@ -1,0 +1,444 @@
+{
+  "updated": "2026-11-29",
+  "entries": [
+    {
+      "id": "world-overview",
+      "title": "Salt Glass Horizon",
+      "category": "World Guide",
+      "status": "Confirmed",
+      "kicker": "World premise",
+      "summary": "A shared fantasy roleplay world on the brink of war, where salt glass holds magic and the next chapter belongs to its writers.",
+      "image": "assets/site/og-card.svg",
+      "imageAlt": "Salt-glass crystal rising above a moonlit fantasy horizon",
+      "facts": [
+        { "label": "Format", "value": "Shared fantasy roleplay world" },
+        { "label": "Present tension", "value": "On the brink of war" },
+        { "label": "Central magic", "value": "Salt glass" },
+        { "label": "Story principle", "value": "Bring an original character and help write what happens next" }
+      ],
+      "sections": [
+        {
+          "title": "The confirmed premise",
+          "paragraphs": [
+            "Salt Glass Horizon is a collaborative setting rather than a finished novel with every answer already fixed. Salt glass holds magic, and most of it lies in Irdain. Two princes seek peace while the world stands on the brink of war.",
+            "Writers enter through original characters, personal stories, art, lore, and roleplay. The setting is designed to grow through shared authorship without allowing one contribution to overwrite everyone else's world."
+          ]
+        },
+        {
+          "title": "What remains open",
+          "paragraphs": [
+            "The cause of the looming war, the identities and nations of the peace-seeking princes, the older history of the world, and the exact rules of salt-glass magic have not yet been formally documented. Their absence here is deliberate, not an invitation to quietly treat guesses as canon."
+          ]
+        }
+      ],
+      "related": ["shared-canon", "visual-identity", "present-crisis", "salt-glass", "irdain"]
+    },
+    {
+      "id": "visual-identity",
+      "title": "Visual Identity",
+      "category": "World Guide",
+      "status": "Confirmed",
+      "kicker": "Brand guide v1.0",
+      "summary": "Cinematic illustrated fantasy, luminous coastal magic, and a palette that connects warm Ardessa, submerged Irdain, and glacial Ternovya.",
+      "image": "assets/site/brand-banner.webp",
+      "imageAlt": "Salt Glass Horizon wordmark above warm coastal and glacial mountain realms",
+      "imageNote": "Official visual-identity banner from the Salt Glass Horizon brand guide.",
+      "facts": [
+        { "label": "Display type", "value": "Cinzel" },
+        { "label": "Editorial type", "value": "Cormorant Garamond" },
+        { "label": "Body type", "value": "Inter or Lora" },
+        { "label": "Core motifs", "value": "Compass star, horizon arc, tidal flourishes, faceted crystal" }
+      ],
+      "sections": [
+        {
+          "title": "Palette",
+          "paragraphs": [
+            "The official palette is Midnight #071B43, Royal Blue #092E83, Glacial Blue #77B9F0, Saltglass #35D6F1, Aurora #7861CF, Starlight #F2CC81, and Pearl #FFF3DA. Fine gold borders and generous spacing keep the identity luminous rather than crowded."
+          ]
+        },
+        {
+          "title": "Art direction",
+          "paragraphs": [
+            "Salt Glass Horizon uses cinematic fantasy with clean anime-inspired illustration, smooth textures, and luminous lighting. Coastal stone cities, snowy peaks, auroras, and submerged crystals create a shared visual language.",
+            "Regional expression remains distinct: Ardessa uses warm stone, greenery, and lantern gold; Irdain uses deep ocean and luminous cyan; Ternovya uses glacial blue, steel, and warm metal."
+          ]
+        },
+        {
+          "title": "Voice and applications",
+          "paragraphs": [
+            "The brand voice is warm, curious, immersive, and inclusive: poetic for lore, clear for rules and announcements, and always protective of collaboration, consent, and character autonomy. No single kingdom or character defines the world.",
+            "Lore and character sheets favour 3:4 portrait format, landscapes use 16:9, and icons use 1:1."
+          ]
+        }
+      ],
+      "related": ["world-overview", "shared-canon", "ardessa", "irdain", "ternovya"]
+    },
+    {
+      "id": "shared-canon",
+      "title": "Shared Canon & Collaboration",
+      "category": "World Guide",
+      "status": "Confirmed",
+      "kicker": "How the world grows",
+      "summary": "Personal stories are freeform within established lore; changes to the foundations of the shared world need moderator approval.",
+      "facts": [
+        { "label": "Personal stories", "value": "Freeform within established lore" },
+        { "label": "Major canon", "value": "Ask moderators first" },
+        { "label": "Official thread types", "value": "Open RP and Closed RP" }
+      ],
+      "sections": [
+        {
+          "title": "Protected shared canon",
+          "paragraphs": [
+            "Ask the moderators before changing rulers, wars, geography, factions, major historical events, or the nature and rules of salt-glass magic. These foundations belong to the whole community and should be expanded collaboratively.",
+            "Original characters and personal stories have room to move inside that framework. Clear thread labels, consent, and space for other writers to choose their own outcomes remain part of the setting's creative structure."
+          ]
+        },
+        {
+          "title": "Archive status labels",
+          "paragraphs": [
+            "Confirmed entries come from the public premise or live rules. Official Event entries were approved for community use. Visual Reference entries document names or designs visible in Felix's project artwork without inventing biographies around them. Open Canon entries reserve a place for material that still needs to be written."
+          ]
+        }
+      ],
+      "related": ["world-overview", "present-crisis", "salt-glass"]
+    },
+    {
+      "id": "present-crisis",
+      "title": "The Present Crisis",
+      "category": "History",
+      "status": "Confirmed",
+      "kicker": "Current era",
+      "summary": "The story opens with the world on the brink of war and two princes trying to make peace before that threshold is crossed.",
+      "facts": [
+        { "label": "Era", "value": "The story's present" },
+        { "label": "Political state", "value": "On the brink of war" },
+        { "label": "Known peace effort", "value": "Two princes seek peace" },
+        { "label": "Cause of conflict", "value": "Not yet documented" }
+      ],
+      "sections": [
+        {
+          "title": "What is known",
+          "paragraphs": [
+            "War has not been described as inevitable, but it is close enough to shape the opening premise of the world. Two princes are actively associated with the hope of peace.",
+            "No approved account yet names the opposing powers, identifies the princes, explains the dispute, or establishes whether salt glass caused the crisis. Those questions remain available for deliberate canon development."
+          ]
+        },
+        {
+          "title": "Earlier history",
+          "paragraphs": [
+            "The archive does not yet contain an official chronology for earlier kingdoms, rulers, wars, treaties, migrations, or discoveries. Future history entries should cite an approved lore post or moderator-confirmed source."
+          ]
+        }
+      ],
+      "related": ["world-overview", "shared-canon", "salt-glass"]
+    },
+    {
+      "id": "salt-glass",
+      "title": "Salt Glass",
+      "category": "Magic",
+      "status": "Confirmed",
+      "kicker": "Central magical material",
+      "summary": "Salt glass holds magic. Most of it lies in Irdain. Its deeper properties remain protected shared canon.",
+      "image": "assets/locations/irdain/salt-glass-seam-in-deep-rock.webp",
+      "imageAlt": "A luminous seam of crystalline salt glass running through deep rock",
+      "imageNote": "Visual reference for a deep-rock salt-glass seam.",
+      "facts": [
+        { "label": "Confirmed property", "value": "Holds magic" },
+        { "label": "Primary known location", "value": "Most lies in Irdain" },
+        { "label": "Rules and limitations", "value": "Open canon; moderator approval required" }
+      ],
+      "sections": [
+        {
+          "title": "Confirmed knowledge",
+          "paragraphs": [
+            "Salt glass is the central magical material named by the setting. The public premise confirms that it holds magic and that most of it lies in Irdain."
+          ]
+        },
+        {
+          "title": "Questions still unanswered",
+          "paragraphs": [
+            "The archive does not yet define how salt glass forms, how magic is stored or released, what using it costs, who controls it, or what limitations it obeys. These are not accidental omissions. The live rules protect the nature and rules of salt-glass magic as major shared canon."
+          ]
+        }
+      ],
+      "related": ["irdain", "world-overview", "shared-canon"]
+    },
+    {
+      "id": "ardessa",
+      "title": "Ardessa",
+      "category": "Places",
+      "status": "Visual Reference",
+      "kicker": "Region archive",
+      "summary": "A named region represented by palace, forest, garden, and coastal visual references; its formal lore is still being written.",
+      "image": "assets/locations/ardessa/ardessas-palace-at-the-confluence.webp",
+      "imageAlt": "Ardessa's palace rising where waterways meet",
+      "imageNote": "Visual reference: Ardessa's Palace at the Confluence.",
+      "facts": [
+        { "label": "Named sites", "value": "Palace at the Confluence, Rose Arch Garden, Oak Well Clearing, Outer Forest" },
+        { "label": "Associated place", "value": "Vessara" },
+        { "label": "Visual direction", "value": "Warm stone, greenery, lantern gold" },
+        { "label": "History and government", "value": "Awaiting canon" }
+      ],
+      "sections": [
+        {
+          "title": "Reference archive",
+          "paragraphs": [
+            "Felix's approved project library contains visual references labelled for Ardessa's Palace at the Confluence, Rose Arch Garden, Oak Well Clearing, and Outer Forest. Vessara's market, harbour, and tidal beach are filed with the Ardessa collection.",
+            "These labels establish names and visual direction. They do not yet establish Ardessa's borders, rulers, political structure, founding history, climate, or relationship to the present conflict."
+          ]
+        }
+      ],
+      "related": ["vessara", "clover", "reference-gallery"]
+    },
+    {
+      "id": "vessara",
+      "title": "Vessara",
+      "category": "Places",
+      "status": "Visual Reference",
+      "kicker": "Ardessa collection",
+      "summary": "A named coastal place represented by a working harbour, sunlit market square, and tidal beach at blue hour.",
+      "image": "assets/locations/ardessa/vessaras-working-harbour-at-golden-hour.webp",
+      "imageAlt": "Vessara's working harbour in warm golden light",
+      "imageNote": "Visual reference: Vessara's Working Harbour at Golden Hour.",
+      "facts": [
+        { "label": "Named references", "value": "Market Square, Tidal Beach, Working Harbour" },
+        { "label": "Archive grouping", "value": "Ardessa" },
+        { "label": "Formal history", "value": "Awaiting canon" }
+      ],
+      "sections": [
+        {
+          "title": "What the archive confirms",
+          "paragraphs": [
+            "Vessara appears by name across three background references: a sunlit market square, a tidal beach at blue hour, and a working harbour at golden hour. The files are part of Felix's Ardessa asset collection.",
+            "No approved text yet defines whether Vessara is a city, town, province, capital, or independent port. The wiki preserves the visual vocabulary without promoting an inference into history."
+          ]
+        }
+      ],
+      "related": ["ardessa", "reference-gallery"]
+    },
+    {
+      "id": "irdain",
+      "title": "Irdain",
+      "category": "Places",
+      "status": "Confirmed",
+      "kicker": "Region of salt glass",
+      "summary": "Most of the world's salt glass lies in Irdain, whose visual archive reaches from deep-rock seams to underwater homes and moonpool arrivals.",
+      "image": "assets/locations/irdain/irdains-underwater-salt-glass-archive.webp",
+      "imageAlt": "An underwater archive built around luminous salt glass",
+      "imageNote": "Visual reference: Irdain's Underwater Salt Glass Archive.",
+      "facts": [
+        { "label": "Confirmed significance", "value": "Most salt glass lies here" },
+        { "label": "Visual labels", "value": "Underwater archive, homes, split-stone settlement, deep-rock seam, moonpool" },
+        { "label": "Visual direction", "value": "Deep ocean, luminous cyan" },
+        { "label": "Political history", "value": "Awaiting canon" }
+      ],
+      "sections": [
+        {
+          "title": "Confirmed knowledge",
+          "paragraphs": [
+            "The public world premise names Irdain as the place where most salt glass lies. That fact gives the region clear magical significance without yet defining its government, peoples, borders, or place in the approaching war."
+          ]
+        },
+        {
+          "title": "Reference archive",
+          "paragraphs": [
+            "Felix's visual library names an underwater salt-glass archive, Irdaini underwater home terraces, a split-stone settlement, a salt-glass seam in deep rock, and arrival at the Stillwater moonpool. These are reference labels, not a complete geographic or historical account."
+          ]
+        }
+      ],
+      "related": ["salt-glass", "world-overview", "reference-gallery"]
+    },
+    {
+      "id": "ternovya",
+      "title": "Ternovya",
+      "category": "Places",
+      "status": "Open Canon",
+      "kicker": "Region awaiting lore",
+      "summary": "Ternovya has a place in the world archive, but its geography, people, government, and history have not yet been formally documented.",
+      "facts": [
+        { "label": "Confirmed association", "value": "Briar Ternov is labelled Heir of Ternovya in visual reference art" },
+        { "label": "Visual direction", "value": "Glacial blue, steel, warm metal" },
+        { "label": "Background references", "value": "None filed yet" },
+        { "label": "Region lore", "value": "Awaiting canon" }
+      ],
+      "sections": [
+        {
+          "title": "Archive status",
+          "paragraphs": [
+            "Ternovya is a confirmed region heading requested by Felix for the reference archive. A character design sheet labels Briar Ternov as Heir of Ternovya.",
+            "No approved material currently defines Ternovya's landscape, capital, rulers, customs, factions, history, or part in the political crisis. Its reference gallery is intentionally empty until real material is supplied."
+          ]
+        }
+      ],
+      "related": ["briar", "reference-gallery", "shared-canon"]
+    },
+    {
+      "id": "clover",
+      "title": "Prince Clover of Ardessa",
+      "category": "Characters",
+      "status": "Visual Reference",
+      "kicker": "Character design archive",
+      "summary": "A named prince of Ardessa with an established illustrated design language; biography and role in the wider conflict remain open.",
+      "facts": [
+        { "label": "Name shown", "value": "Prince Clover" },
+        { "label": "Title shown", "value": "Prince of Ardessa" },
+        { "label": "Design collection", "value": "Court & Ceremony" },
+        { "label": "Biography and relationships", "value": "Awaiting canon" }
+      ],
+      "sections": [
+        {
+          "title": "Confirmed visual material",
+          "paragraphs": [
+            "Felix's project archive contains a Prince Clover of Ardessa design sheet with court and ceremonial outfits labelled North Star Regalia, Azure Courtwear, Starlit Mantle, Clover Ceremony, Violet Courtwear, and Royal Uniform.",
+            "The archive does not yet contain an approved biography, personality profile, pronouns, age, relationships, succession details, or confirmed role in the peace effort."
+          ]
+        }
+      ],
+      "related": ["ardessa", "briar", "present-crisis"]
+    },
+    {
+      "id": "briar",
+      "title": "Briar Ternov",
+      "category": "Characters",
+      "status": "Visual Reference",
+      "kicker": "Character design archive",
+      "summary": "A named heir of Ternovya with established winter and travel designs; personal history and political role remain open.",
+      "facts": [
+        { "label": "Name shown", "value": "Briar Ternov" },
+        { "label": "Title shown", "value": "Heir of Ternovya" },
+        { "label": "Design references", "value": "Ternovyan winter coat and travel outfit" },
+        { "label": "Biography and relationships", "value": "Awaiting canon" }
+      ],
+      "sections": [
+        {
+          "title": "Confirmed visual material",
+          "paragraphs": [
+            "Felix's project archive contains character sheets naming Briar Ternov and labelling Briar as Heir of Ternovya. The available visual references establish a dark red, black, gold, and fur-trimmed winter design alongside a separate travel outfit.",
+            "No approved text profile yet establishes Briar's personality, pronouns, age, family history, political goals, relationships, or place in the approaching conflict."
+          ]
+        }
+      ],
+      "related": ["ternovya", "clover", "present-crisis"]
+    },
+    {
+      "id": "claude",
+      "title": "Claude",
+      "category": "Characters",
+      "status": "Visual Reference",
+      "kicker": "Character design archive",
+      "summary": "A named magitech programmer associated with an imperial government; the empire and personal biography remain undefined.",
+      "facts": [
+        { "label": "Name shown", "value": "Claude" },
+        { "label": "Role shown", "value": "Imperial Government Magitech Programmer" },
+        { "label": "Nation or empire", "value": "Not yet documented" },
+        { "label": "Biography", "value": "Awaiting canon" }
+      ],
+      "sections": [
+        {
+          "title": "Confirmed visual material",
+          "paragraphs": [
+            "Felix's character archive includes a design sheet naming Claude and assigning the role Imperial Government Magitech Programmer. The sheet establishes a dark formal coat, glasses, a blue-lit device, notebooks, and technical diagrams as visual motifs.",
+            "The name of the imperial government, Claude's duties, history, loyalties, pronouns, and relationships have not yet been formally documented."
+          ]
+        }
+      ],
+      "related": ["shared-canon", "present-crisis"]
+    },
+    {
+      "id": "saltstar-feast",
+      "title": "The Saltstar Feast",
+      "category": "Culture & Events",
+      "status": "Official Event",
+      "kicker": "Saltstar season",
+      "summary": "A winter celebration shaped by glowing salt-glass stars, safe roads, shared tables, handmade gifts, remembrance, and offers of temporary peace.",
+      "image": "assets/starter/saltstar-sigil.svg",
+      "imageAlt": "A luminous crystalline Saltstar sigil",
+      "facts": [
+        { "label": "Season", "value": "Winter / Saltstar season" },
+        { "label": "Approved programme", "value": "Two community events" },
+        { "label": "Core imagery", "value": "Salt-glass stars, safe roads, shared tables, gifts, remembrance, peace" }
+      ],
+      "sections": [
+        {
+          "title": "Approved festival material",
+          "paragraphs": [
+            "The Saltstar Feast was selected as Salt Glass Horizon's Christmas-like winter celebration. Its approved imagery centres warmth, handmade gifts, remembrance, shared meals, safer roads, and temporary offers of peace beneath glowing salt-glass stars.",
+            "The official community programme was intentionally reduced to two events: The Market of Small Wonders and The Saltstar Feast & Glassmask Ball. Earlier draft activities were cancelled and are not part of the archive."
+          ]
+        }
+      ],
+      "related": ["market-small-wonders", "glassmask-ball", "salt-glass"]
+    },
+    {
+      "id": "market-small-wonders",
+      "title": "The Market of Small Wonders",
+      "category": "Culture & Events",
+      "status": "Official Event",
+      "kicker": "Saltstar season event",
+      "summary": "At the start of Saltstar season, markets across Irdain set aside grand wares for small, personal things whose worth lies in knowing the recipient.",
+      "facts": [
+        { "label": "Community event date", "value": "6 December 2026 · 7:00 PM AEDT" },
+        { "label": "Setting", "value": "Markets across Irdain" },
+        { "label": "Measure of worth", "value": "How well a gift knows its recipient" }
+      ],
+      "sections": [
+        {
+          "title": "Event premise",
+          "paragraphs": [
+            "At the start of Saltstar season, markets across Irdain set aside grand wares for small, personal things. Approved examples include handmade charms, remembered recipes, repaired gloves, pressed flowers, and folded secrets.",
+            "A gift's worth is measured not by size or price, but by how well it knows the person receiving it."
+          ]
+        }
+      ],
+      "related": ["saltstar-feast", "irdain", "glassmask-ball"]
+    },
+    {
+      "id": "glassmask-ball",
+      "title": "The Saltstar Feast & Glassmask Ball",
+      "category": "Culture & Events",
+      "status": "Official Event",
+      "kicker": "Saltstar finale",
+      "summary": "A consent-conscious open roleplay finale of masks, dancing, gifts, toasts, apologies, and the possibility of peace.",
+      "image": "assets/starter/glassmask-frame.svg",
+      "imageAlt": "An ornate transparent glassmask portrait frame",
+      "facts": [
+        { "label": "Community event date", "value": "25 December 2026 · 10:00 AM AEDT" },
+        { "label": "Format", "value": "Consent-conscious Open RP" },
+        { "label": "Approved themes", "value": "Masks, dancing, gifts, toasts, apologies" }
+      ],
+      "sections": [
+        {
+          "title": "Event premise",
+          "paragraphs": [
+            "The Saltstar finale invites characters into a Glassmask Ball shaped by masks, dancing, gift exchanges, toasts, apologies, and offers of reconciliation.",
+            "Participation remains consent-conscious. Writers choose what their characters accept, reveal, forgive, refuse, or leave unresolved; festive framing never overrides another character's agency."
+          ]
+        }
+      ],
+      "related": ["saltstar-feast", "market-small-wonders", "shared-canon"]
+    },
+    {
+      "id": "reference-gallery",
+      "title": "Background & Reference Gallery",
+      "category": "World Guide",
+      "status": "Visual Reference",
+      "kicker": "External archive page",
+      "summary": "A dedicated visual index of confirmed background and location artwork grouped under Ardessa, Irdain, and Ternovya.",
+      "facts": [
+        { "label": "Ardessa", "value": "Seven background references" },
+        { "label": "Irdain", "value": "Five background references" },
+        { "label": "Ternovya", "value": "Section reserved; no backgrounds filed yet" }
+      ],
+      "sections": [
+        {
+          "title": "Using visual references",
+          "paragraphs": [
+            "The Reference Gallery keeps background and location artwork separate from thread graphics, character sheets, and prompt tools. Each image can be opened at full size, downloaded, or copied into a Reddit post with a stable hosted URL.",
+            "Visual-reference labels confirm names and art direction. Unless a matching lore entry says otherwise, scenery visible in an image should not be treated as a complete statement of geography, history, or government."
+          ]
+        }
+      ],
+      "related": ["ardessa", "irdain", "ternovya"]
+    }
+  ]
+}

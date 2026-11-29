@@ -8,12 +8,23 @@ A public library of thread graphics, portrait overlays, prompt fragments, and ro
 
 ## What is included
 
-- A filterable, searchable asset gallery
+- A filterable, searchable asset gallery with 21 initial resources
+- A searchable World Archive for lore, history, magic, places, culture, and text-only character profiles
+- A dedicated background/reference gallery grouped under Ardessa, Irdain, and Ternovya
+- A Templates section with the full-resolution Character Introduction Template
 - Direct-link and Reddit Markdown copy tools
 - Downloadable, editable SVG starter assets
 - A live roleplay-thread Markdown builder
 - Modular image-generation prompt fragments
 - Responsive, dependency-free static hosting through GitHub Pages
+
+## Site map
+
+- [`index.html`](index.html) — Creator Kit, asset archive, templates, thread builder, and image prompts
+- [`wiki.html`](wiki.html) — World Archive with canon-status labels and hash-linked entries
+- [`reference.html`](reference.html) — Background and location art grouped by region
+
+The World Archive deliberately distinguishes **Confirmed**, **Official Event**, **Visual Reference**, and **Open Canon** material. An unfinished biography or history remains visibly unfinished instead of being padded with inference.
 
 ## Adding an asset
 
@@ -38,6 +49,19 @@ Each manifest entry supports:
   "credit": "Creator name"
 }
 ```
+
+## Adding a wiki entry
+
+Add an entry to [`wiki/entries.json`](wiki/entries.json). Every entry records its category and canon status alongside facts, sections, and related links. Character art should not be added unless it has been explicitly approved for publication.
+
+## Brand standards
+
+The site follows Salt Glass Horizon visual identity v1.0:
+
+- **Palette:** Midnight `#071B43`, Royal Blue `#092E83`, Glacial Blue `#77B9F0`, Saltglass `#35D6F1`, Aurora `#7861CF`, Starlight `#F2CC81`, and Pearl `#FFF3DA`
+- **Typography:** Cinzel for display, Cormorant Garamond for editorial text, and Inter for body copy
+- **Regional expression:** Ardessa uses warm stone, greenery, and lantern gold; Irdain uses deep ocean and luminous cyan; Ternovya uses glacial blue, steel, and warm metal
+- **Voice:** warm, curious, immersive, inclusive, collaborative, and protective of character autonomy
 
 ## Usage and credit
 
