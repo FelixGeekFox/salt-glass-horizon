@@ -7,31 +7,32 @@
       "category": "World Guide",
       "status": "Confirmed",
       "kicker": "World premise",
-      "summary": "A shared fantasy roleplay world on the brink of war, where salt glass holds magic and the next chapter belongs to its writers.",
+      "summary": "A shared fantasy roleplay world on the brink of war, where saltglass holds magic and no single storyline defines the whole setting.",
       "image": "assets/site/og-card.svg",
       "imageAlt": "Salt-glass crystal rising above a moonlit fantasy horizon",
       "facts": [
         { "label": "Format", "value": "Shared fantasy roleplay world" },
         { "label": "Present tension", "value": "On the brink of war" },
-        { "label": "Central magic", "value": "Salt glass" },
+        { "label": "Central magic", "value": "Saltglass" },
+        { "label": "Central storyline", "value": "Bloom and Thorn is one story within the wider world" },
         { "label": "Story principle", "value": "Bring an original character and help write what happens next" }
       ],
       "sections": [
         {
           "title": "The confirmed premise",
           "paragraphs": [
-            "Salt Glass Horizon is a collaborative setting rather than a finished novel with every answer already fixed. Salt glass holds magic, and most of it lies in Irdain. Two princes seek peace while the world stands on the brink of war.",
+            "Salt Glass Horizon is a collaborative setting rather than a finished novel with every answer already fixed. Saltglass holds magic, and most of it lies in Irdain. Prince Clover Ardessa and Prince Briar Ternov are connected to a hope for peace while the world stands on the brink of war.",
             "Writers enter through original characters, personal stories, art, lore, and roleplay. The setting is designed to grow through shared authorship without allowing one contribution to overwrite everyone else's world."
           ]
         },
         {
           "title": "What remains open",
           "paragraphs": [
-            "The cause of the looming war, the identities and nations of the peace-seeking princes, the older history of the world, and the exact rules of salt-glass magic have not yet been formally documented. Their absence here is deliberate, not an invitation to quietly treat guesses as canon."
+            "The cause of the looming war, the older history of the world, and the exact rules of saltglass magic have not yet been formally documented. Their absence here is deliberate, not an invitation to quietly treat guesses as canon."
           ]
         }
       ],
-      "related": ["shared-canon", "visual-identity", "present-crisis", "salt-glass", "irdain"]
+      "related": ["shared-canon", "visual-identity", "present-crisis", "bloom-and-thorn", "salt-glass", "irdain"]
     },
     {
       "id": "visual-identity",
@@ -83,6 +84,7 @@
       "facts": [
         { "label": "Personal stories", "value": "Freeform within established lore" },
         { "label": "Major canon", "value": "Ask moderators first" },
+        { "label": "Character ownership", "value": "Ask before deciding another character's actions, feelings, or responses" },
         { "label": "Official thread types", "value": "Open RP and Closed RP" }
       ],
       "sections": [
@@ -90,7 +92,7 @@
           "title": "Protected shared canon",
           "paragraphs": [
             "Ask the moderators before changing rulers, wars, geography, factions, major historical events, or the nature and rules of salt-glass magic. These foundations belong to the whole community and should be expanded collaboratively.",
-            "Original characters and personal stories have room to move inside that framework. Clear thread labels, consent, and space for other writers to choose their own outcomes remain part of the setting's creative structure."
+            "Original characters and independent stories have room to move inside that framework. Writers should ask before deciding another character's actions, feelings, or responses. Clear thread labels, consent, and space for other writers to choose their own outcomes remain part of the setting's creative structure."
           ]
         },
         {
@@ -108,19 +110,19 @@
       "category": "History",
       "status": "Confirmed",
       "kicker": "Current era",
-      "summary": "The story opens with the world on the brink of war and two princes trying to make peace before that threshold is crossed.",
+      "summary": "The story opens with the world on the brink of war, with Prince Clover Ardessa and Prince Briar Ternov connected to the hope of peace.",
       "facts": [
         { "label": "Era", "value": "The story's present" },
         { "label": "Political state", "value": "On the brink of war" },
-        { "label": "Known peace effort", "value": "Two princes seek peace" },
+        { "label": "Princes", "value": "Prince Clover Ardessa and Prince Briar Ternov" },
         { "label": "Cause of conflict", "value": "Not yet documented" }
       ],
       "sections": [
         {
           "title": "What is known",
           "paragraphs": [
-            "War has not been described as inevitable, but it is close enough to shape the opening premise of the world. Two princes are actively associated with the hope of peace.",
-            "No approved account yet names the opposing powers, identifies the princes, explains the dispute, or establishes whether salt glass caused the crisis. Those questions remain available for deliberate canon development."
+            "War has not been described as inevitable, but it is close enough to shape the opening premise of the world. Prince Clover Ardessa and Prince Briar Ternov are actively associated with the hope of peace.",
+            "No approved account yet explains the dispute, identifies every opposing power, or establishes whether saltglass caused the crisis. Those questions remain available for deliberate canon development."
           ]
         },
         {
@@ -130,34 +132,35 @@
           ]
         }
       ],
-      "related": ["world-overview", "shared-canon", "salt-glass"]
+      "related": ["world-overview", "shared-canon", "bloom-and-thorn", "clover", "briar", "salt-glass"]
     },
     {
       "id": "salt-glass",
-      "title": "Salt Glass",
+      "title": "Saltglass",
       "category": "Magic",
       "status": "Confirmed",
       "kicker": "Central magical material",
-      "summary": "Salt glass holds magic. Most of it lies in Irdain. Its deeper properties remain protected shared canon.",
+      "summary": "Saltglass holds magic. Most of it lies in Irdain, including natural deposits embedded in seawalls. Its deeper properties remain protected shared canon.",
       "image": "assets/locations/irdain/salt-glass-seam-in-deep-rock.webp",
-      "imageAlt": "A luminous seam of crystalline salt glass running through deep rock",
+      "imageAlt": "A luminous seam of crystalline saltglass running through deep rock",
       "imageNote": "Visual reference for a deep-rock salt-glass seam.",
       "facts": [
         { "label": "Confirmed property", "value": "Holds magic" },
         { "label": "Primary known location", "value": "Most lies in Irdain" },
+        { "label": "Natural occurrence", "value": "Deposits embedded in Irdaini seawalls" },
         { "label": "Rules and limitations", "value": "Open canon; moderator approval required" }
       ],
       "sections": [
         {
           "title": "Confirmed knowledge",
           "paragraphs": [
-            "Salt glass is the central magical material named by the setting. The public premise confirms that it holds magic and that most of it lies in Irdain."
+            "Saltglass is the central magical material named by the setting. The public premise confirms that it holds magic and that most of it lies in Irdain. Natural deposits are associated with Irdaini seawalls."
           ]
         },
         {
           "title": "Questions still unanswered",
           "paragraphs": [
-            "The archive does not yet define how salt glass forms, how magic is stored or released, what using it costs, who controls it, or what limitations it obeys. These are not accidental omissions. The live rules protect the nature and rules of salt-glass magic as major shared canon."
+            "The archive does not yet define how saltglass forms, how magic is stored or released, what using it costs, who controls it, or what limitations it obeys. These are not accidental omissions. The live rules protect the nature and rules of saltglass magic as major shared canon."
           ]
         }
       ],
@@ -167,50 +170,54 @@
       "id": "ardessa",
       "title": "Ardessa",
       "category": "Places",
-      "status": "Visual Reference",
-      "kicker": "Region archive",
-      "summary": "A named region represented by palace, forest, garden, and coastal visual references; its formal lore is still being written.",
+      "status": "Confirmed",
+      "kicker": "Coastal kingdom",
+      "summary": "A coastal kingdom of rivers, forests, maritime life, and old stone architecture, governed as a hereditary monarchy from Vessara.",
       "image": "assets/locations/ardessa/ardessas-palace-at-the-confluence.webp",
       "imageAlt": "Ardessa's palace rising where waterways meet",
       "imageNote": "Visual reference: Ardessa's Palace at the Confluence.",
       "facts": [
-        { "label": "Named sites", "value": "Palace at the Confluence, Rose Arch Garden, Oak Well Clearing, Outer Forest" },
-        { "label": "Associated place", "value": "Vessara" },
+        { "label": "Capital", "value": "Vessara" },
+        { "label": "Demonym", "value": "Ardessan" },
+        { "label": "Government", "value": "Hereditary monarchy" },
+        { "label": "Founded", "value": "412 years before the current setting period" },
+        { "label": "Motto", "value": "Through wisdom, we endure." },
         { "label": "Visual direction", "value": "Warm stone, greenery, lantern gold" },
-        { "label": "History and government", "value": "Awaiting canon" }
+        { "label": "Royal character", "value": "Prince Clover Ardessa" }
       ],
       "sections": [
         {
-          "title": "Reference archive",
+          "title": "Known profile",
           "paragraphs": [
-            "Felix's approved project library contains visual references labelled for Ardessa's Palace at the Confluence, Rose Arch Garden, Oak Well Clearing, and Outer Forest. Vessara's market, harbour, and tidal beach are filed with the Ardessa collection.",
-            "These labels establish names and visual direction. They do not yet establish Ardessa's borders, rulers, political structure, founding history, climate, or relationship to the present conflict."
+            "Ardessa is a coastal kingdom associated with rivers, forests, maritime life, and old stone architecture. Its capital is Vessara, its people are Ardessan, and its government is a hereditary monarchy. It was founded 412 years before the currently referenced setting period, although an exact calendar year has not been established.",
+            "The kingdom's motto is ‘Through wisdom, we endure.’ Felix's approved project library includes the royal palace, palace gardens, harbour, marketplace, tidal beach, outer forest, and forest village centre. The forest court is home to Maksym; its political status, borders, and governance still require confirmation."
           ]
         }
       ],
-      "related": ["vessara", "clover", "reference-gallery"]
+      "related": ["vessara", "clover", "maksym", "reference-gallery"]
     },
     {
       "id": "vessara",
       "title": "Vessara",
       "category": "Places",
-      "status": "Visual Reference",
-      "kicker": "Ardessa collection",
-      "summary": "A named coastal place represented by a working harbour, sunlit market square, and tidal beach at blue hour.",
+      "status": "Confirmed",
+      "kicker": "Capital of Ardessa",
+      "summary": "The coastal capital of Ardessa, represented by a working harbour, sunlit market square, and tidal beach at blue hour.",
       "image": "assets/locations/ardessa/vessaras-working-harbour-at-golden-hour.webp",
       "imageAlt": "Vessara's working harbour in warm golden light",
       "imageNote": "Visual reference: Vessara's Working Harbour at Golden Hour.",
       "facts": [
         { "label": "Named references", "value": "Market Square, Tidal Beach, Working Harbour" },
-        { "label": "Archive grouping", "value": "Ardessa" },
+        { "label": "Kingdom", "value": "Ardessa" },
+        { "label": "Role", "value": "Capital" },
         { "label": "Formal history", "value": "Awaiting canon" }
       ],
       "sections": [
         {
           "title": "What the archive confirms",
           "paragraphs": [
-            "Vessara appears by name across three background references: a sunlit market square, a tidal beach at blue hour, and a working harbour at golden hour. The files are part of Felix's Ardessa asset collection.",
-            "No approved text yet defines whether Vessara is a city, town, province, capital, or independent port. The wiki preserves the visual vocabulary without promoting an inference into history."
+            "Vessara is the capital of Ardessa. It appears across three background references: a sunlit market square, a tidal beach at blue hour, and a working harbour at golden hour.",
+            "The archive does not yet contain a detailed civic history, districts, population, economy, or system of local government."
           ]
         }
       ],
@@ -221,13 +228,15 @@
       "title": "Irdain",
       "category": "Places",
       "status": "Confirmed",
-      "kicker": "Region of salt glass",
-      "summary": "Most of the world's salt glass lies in Irdain, whose visual archive reaches from deep-rock seams to underwater homes and moonpool arrivals.",
+      "kicker": "Region of saltglass",
+      "summary": "An underwater realm associated with ancient civilisation, aquatic peoples, magical knowledge, and most of the world's saltglass.",
       "image": "assets/locations/irdain/irdains-underwater-salt-glass-archive.webp",
-      "imageAlt": "An underwater archive built around luminous salt glass",
+      "imageAlt": "An underwater archive built around luminous saltglass",
       "imageNote": "Visual reference: Irdain's Underwater Salt Glass Archive.",
       "facts": [
-        { "label": "Confirmed significance", "value": "Most salt glass lies here" },
+        { "label": "Confirmed significance", "value": "Most saltglass lies here" },
+        { "label": "Realm", "value": "Underwater" },
+        { "label": "Known associations", "value": "Ancient civilisation, aquatic peoples, magical knowledge" },
         { "label": "Visual labels", "value": "Underwater archive, homes, split-stone settlement, deep-rock seam, moonpool" },
         { "label": "Visual direction", "value": "Deep ocean, luminous cyan" },
         { "label": "Political history", "value": "Awaiting canon" }
@@ -236,7 +245,8 @@
         {
           "title": "Confirmed knowledge",
           "paragraphs": [
-            "The public world premise names Irdain as the place where most salt glass lies. That fact gives the region clear magical significance without yet defining its government, peoples, borders, or place in the approaching war."
+            "Irdain is an underwater realm connected to ancient civilisation, aquatic peoples, magical knowledge, and saltglass. The public world premise names it as the place where most saltglass lies.",
+            "Its capital, government, exact political arrangements, ancient chronology, and approved names for its peoples remain open pending source review."
           ]
         },
         {
@@ -252,21 +262,22 @@
       "id": "ternovya",
       "title": "Ternovya",
       "category": "Places",
-      "status": "Open Canon",
-      "kicker": "Region awaiting lore",
-      "summary": "Ternovya has a place in the world archive, but its geography, people, government, and history have not yet been formally documented.",
+      "status": "Confirmed",
+      "kicker": "Homeland of Prince Briar Ternov",
+      "summary": "A nation associated with magitek, engineering, and the relationship between magic and technological innovation.",
       "facts": [
-        { "label": "Confirmed association", "value": "Briar Ternov is labelled Heir of Ternovya in visual reference art" },
+        { "label": "Royal character", "value": "Prince Briar Ternov" },
+        { "label": "Known focus", "value": "Magitek, engineering, magical and technological innovation" },
         { "label": "Visual direction", "value": "Glacial blue, steel, warm metal" },
         { "label": "Background references", "value": "None filed yet" },
-        { "label": "Region lore", "value": "Awaiting canon" }
+        { "label": "Capital and government", "value": "Awaiting source verification" }
       ],
       "sections": [
         {
           "title": "Archive status",
           "paragraphs": [
-            "Ternovya is a confirmed region heading requested by Felix for the reference archive. A character design sheet labels Briar Ternov as Heir of Ternovya.",
-            "No approved material currently defines Ternovya's landscape, capital, rulers, customs, factions, history, or part in the political crisis. Its reference gallery is intentionally empty until real material is supplied."
+            "Ternovya is the confirmed homeland of Prince Briar Ternov. The nation is associated with magical technology, engineering, and the relationship between magic and technological innovation.",
+            "Its capital, formal government, ruling dynasty, heraldry, national colours, and Briar's official title still require source verification. The exact relationship among Ternovyan magitek, Irdain, and saltglass must not be inferred beyond approved lore."
           ]
         }
       ],
@@ -274,51 +285,141 @@
     },
     {
       "id": "clover",
-      "title": "Prince Clover of Ardessa",
+      "title": "Prince Clover Ardessa",
       "category": "Characters",
-      "status": "Visual Reference",
-      "kicker": "Character design archive",
-      "summary": "A named prince of Ardessa with an established illustrated design language; biography and role in the wider conflict remain open.",
+      "status": "Confirmed",
+      "kicker": "Prince of Ardessa",
+      "summary": "An Ardessan prince whose bond with Prince Briar Ternov grows from childhood friendship into romantic affection.",
       "facts": [
-        { "label": "Name shown", "value": "Prince Clover" },
-        { "label": "Title shown", "value": "Prince of Ardessa" },
-        { "label": "Design collection", "value": "Court & Ceremony" },
-        { "label": "Biography and relationships", "value": "Awaiting canon" }
+        { "label": "Canonical full name", "value": "Prince Clover Ardessa" },
+        { "label": "Homeland", "value": "Ardessa" },
+        { "label": "Role", "value": "Prince; formal succession title awaiting confirmation" },
+        { "label": "Appearance", "value": "Soft masculine presentation, auburn hair, freckles, round glasses" },
+        { "label": "Motifs and palette", "value": "Clover, blossoms, spring; lavender, cream, green" },
+        { "label": "Relationships", "value": "Prince Briar Ternov; Ryuu; Whim" }
       ],
       "sections": [
         {
-          "title": "Confirmed visual material",
+          "title": "Identity and design",
           "paragraphs": [
-            "Felix's project archive contains a Prince Clover of Ardessa design sheet with court and ceremonial outfits labelled North Star Regalia, Azure Courtwear, Starlit Mantle, Clover Ceremony, Violet Courtwear, and Royal Uniform.",
-            "The archive does not yet contain an approved biography, personality profile, pronouns, age, relationships, succession details, or confirmed role in the peace effort."
+            "Prince Clover Ardessa is an Ardessan prince with a soft masculine, slim, youthful adult presentation. His established visual language includes auburn hair, freckles, round glasses, clover and blossom motifs, and a lavender, cream, and green palette.",
+            "His formal heir or succession title, exact age, detailed abilities, interests, family details, and newest approved eye-colour reference still require confirmation."
+          ]
+        },
+        {
+          "title": "Bloom and Thorn",
+          "paragraphs": [
+            "Clover meets Prince Briar Ternov during a childhood diplomatic visit and tries to make him laugh. Their connection grows through later garden encounters and adolescence into romantic affection, shaped by royal expectations and periods of separation.",
+            "Ryuu is Clover's confidant and bodyguard. Whim is the palace alchemist and inventor."
           ]
         }
       ],
-      "related": ["ardessa", "briar", "present-crisis"]
+      "related": ["ardessa", "briar", "bloom-and-thorn", "ryuu", "whim", "present-crisis"]
     },
     {
       "id": "briar",
-      "title": "Briar Ternov",
+      "title": "Prince Briar Ternov",
       "category": "Characters",
-      "status": "Visual Reference",
-      "kicker": "Character design archive",
-      "summary": "A named heir of Ternovya with established winter and travel designs; personal history and political role remain open.",
+      "status": "Confirmed",
+      "kicker": "Prince of Ternovya",
+      "summary": "A reserved Ternovyan prince whose friendship with Prince Clover Ardessa develops into romantic affection.",
       "facts": [
-        { "label": "Name shown", "value": "Briar Ternov" },
-        { "label": "Title shown", "value": "Heir of Ternovya" },
-        { "label": "Design references", "value": "Ternovyan winter coat and travel outfit" },
-        { "label": "Biography and relationships", "value": "Awaiting canon" }
+        { "label": "Canonical full name", "value": "Prince Briar Ternov" },
+        { "label": "Homeland", "value": "Ternovya" },
+        { "label": "Role", "value": "Prince; formal heir title awaiting confirmation" },
+        { "label": "Appearance", "value": "Brown hair in the fantasy storyline; amber eyes in recent illustrations" },
+        { "label": "Motifs", "value": "Rose, briar, thorn" },
+        { "label": "Relationship", "value": "Prince Clover Ardessa" }
       ],
       "sections": [
         {
-          "title": "Confirmed visual material",
+          "title": "Identity and design",
           "paragraphs": [
-            "Felix's project archive contains character sheets naming Briar Ternov and labelling Briar as Heir of Ternovya. The available visual references establish a dark red, black, gold, and fur-trimmed winter design alongside a separate travel outfit.",
-            "No approved text profile yet establishes Briar's personality, pronouns, age, family history, political goals, relationships, or place in the approaching conflict."
+            "Prince Briar Ternov is a Ternovyan prince. In the fantasy storyline he has brown hair, with amber eyes in recent illustrations and an established visual language of roses, briars, thorns, and a darker palette than Clover's.",
+            "His formal title, exact age, detailed abilities, family history, and political responsibilities still require confirmation from the latest approved profile."
+          ]
+        },
+        {
+          "title": "Bloom and Thorn",
+          "paragraphs": [
+            "Briar is initially reserved and guarded. His connection with Prince Clover Ardessa develops from childhood acquaintance into close friendship and romantic affection.",
+            "Briar remains a character with his own political responsibilities, values, and motivations; details beyond the confirmed relationship arc should wait for an approved profile."
           ]
         }
       ],
-      "related": ["ternovya", "clover", "present-crisis"]
+      "related": ["ternovya", "clover", "bloom-and-thorn", "present-crisis"]
+    },
+    {
+      "id": "ryuu",
+      "title": "Ryuu",
+      "category": "Characters",
+      "status": "Confirmed",
+      "kicker": "Ardessan royal household",
+      "summary": "Prince Clover Ardessa's confidant and bodyguard.",
+      "facts": [
+        { "label": "Name", "value": "Ryuu" },
+        { "label": "Role", "value": "Confidant and bodyguard" },
+        { "label": "Associated character", "value": "Prince Clover Ardessa" },
+        { "label": "Full profile", "value": "Awaiting approved reference material" }
+      ],
+      "sections": [
+        {
+          "title": "Confirmed role",
+          "paragraphs": [
+            "Ryuu serves as Prince Clover Ardessa's confidant and bodyguard.",
+            "Appearance, heritage, personality, abilities, history, and wider relationships should remain open until the latest approved character sheet is reviewed."
+          ]
+        }
+      ],
+      "related": ["clover", "ardessa", "bloom-and-thorn"]
+    },
+    {
+      "id": "whim",
+      "title": "Whim",
+      "category": "Characters",
+      "status": "Confirmed",
+      "kicker": "Palace alchemist and inventor",
+      "summary": "An alchemist and inventor associated with the Ardessan palace and Prince Clover Ardessa.",
+      "facts": [
+        { "label": "Name", "value": "Whim" },
+        { "label": "Role", "value": "Palace alchemist and inventor" },
+        { "label": "Associated character", "value": "Prince Clover Ardessa" },
+        { "label": "Full profile", "value": "Awaiting approved reference material" }
+      ],
+      "sections": [
+        {
+          "title": "Confirmed role",
+          "paragraphs": [
+            "Whim is the palace alchemist and inventor and is part of Prince Clover Ardessa's known circle.",
+            "Appearance, heritage, personality, specialities, inventions, history, and wider relationships remain open until approved source material is reviewed."
+          ]
+        }
+      ],
+      "related": ["clover", "ardessa", "salt-glass", "bloom-and-thorn"]
+    },
+    {
+      "id": "maksym",
+      "title": "Maksym",
+      "category": "Characters",
+      "status": "Confirmed",
+      "kicker": "Denizen of Ardessa's forest court",
+      "summary": "Known as Maks, a denizen of Ardessa's forest court whose full character profile awaits approved reference material.",
+      "facts": [
+        { "label": "Name", "value": "Maksym" },
+        { "label": "Also known as", "value": "Maks" },
+        { "label": "Home", "value": "Ardessa's forest court" },
+        { "label": "Full profile", "value": "Awaiting approved reference material" }
+      ],
+      "sections": [
+        {
+          "title": "Confirmed place in the world",
+          "paragraphs": [
+            "Maksym, often called Maks, is a denizen of Ardessa's forest court.",
+            "The forest court's political status and Maksym's appearance, heritage, personality, occupation, abilities, and relationships should remain open until the latest approved character material is reviewed."
+          ]
+        }
+      ],
+      "related": ["ardessa", "vessara"]
     },
     {
       "id": "claude",
@@ -343,6 +444,37 @@
         }
       ],
       "related": ["shared-canon", "present-crisis"]
+    },
+    {
+      "id": "bloom-and-thorn",
+      "title": "Bloom and Thorn",
+      "category": "Stories",
+      "status": "Confirmed",
+      "kicker": "A central Salt Glass Horizon storyline",
+      "summary": "‘Two kingdoms. Two princes. One love.’ A romantic high-fantasy narrative following Clover and Briar through affection, separation, and the demands of royal life.",
+      "facts": [
+        { "label": "Format", "value": "Romantic high fantasy" },
+        { "label": "Central characters", "value": "Prince Clover Ardessa and Prince Briar Ternov" },
+        { "label": "Scope", "value": "One central storyline within the shared setting, not the whole universe" },
+        { "label": "Detailed chronology", "value": "Awaiting published-page review" }
+      ],
+      "sections": [
+        {
+          "title": "Premise",
+          "paragraphs": [
+            "Bloom and Thorn follows Prince Clover Ardessa and Prince Briar Ternov as a childhood connection develops into close friendship and romantic affection alongside the expectations of royal life.",
+            "Their story is central, but Salt Glass Horizon remains a shared world for original characters, independent stories, community events, art, and collaborative roleplay beyond the royal storyline."
+          ]
+        },
+        {
+          "title": "Chronology boundary",
+          "paragraphs": [
+            "The working story archive includes childhood meetings, garden encounters, adolescent affection, reunions after separation, and later political tension. The public wiki should distinguish published comic pages from planned beats before presenting a detailed timeline.",
+            "Precise ages, dates, relationship status at a given point, and the cause or outcome of the wider conflict remain withheld pending source review."
+          ]
+        }
+      ],
+      "related": ["clover", "briar", "present-crisis", "world-overview"]
     },
     {
       "id": "saltstar-feast",
@@ -375,22 +507,22 @@
       "category": "Culture & Events",
       "status": "Official Event",
       "kicker": "Saltstar season event",
-      "summary": "At the start of Saltstar season, markets across Irdain set aside grand wares for small, personal things whose worth lies in knowing the recipient.",
+      "summary": "An Ardessa-based open roleplay and character-building event where personal gifts matter more than expensive ones.",
       "facts": [
         { "label": "Community event date", "value": "6 December 2026 · 7:00 PM AEDT" },
-        { "label": "Setting", "value": "Markets across Irdain" },
+        { "label": "Intended location", "value": "Ardessa" },
         { "label": "Measure of worth", "value": "How well a gift knows its recipient" }
       ],
       "sections": [
         {
           "title": "Event premise",
           "paragraphs": [
-            "At the start of Saltstar season, markets across Irdain set aside grand wares for small, personal things. Approved examples include handmade charms, remembered recipes, repaired gloves, pressed flowers, and folded secrets.",
+            "At the start of Saltstar season, Ardessa hosts an open roleplay and character-building market for small, personal things. Approved examples include handmade charms, remembered recipes, repaired gloves, and pressed flowers.",
             "A gift's worth is measured not by size or price, but by how well it knows the person receiving it."
           ]
         }
       ],
-      "related": ["saltstar-feast", "irdain", "glassmask-ball"]
+      "related": ["saltstar-feast", "ardessa", "glassmask-ball"]
     },
     {
       "id": "glassmask-ball",
