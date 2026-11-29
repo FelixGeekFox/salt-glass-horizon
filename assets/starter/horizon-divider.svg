@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="180" viewBox="0 0 1600 180" role="img" aria-labelledby="title desc">
+<title id="title">Salt Glass Horizon decorative divider</title><desc id="desc">A transparent maritime divider with a gold horizon, crystalline salt shards, stars, and curling teal waves.</desc>
+<defs><linearGradient id="sea" x1="0" x2="1"><stop stop-color="#18384d" stop-opacity="0"/><stop offset=".28" stop-color="#55c7c1"/><stop offset=".5" stop-color="#b9edf0"/><stop offset=".72" stop-color="#55c7c1"/><stop offset="1" stop-color="#18384d" stop-opacity="0"/></linearGradient><linearGradient id="gold"><stop stop-color="#8e6b32"/><stop offset=".5" stop-color="#e2c27a"/><stop offset="1" stop-color="#8e6b32"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<path d="M35 94C235 68 348 119 522 92s300-21 554 0 303-19 489 2" fill="none" stroke="url(#sea)" stroke-width="4"/>
+<path d="M48 105C255 89 364 137 529 105s296-17 544 2 304-23 478-6" fill="none" stroke="#55c7c1" stroke-opacity=".35" stroke-width="2"/>
+<path d="M160 88H650M950 88h490" stroke="url(#gold)" stroke-width="2"/><circle cx="800" cy="88" r="34" fill="none" stroke="#e2c27a" stroke-width="2"/><circle cx="800" cy="88" r="19" fill="#f5f0df" fill-opacity=".18" stroke="#b9edf0" filter="url(#glow)"/>
+<g fill="#b9edf0" stroke="#e2c27a" stroke-width="1.4"><path d="M800 25l12 43-12 20-12-20z"/><path d="M800 151l-12-43 12-20 12 20z"/><path d="M737 88l43-12 20 12-20 12z"/><path d="M863 88l-43 12-20-12 20-12z"/></g>
+<g fill="#e2c27a"><circle cx="680" cy="88" r="3"/><circle cx="920" cy="88" r="3"/><path d="M622 68l3 8 8 3-8 3-3 8-3-8-8-3 8-3zM978 68l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g>
+</svg>
