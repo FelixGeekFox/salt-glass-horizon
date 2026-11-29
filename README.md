@@ -24,6 +24,7 @@ A public library of thread graphics, portrait overlays, prompt fragments, and ro
 - [`roleplay-assets.html`](roleplay-assets.html) — Regional gateway to approved Ardessa, Ternovya, and Irdain location references
 - [`templates.html`](templates.html) — Official reusable layouts and download tools
 - [`wiki.html`](wiki.html) — Wiki with canon-status labels and hash-linked entries
+- [`events.html`](events.html) — Official community event calendar and archive
 - [`reference.html`](reference.html) — Background and location art grouped by region
 
 The World Archive deliberately distinguishes **Confirmed**, **Official Event**, **Visual Reference**, and **Open Canon** material. An unfinished biography or history remains visibly unfinished instead of being padded with inference.

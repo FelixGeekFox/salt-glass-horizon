@@ -20,6 +20,9 @@ img { display: block; max-width: 100%; }
 .skip-link:focus { transform: none; }
 a:focus-visible { outline: 2px solid var(--starlight); outline-offset: 4px; }
 .landing-header { position: absolute; z-index: 4; top: 0; left: 50%; width: min(calc(100% - 48px),1240px); min-height: 94px; display: flex; align-items: center; justify-content: space-between; transform: translateX(-50%); border-bottom: 1px solid rgba(255,255,255,.14); }
+.landing-header-actions { display:flex; align-items:center; gap:18px; }
+.events-link { color:rgba(255,255,255,.72); font-size:10px; font-weight:800; letter-spacing:.1em; text-decoration:none; text-transform:uppercase; }
+.events-link:hover { color:var(--starlight); }
 .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; }
 .brand svg { width: 38px; fill: none; stroke: var(--glacial); stroke-width: 1.2; }
 .brand span { display: grid; line-height: 1.1; }
@@ -72,6 +75,8 @@ footer a { color: var(--glacial); font-weight: 700; letter-spacing: .08em; text-
 }
 @media (max-width:560px) {
   .landing-header { width: calc(100% - 32px); min-height: 78px; }
+  .landing-header-actions { gap:9px; }
+  .events-link { font-size:8px; }
   .brand strong { font-size: 13px; }
   .reddit-link { padding: 9px 10px; font-size: 8px; }
   .landing-hero { min-height: 570px; padding-top: 120px; }
