@@ -179,8 +179,8 @@ function renderFilters() {
 function openAsset(asset) {
   state.activeAsset = asset;
   const image = els.modal.querySelector("[data-modal-image]");
-  image.src = asset.preview || asset.src;
-  image.alt = `${asset.title} full preview`;
+  image.src = asset.src;
+  image.alt = `${asset.title} full-resolution image`;
   els.modal.querySelector("[data-modal-category]").textContent = asset.category;
   els.modal.querySelector("[data-modal-title]").textContent = asset.title;
   els.modal.querySelector("[data-modal-description]").textContent = asset.description;
