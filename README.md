@@ -21,7 +21,7 @@ A public library of thread graphics, portrait overlays, prompt fragments, and ro
 ## Site map
 
 - [`index.html`](index.html) — Three-card landing page for the primary archive areas
-- [`roleplay-assets.html`](roleplay-assets.html) — Roleplay graphics, locations, thread builder, and image prompts
+- [`roleplay-assets.html`](roleplay-assets.html) — Regional gateway to approved Ardessa, Ternovya, and Irdain location references
 - [`templates.html`](templates.html) — Official reusable layouts and download tools
 - [`wiki.html`](wiki.html) — Wiki with canon-status labels and hash-linked entries
 - [`reference.html`](reference.html) — Background and location art grouped by region

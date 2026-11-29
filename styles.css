@@ -350,6 +350,24 @@ button { color: inherit; }
 .page-hero > div > p:last-child { max-width: 640px; margin: 30px 0 0; color: rgba(255,243,218,.7); font-size: 16px; line-height: 1.8; }
 .page-hero-mark { position: absolute; right: 7vw; bottom: -95px; color: rgba(53,214,241,.13); font-family: var(--serif); font-size: min(36vw,430px); line-height: 1; }
 
+.realm-portal-section { padding: 105px max(24px,calc((100% - var(--max))/2)) 118px; background: linear-gradient(145deg,#fff9ea,#edf4fb); }
+.realm-portal-heading { margin-bottom: 42px; }
+.realm-portal-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; }
+.realm-portal-card { position: relative; min-height: 560px; display: flex; align-items: flex-end; overflow: hidden; color: var(--ivory); background: var(--deep); border: 1px solid rgba(7,27,67,.16); box-shadow: 0 24px 55px rgba(7,27,67,.2); text-decoration: none; }
+.realm-portal-card > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .55s ease,filter .55s ease; }
+.ternovya-portal > img { object-position: 70% center; }
+.realm-portal-shade { position: absolute; inset: 0; background: linear-gradient(180deg,rgba(7,27,67,.04),rgba(7,27,67,.32) 40%,rgba(7,27,67,.98) 90%); transition: background .3s ease; }
+.realm-portal-number { position: absolute; top: 20px; left: 20px; padding: 6px 8px; color: var(--gold); background: rgba(7,27,67,.76); border: 1px solid rgba(242,204,129,.35); font-size: 9px; font-weight: 800; letter-spacing: .12em; }
+.realm-portal-copy { position: relative; z-index: 1; display: flex; width: 100%; flex-direction: column; padding: 31px; }
+.realm-portal-copy small { color: var(--teal-bright); font-size: 8px; font-weight: 900; letter-spacing: .13em; text-transform: uppercase; }
+.realm-portal-copy strong { margin: 9px 0 12px; font-family: var(--display); font-size: clamp(35px,4vw,53px); font-weight: 400; line-height: 1; }
+.realm-portal-copy > span { min-height: 54px; color: rgba(255,243,218,.66); font-size: 12px; line-height: 1.65; }
+.realm-portal-copy b { display: flex; justify-content: space-between; margin-top: 25px; padding-top: 14px; color: var(--gold); border-top: 1px solid rgba(242,204,129,.25); font-size: 9px; letter-spacing: .12em; text-transform: uppercase; }
+.realm-portal-copy i { font-style: normal; transition: transform .2s ease; }
+.realm-portal-card:hover > img { transform: scale(1.035); filter: saturate(1.08); }
+.realm-portal-card:hover .realm-portal-shade { background: linear-gradient(180deg,rgba(7,27,67,0),rgba(7,27,67,.22) 35%,rgba(7,27,67,.98) 88%); }
+.realm-portal-card:hover .realm-portal-copy i { transform: translateX(5px); }
+
 .template-section { background: linear-gradient(145deg, #fff9ea, #edf4fb); }
 .template-heading { margin-bottom: 42px; }
 .template-showcase { display: grid; grid-template-columns: minmax(330px,.78fr) minmax(0,1.22fr); overflow: hidden; background: var(--white); border: 1px solid rgba(7,27,67,.13); box-shadow: 0 30px 75px rgba(7,27,67,.14); }
@@ -491,6 +509,8 @@ button { color: inherit; }
   .thread-builder { display: grid; grid-template-columns: 1.15fr .85fr; gap: 18px; }
   .thread-preview-wrap { margin: 0; }
   .use-section { grid-template-columns: 1fr; }
+  .realm-portal-grid { grid-template-columns: 1fr; }
+  .realm-portal-card { min-height: 440px; }
 }
 
 @media (max-width: 1250px) and (min-width: 1051px) {
@@ -543,6 +563,9 @@ button { color: inherit; }
   .hero { min-height: 930px; }
   .page-hero { min-height: 500px; }
   .page-hero h1 { font-size: 59px; }
+  .realm-portal-section { padding: 76px 18px 84px; }
+  .realm-portal-card { min-height: 410px; }
+  .realm-portal-copy { padding: 24px; }
   .hero h1 { font-size: 52px; }
   .hero-lede { font-size: 15px; }
   .hero-actions { align-items: stretch; flex-direction: column; }
