@@ -11,11 +11,26 @@
       "image": "assets/site/og-card.svg",
       "imageAlt": "Salt-glass crystal rising above a moonlit fantasy horizon",
       "facts": [
-        { "label": "Format", "value": "Shared fantasy roleplay world" },
-        { "label": "Present tension", "value": "On the brink of war" },
-        { "label": "Central magic", "value": "Saltglass" },
-        { "label": "Central storyline", "value": "Bloom and Thorn is one story within the wider world" },
-        { "label": "Story principle", "value": "Bring an original character and help write what happens next" }
+        {
+          "label": "Format",
+          "value": "Shared fantasy roleplay world"
+        },
+        {
+          "label": "Present tension",
+          "value": "On the brink of war"
+        },
+        {
+          "label": "Central magic",
+          "value": "Saltglass"
+        },
+        {
+          "label": "Central storyline",
+          "value": "Bloom and Thorn is one story within the wider world"
+        },
+        {
+          "label": "Story principle",
+          "value": "Bring an original character and help write what happens next"
+        }
       ],
       "sections": [
         {
@@ -28,11 +43,18 @@
         {
           "title": "What remains open",
           "paragraphs": [
-            "The cause of the looming war, the older history of the world, and the exact rules of saltglass magic have not yet been formally documented. Their absence here is deliberate, not an invitation to quietly treat guesses as canon."
+            "The precise political trigger behind the looming war, the older history of the world, and the exact rules of saltglass magic have not yet been formally documented. Their absence here is deliberate, not an invitation to quietly treat guesses as canon."
           ]
         }
       ],
-      "related": ["shared-canon", "visual-identity", "present-crisis", "bloom-and-thorn", "salt-glass", "irdain"]
+      "related": [
+        "shared-canon",
+        "visual-identity",
+        "present-crisis",
+        "bloom-and-thorn",
+        "salt-glass",
+        "irdain"
+      ]
     },
     {
       "id": "visual-identity",
@@ -110,19 +132,36 @@
       "category": "History",
       "status": "Confirmed",
       "kicker": "Current era",
-      "summary": "The story opens with the world on the brink of war, with Prince Clover Ardessa and Prince Briar Ternov connected to the hope of peace.",
+      "summary": "Ardessa and Ternovya stand on the brink of war over saltglass, while Prince Clover Ardessa and Prince Briar Ternov seek peace through talks with Irdain.",
       "facts": [
-        { "label": "Era", "value": "The story's present" },
-        { "label": "Political state", "value": "On the brink of war" },
-        { "label": "Princes", "value": "Prince Clover Ardessa and Prince Briar Ternov" },
-        { "label": "Cause of conflict", "value": "Not yet documented" }
+        {
+          "label": "Era",
+          "value": "The story's present"
+        },
+        {
+          "label": "Political state",
+          "value": "Ardessa and Ternovya are on the brink of war"
+        },
+        {
+          "label": "Contested resource",
+          "value": "Saltglass"
+        },
+        {
+          "label": "Peace mission",
+          "value": "Prince Clover Ardessa and Prince Briar Ternov seek talks with Irdain"
+        },
+        {
+          "label": "Detailed trigger and claims",
+          "value": "Not yet documented"
+        }
       ],
       "sections": [
         {
           "title": "What is known",
           "paragraphs": [
-            "War has not been described as inevitable, but it is close enough to shape the opening premise of the world. Prince Clover Ardessa and Prince Briar Ternov are actively associated with the hope of peace.",
-            "No approved account yet explains the dispute, identifies every opposing power, or establishes whether saltglass caused the crisis. Those questions remain available for deliberate canon development."
+            "Ardessa and Ternovya are on the brink of war over saltglass. Most of that magical material lies beneath the sea in Irdain, whose people have their own home and interests to protect.",
+            "Prince Clover Ardessa and Prince Briar Ternov set out together to stop the conflict, travelling beneath the sea to open talks with the people of Irdain. The princes ask for peace, but Irdain will set its own terms.",
+            "The archive does not yet identify the precise political trigger, each realm's claims, or the eventual outcome. Those details remain protected shared canon."
           ]
         },
         {
@@ -132,7 +171,14 @@
           ]
         }
       ],
-      "related": ["world-overview", "shared-canon", "bloom-and-thorn", "clover", "briar", "salt-glass"]
+      "related": [
+        "world-overview",
+        "shared-canon",
+        "bloom-and-thorn",
+        "clover",
+        "briar",
+        "salt-glass"
+      ]
     },
     {
       "id": "salt-glass",
@@ -140,31 +186,120 @@
       "category": "Magic",
       "status": "Confirmed",
       "kicker": "Central magical material",
-      "summary": "Saltglass holds magic. Most of it lies in Irdain, including natural deposits embedded in seawalls. Its deeper properties remain protected shared canon.",
+      "summary": "Saltglass holds magic. Most of it lies in Irdain, and the surface realms are approaching war over it, while its deeper properties remain protected shared canon.",
       "image": "assets/locations/irdain/salt-glass-seam-in-deep-rock.webp",
       "imageAlt": "A luminous seam of crystalline saltglass running through deep rock",
       "imageNote": "Visual reference for a deep-rock salt-glass seam.",
       "facts": [
-        { "label": "Confirmed property", "value": "Holds magic" },
-        { "label": "Primary known location", "value": "Most lies in Irdain" },
-        { "label": "Natural occurrence", "value": "Deposits embedded in Irdaini seawalls" },
-        { "label": "Rules and limitations", "value": "Open canon; moderator approval required" }
+        {
+          "label": "Confirmed property",
+          "value": "Holds magic"
+        },
+        {
+          "label": "Primary known location",
+          "value": "Most lies in Irdain"
+        },
+        {
+          "label": "Natural occurrence",
+          "value": "Deposits embedded in Irdaini seawalls"
+        },
+        {
+          "label": "Political significance",
+          "value": "Ardessa and Ternovya are approaching war over it"
+        },
+        {
+          "label": "Rules and limitations",
+          "value": "Open canon; moderator approval required"
+        }
       ],
       "sections": [
         {
           "title": "Confirmed knowledge",
           "paragraphs": [
-            "Saltglass is the central magical material named by the setting. The public premise confirms that it holds magic and that most of it lies in Irdain. Natural deposits are associated with Irdaini seawalls."
+            "Saltglass is the central magical material named by the setting. The public premise confirms that it holds magic and that most of it lies in Irdain. Natural deposits are associated with Irdaini seawalls.",
+            "Ardessa and Ternovya are approaching war over saltglass. Prince Clover Ardessa and Prince Briar Ternov travel to Irdain to seek peace, while Irdain retains its own people to protect and terms to set."
           ]
         },
         {
           "title": "Questions still unanswered",
           "paragraphs": [
-            "The archive does not yet define how saltglass forms, how magic is stored or released, what using it costs, who controls it, or what limitations it obeys. These are not accidental omissions. The live rules protect the nature and rules of saltglass magic as major shared canon."
+            "The archive does not yet define how saltglass forms, how magic is stored or released, what using it costs, how competing claims arose, or what limitations it obeys. These are not accidental omissions. The live rules protect the nature and rules of saltglass magic as major shared canon."
           ]
         }
       ],
-      "related": ["irdain", "world-overview", "shared-canon"]
+      "related": [
+        "irdain",
+        "world-overview",
+        "shared-canon"
+      ]
+    },
+    {
+      "id": "peoples",
+      "title": "Peoples of Salt Glass Horizon",
+      "category": "Culture & Events",
+      "status": "Confirmed",
+      "kicker": "Character creation guide",
+      "summary": "Humans live across the setting, alongside named Greenkin of Ardessa, peoples of the deep in Irdain, and mountain peoples of Ternovya.",
+      "facts": [
+        {
+          "label": "Across the setting",
+          "value": "Humans"
+        },
+        {
+          "label": "Ardessa",
+          "value": "Greenkin"
+        },
+        {
+          "label": "Irdain",
+          "value": "Peoples of the Deep"
+        },
+        {
+          "label": "Ternovya",
+          "value": "Peoples of the Mountains"
+        },
+        {
+          "label": "Character freedom",
+          "value": "The guide is a starting point, not a restrictive menu"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Humans",
+          "paragraphs": [
+            "Human characters may come from Ardessa, Ternovya, or elsewhere in the setting."
+          ]
+        },
+        {
+          "title": "Ardessa · Greenkin",
+          "paragraphs": [
+            "Ardessa's published Greenkin include Briarfox with tall fox ears and sweeping tails; Fernhart with deer-like dappling and optional antlers; Bramblehare with long hare ears and powerful hind legs; Duskwing with wide eyes and feathered arms; Pinebough with golden throats and long marten tails; Roottusk with bristled crests and curved tusks; and Mosswhistle with wide-set eyes and webbed hands."
+          ]
+        },
+        {
+          "title": "Irdain · Peoples of the Deep",
+          "paragraphs": [
+            "Irdain's published peoples include Finfolk, merfolk with classic scaled tails; Inkkin, colour-shifting octopus folk; Mantlefolk with broad, ray-like fins; Rillfolk with eel-like bodies and luminous markings; and Veilfolk with translucent, jellyfish-like bells and trailing ribbons."
+          ]
+        },
+        {
+          "title": "Ternovya · Peoples of the Mountains",
+          "paragraphs": [
+            "Ternovya's published peoples include Highpass Elves with pointed ears and pale, reflective eyes; Deepforge Dwarves with sturdy builds, braids, and metalwork jewellery; Snowveil with rounded snow-leopard ears and long spotted tails; Rimehorn with curved ibex horns and sure footing on ice; and Stoneborn with human features and mineral seams across the skin."
+          ]
+        },
+        {
+          "title": "Creating beyond the list",
+          "paragraphs": [
+            "These compendiums are starting points, not a character-creation menu that everyone must follow. Writers may invent their own kin or create characters of mixed heritage, provided the idea remains grounded in Salt Glass Horizon and any change to established shared canon is discussed with the moderators."
+          ]
+        }
+      ],
+      "related": [
+        "ardessa",
+        "irdain",
+        "ternovya",
+        "shared-canon"
+      ]
     },
     {
       "id": "ardessa",
@@ -264,90 +399,195 @@
       "category": "Places",
       "status": "Confirmed",
       "kicker": "Homeland of Prince Briar Ternov",
-      "summary": "A nation associated with magitek, engineering, and the relationship between magic and technological innovation.",
+      "summary": "A magitek-focused empire ruled by House Ternov, associated with engineering and the relationship between magic and technological innovation.",
       "facts": [
-        { "label": "Royal character", "value": "Prince Briar Ternov" },
-        { "label": "Known focus", "value": "Magitek, engineering, magical and technological innovation" },
-        { "label": "Visual direction", "value": "Glacial blue, steel, warm metal" },
-        { "label": "Background references", "value": "None filed yet" },
-        { "label": "Capital and government", "value": "Awaiting source verification" }
+        {
+          "label": "State style",
+          "value": "Empire of Ternovya"
+        },
+        {
+          "label": "Ruling house",
+          "value": "House Ternov"
+        },
+        {
+          "label": "Known imperial seat",
+          "value": "An imperial palace in Derzhovar"
+        },
+        {
+          "label": "Imperial heir",
+          "value": "Prince Briar Ternov"
+        },
+        {
+          "label": "Known focus",
+          "value": "Magitek, engineering, magical and technological innovation"
+        },
+        {
+          "label": "Visual direction",
+          "value": "Glacial blue, steel, warm metal"
+        },
+        {
+          "label": "Formal government and capital",
+          "value": "Awaiting explicit confirmation"
+        }
       ],
       "sections": [
         {
           "title": "Archive status",
           "paragraphs": [
-            "Ternovya is the confirmed homeland of Prince Briar Ternov. The nation is associated with magical technology, engineering, and the relationship between magic and technological innovation.",
-            "Its capital, formal government, ruling dynasty, heraldry, national colours, and Briar's official title still require source verification. The exact relationship among Ternovyan magitek, Irdain, and saltglass must not be inferred beyond approved lore."
+            "Ternovya is an empire ruled by House Ternov and the homeland of Prince Briar Ternov, its imperial heir and future sovereign. Briar was raised in the imperial palace in Derzhovar by scholars, political advisers, and military instructors.",
+            "The empire is associated with magitek, engineering, and the relationship between magic and technological innovation. Its formal system of government, whether Derzhovar is the capital, heraldry, and national colours still require explicit confirmation. The exact relationship among Ternovyan magitek, Irdain, and saltglass must not be inferred beyond approved lore."
           ]
         }
       ],
-      "related": ["briar", "reference-gallery", "shared-canon"]
+      "related": [
+        "briar",
+        "reference-gallery",
+        "shared-canon"
+      ]
     },
     {
       "id": "clover",
       "title": "Prince Clover Ardessa",
       "category": "Characters",
       "status": "Confirmed",
-      "kicker": "Prince of Ardessa",
-      "summary": "An Ardessan prince whose bond with Prince Briar Ternov grows from childhood friendship into romantic affection.",
+      "kicker": "Crown Prince of Ardessa",
+      "summary": "The warm-hearted Crown Prince of Ardessa, a royal heir and diplomat whose bond with Prince Briar Ternov has grown from childhood friendship into private romantic love.",
       "facts": [
-        { "label": "Canonical full name", "value": "Prince Clover Ardessa" },
-        { "label": "Homeland", "value": "Ardessa" },
-        { "label": "Role", "value": "Prince; formal succession title awaiting confirmation" },
-        { "label": "Appearance", "value": "Soft masculine presentation, auburn hair, freckles, round glasses" },
-        { "label": "Motifs and palette", "value": "Clover, blossoms, spring; lavender, cream, green" },
-        { "label": "Relationships", "value": "Prince Briar Ternov; Ryuu; Whim" }
+        {
+          "label": "Canonical full name",
+          "value": "Prince Clover Ardessa"
+        },
+        {
+          "label": "Pronouns and heritage",
+          "value": "He/him; human"
+        },
+        {
+          "label": "Homeland",
+          "value": "Vessara, Kingdom of Ardessa"
+        },
+        {
+          "label": "Role",
+          "value": "Crown Prince, royal heir, and diplomat"
+        },
+        {
+          "label": "Appearance",
+          "value": "Soft masculine presentation, auburn hair, freckles, round glasses"
+        },
+        {
+          "label": "Interests",
+          "value": "History, alchemy, literature, the natural world, and magic"
+        },
+        {
+          "label": "Motifs and palette",
+          "value": "Clover, blossoms, spring; lavender, cream, green"
+        },
+        {
+          "label": "Closest relationships",
+          "value": "Prince Briar Ternov; Ryuu"
+        }
       ],
       "sections": [
         {
           "title": "Identity and design",
           "paragraphs": [
-            "Prince Clover Ardessa is an Ardessan prince with a soft masculine, slim, youthful adult presentation. His established visual language includes auburn hair, freckles, round glasses, clover and blossom motifs, and a lavender, cream, and green palette.",
-            "His formal heir or succession title, exact age, detailed abilities, interests, family details, and newest approved eye-colour reference still require confirmation."
+            "Prince Clover Ardessa is the human Crown Prince of Ardessa, royal heir, and a diplomat from Vessara. His established visual language includes a soft masculine, slim, youthful adult presentation, auburn hair, freckles, round glasses, clover and blossom motifs, and a lavender, cream, and green palette.",
+            "His exact age, detailed abilities, family details, and newest approved eye-colour reference still require confirmation."
+          ]
+        },
+        {
+          "title": "Character and responsibilities",
+          "paragraphs": [
+            "Raised among scholars, diplomats, royal tutors, and the palace gardens, Clover is warm-hearted, inquisitive, compassionate, diplomatic, occasionally mischievous, stubborn, impulsive, and quietly defiant. He believes leadership is a responsibility rather than a privilege and would rather earn respect than demand it.",
+            "He is interested in history, alchemy, literature, the natural world, and the mysteries of magic. He often exchanges ceremonial dress for modest clothing to explore Vessara, speak with ordinary people, browse its markets, or disappear into gardens and books."
           ]
         },
         {
           "title": "Bloom and Thorn",
           "paragraphs": [
-            "Clover meets Prince Briar Ternov during a childhood diplomatic visit and tries to make him laugh. Their connection grows through later garden encounters and adolescence into romantic affection, shaped by royal expectations and periods of separation.",
-            "Ryuu is Clover's confidant and bodyguard. Whim is the palace alchemist and inventor."
+            "Clover meets Prince Briar Ternov during a childhood diplomatic visit and tries to make him laugh. Their connection grows through later garden encounters and adolescence into a private romantic love, shaped by royal expectations and periods of separation.",
+            "Ryuu is Clover's trusted adviser and confidant, as well as his bodyguard. Prince Briar Ternov is another of his closest companions."
           ]
         }
       ],
-      "related": ["ardessa", "briar", "bloom-and-thorn", "ryuu", "whim", "present-crisis"]
+      "related": [
+        "ardessa",
+        "briar",
+        "bloom-and-thorn",
+        "ryuu",
+        "whim",
+        "present-crisis"
+      ]
     },
     {
       "id": "briar",
       "title": "Prince Briar Ternov",
       "category": "Characters",
       "status": "Confirmed",
-      "kicker": "Prince of Ternovya",
-      "summary": "A reserved Ternovyan prince whose friendship with Prince Clover Ardessa develops into romantic affection.",
+      "kicker": "Imperial heir of Ternovya",
+      "summary": "The composed imperial heir of Ternovya, a diplomat and strategist whose private warmth and long-standing love for Prince Clover Ardessa sit beneath a reserved public manner.",
       "facts": [
-        { "label": "Canonical full name", "value": "Prince Briar Ternov" },
-        { "label": "Homeland", "value": "Ternovya" },
-        { "label": "Role", "value": "Prince; formal heir title awaiting confirmation" },
-        { "label": "Appearance", "value": "Brown hair in the fantasy storyline; amber eyes in recent illustrations" },
-        { "label": "Motifs", "value": "Rose, briar, thorn" },
-        { "label": "Relationship", "value": "Prince Clover Ardessa" }
+        {
+          "label": "Canonical full name",
+          "value": "Prince Briar Ternov"
+        },
+        {
+          "label": "Pronouns and heritage",
+          "value": "He/him; human"
+        },
+        {
+          "label": "Homeland",
+          "value": "Derzhovar, Empire of Ternovya"
+        },
+        {
+          "label": "Role",
+          "value": "Imperial heir and future sovereign"
+        },
+        {
+          "label": "Appearance",
+          "value": "Brown hair in the fantasy storyline; amber eyes in recent illustrations"
+        },
+        {
+          "label": "Interests",
+          "value": "Politics, military strategy, martial training, magitek, music, and private poetry"
+        },
+        {
+          "label": "Motifs",
+          "value": "Rose, briar, thorn"
+        },
+        {
+          "label": "Closest relationships",
+          "value": "Prince Clover Ardessa; Claude Sonev; Tolya Nehoda"
+        }
       ],
       "sections": [
         {
           "title": "Identity and design",
           "paragraphs": [
-            "Prince Briar Ternov is a Ternovyan prince. In the fantasy storyline he has brown hair, with amber eyes in recent illustrations and an established visual language of roses, briars, thorns, and a darker palette than Clover's.",
-            "His formal title, exact age, detailed abilities, family history, and political responsibilities still require confirmation from the latest approved profile."
+            "Prince Briar Ternov is the human imperial heir and future sovereign of Ternovya. In the fantasy storyline he has brown hair, with amber eyes in recent illustrations and an established visual language of roses, briars, thorns, and a darker palette than Clover's.",
+            "His exact age and detailed abilities still require confirmation from an approved source."
           ]
         },
         {
-          "title": "Bloom and Thorn",
+          "title": "Character and responsibilities",
           "paragraphs": [
-            "Briar is initially reserved and guarded. His connection with Prince Clover Ardessa develops from childhood acquaintance into close friendship and romantic affection.",
-            "Briar remains a character with his own political responsibilities, values, and motivations; details beyond the confirmed relationship arc should wait for an approved profile."
+            "Raised in the imperial palace in Derzhovar, Briar was educated by scholars, political advisers, and military instructors. He is observant, composed, perceptive, analytical, deliberate, and diplomatic, with a remarkable memory, sharp wit, and dry humour. His reserved public manner gives way to warmth, playfulness, affection, and vulnerability with people he trusts.",
+            "Briar devotes much of his time to politics, military strategy, command, and martial training. He also follows magitech and technological development, loves music, and writes poetry in private. He values intelligence, independence, and curiosity, and believes respect must be earned rather than conferred by rank."
+          ]
+        },
+        {
+          "title": "Family and close relationships",
+          "paragraphs": [
+            "Briar's mother died giving birth to him. His relationship with his ageing father, the reigning Emperor, remains formal and distant, centred on imperial affairs and the approaching succession.",
+            "His closest personal attachment is Prince Clover Ardessa. Their childhood friendship developed into private romantic love during their teenage years. Claude Sonev is a long-standing friend and government magitech specialist, while Tolya Nehoda is a trusted military friend who sometimes accompanies Briar as a personal guard."
           ]
         }
       ],
-      "related": ["ternovya", "clover", "bloom-and-thorn", "present-crisis"]
+      "related": [
+        "ternovya",
+        "clover",
+        "bloom-and-thorn",
+        "present-crisis"
+      ]
     },
     {
       "id": "ryuu",
@@ -355,23 +595,39 @@
       "category": "Characters",
       "status": "Confirmed",
       "kicker": "Ardessan royal household",
-      "summary": "Prince Clover Ardessa's confidant and bodyguard.",
+      "summary": "Prince Clover Ardessa's trusted adviser, confidant, and bodyguard.",
       "facts": [
-        { "label": "Name", "value": "Ryuu" },
-        { "label": "Role", "value": "Confidant and bodyguard" },
-        { "label": "Associated character", "value": "Prince Clover Ardessa" },
-        { "label": "Full profile", "value": "Awaiting approved reference material" }
+        {
+          "label": "Name",
+          "value": "Ryuu"
+        },
+        {
+          "label": "Role",
+          "value": "Trusted adviser, confidant, and bodyguard"
+        },
+        {
+          "label": "Associated character",
+          "value": "Prince Clover Ardessa"
+        },
+        {
+          "label": "Full profile",
+          "value": "Awaiting approved reference material"
+        }
       ],
       "sections": [
         {
           "title": "Confirmed role",
           "paragraphs": [
-            "Ryuu serves as Prince Clover Ardessa's confidant and bodyguard.",
+            "Ryuu serves as Prince Clover Ardessa's trusted adviser, confidant, and bodyguard.",
             "Appearance, heritage, personality, abilities, history, and wider relationships should remain open until the latest approved character sheet is reviewed."
           ]
         }
       ],
-      "related": ["clover", "ardessa", "bloom-and-thorn"]
+      "related": [
+        "clover",
+        "ardessa",
+        "bloom-and-thorn"
+      ]
     },
     {
       "id": "whim",
@@ -423,27 +679,47 @@
     },
     {
       "id": "claude",
-      "title": "Claude",
+      "title": "Claude Sonev",
       "category": "Characters",
-      "status": "Visual Reference",
-      "kicker": "Character design archive",
-      "summary": "A named magitech programmer associated with an imperial government; the empire and personal biography remain undefined.",
+      "status": "Confirmed",
+      "kicker": "Ternovyan magitech specialist",
+      "summary": "A Ternovyan government magitech specialist and long-standing friend of Prince Briar Ternov.",
       "facts": [
-        { "label": "Name shown", "value": "Claude" },
-        { "label": "Role shown", "value": "Imperial Government Magitech Programmer" },
-        { "label": "Nation or empire", "value": "Not yet documented" },
-        { "label": "Biography", "value": "Awaiting canon" }
+        {
+          "label": "Name",
+          "value": "Claude Sonev"
+        },
+        {
+          "label": "Role",
+          "value": "Government magitech specialist"
+        },
+        {
+          "label": "Nation",
+          "value": "Ternovya"
+        },
+        {
+          "label": "Known relationship",
+          "value": "Long-standing friend of Prince Briar Ternov"
+        },
+        {
+          "label": "Full biography",
+          "value": "Awaiting an approved profile"
+        }
       ],
       "sections": [
         {
-          "title": "Confirmed visual material",
+          "title": "Confirmed role",
           "paragraphs": [
-            "Felix's character archive includes a design sheet naming Claude and assigning the role Imperial Government Magitech Programmer. The sheet establishes a dark formal coat, glasses, a blue-lit device, notebooks, and technical diagrams as visual motifs.",
-            "The name of the imperial government, Claude's duties, history, loyalties, pronouns, and relationships have not yet been formally documented."
+            "Claude Sonev is a government magitech specialist in Ternovya and a long-standing friend of Prince Briar Ternov. They share an enthusiasm for technological innovation.",
+            "An existing design sheet establishes a dark formal coat, glasses, a blue-lit device, notebooks, and technical diagrams as visual motifs. Claude's duties, history, loyalties, pronouns, and wider relationships remain open until an approved profile is published."
           ]
         }
       ],
-      "related": ["shared-canon", "present-crisis"]
+      "related": [
+        "ternovya",
+        "briar",
+        "salt-glass"
+      ]
     },
     {
       "id": "bloom-and-thorn",
@@ -453,28 +729,45 @@
       "kicker": "A central Salt Glass Horizon storyline",
       "summary": "‘Two kingdoms. Two princes. One love.’ A romantic high-fantasy narrative following Clover and Briar through affection, separation, and the demands of royal life.",
       "facts": [
-        { "label": "Format", "value": "Romantic high fantasy" },
-        { "label": "Central characters", "value": "Prince Clover Ardessa and Prince Briar Ternov" },
-        { "label": "Scope", "value": "One central storyline within the shared setting, not the whole universe" },
-        { "label": "Detailed chronology", "value": "Awaiting published-page review" }
+        {
+          "label": "Format",
+          "value": "Romantic high fantasy"
+        },
+        {
+          "label": "Central characters",
+          "value": "Prince Clover Ardessa and Prince Briar Ternov"
+        },
+        {
+          "label": "Scope",
+          "value": "One central storyline within the shared setting, not the whole universe"
+        },
+        {
+          "label": "Detailed chronology",
+          "value": "Peace mission to Irdain confirmed; detailed personal chronology still under review"
+        }
       ],
       "sections": [
         {
           "title": "Premise",
           "paragraphs": [
-            "Bloom and Thorn follows Prince Clover Ardessa and Prince Briar Ternov as a childhood connection develops into close friendship and romantic affection alongside the expectations of royal life.",
-            "Their story is central, but Salt Glass Horizon remains a shared world for original characters, independent stories, community events, art, and collaborative roleplay beyond the royal storyline."
+            "Bloom and Thorn follows Prince Clover Ardessa and Prince Briar Ternov as a childhood connection develops into close friendship and private romantic love alongside the expectations of royal life.",
+            "With Ardessa and Ternovya approaching war over saltglass, the princes travel beneath the sea to open peace talks with Irdain. Their story is central, but Salt Glass Horizon remains a shared world for original characters, independent stories, community events, art, and collaborative roleplay beyond the royal storyline."
           ]
         },
         {
           "title": "Chronology boundary",
           "paragraphs": [
-            "The working story archive includes childhood meetings, garden encounters, adolescent affection, reunions after separation, and later political tension. The public wiki should distinguish published comic pages from planned beats before presenting a detailed timeline.",
-            "Precise ages, dates, relationship status at a given point, and the cause or outcome of the wider conflict remain withheld pending source review."
+            "The working story archive includes childhood meetings, garden encounters, adolescent affection, reunions after separation, and later political tension. The peace mission to Irdain is now part of the published setting premise, but the public wiki should still distinguish published comic pages from planned personal-story beats before presenting a detailed timeline.",
+            "Precise ages, dates, the sequence of individual romantic scenes, and the outcome of the wider conflict remain withheld pending source review."
           ]
         }
       ],
-      "related": ["clover", "briar", "present-crisis", "world-overview"]
+      "related": [
+        "clover",
+        "briar",
+        "present-crisis",
+        "world-overview"
+      ]
     },
     {
       "id": "saltstar-feast",
