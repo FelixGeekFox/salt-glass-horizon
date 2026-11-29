@@ -55,17 +55,16 @@ main { overflow: hidden; }
 .realm-heading p { margin: 0; color: var(--mist); }
 .realm h2 { margin: .25rem 0 0; font-family: var(--display); font-size: clamp(2.8rem,6vw,5.8rem); font-weight: 400; line-height: 1; }
 .gallery { display: grid; grid-template-columns: repeat(12,1fr); gap: 1.3rem; }
-.card { grid-column: span 6; overflow: hidden; background: linear-gradient(145deg,rgba(9,46,131,.32),rgba(7,27,67,.98)); border: 1px solid var(--line); box-shadow: var(--shadow); }
-.card:nth-child(3n) { grid-column: span 7; }
-.card:nth-child(3n+1):not(:first-child) { grid-column: span 5; }
+.card { grid-column: span 3; overflow: hidden; background: linear-gradient(145deg,rgba(9,46,131,.32),rgba(7,27,67,.98)); border: 1px solid var(--line); box-shadow: 0 16px 36px rgba(1,8,31,.3); }
+.card:nth-child(3n), .card:nth-child(3n+1):not(:first-child) { grid-column: span 3; }
 .image-button { position: relative; display: block; width: 100%; padding: 0; overflow: hidden; cursor: zoom-in; background: #020b27; border: 0; }
-.image-button::after { content: "View full screen"; position: absolute; right: 1rem; bottom: 1rem; padding: .42rem .65rem; opacity: 0; color: var(--pearl); background: rgba(7,27,67,.88); font: 700 .62rem var(--body); letter-spacing: .08em; text-transform: uppercase; transition: .2s; }
+.image-button::after { content: "View full image"; position: absolute; right: .65rem; bottom: .65rem; padding: .38rem .55rem; opacity: .9; color: var(--midnight); background: var(--starlight); box-shadow: 0 5px 16px rgba(1,8,31,.28); font: 800 .55rem var(--body); letter-spacing: .08em; text-transform: uppercase; transition: .2s; }
 .image-button:hover::after, .image-button:focus-visible::after { opacity: 1; }
-.image-button img { width: 100%; aspect-ratio: 16/9; object-fit: cover; transition: transform .45s; }
+.image-button img { width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; transition: transform .45s; }
 .image-button:hover img { transform: scale(1.025); }
-.card-body { padding: 1.35rem 1.45rem 1.5rem; }
-.card h3 { margin: 0 0 .7rem; font-family: var(--editorial); font-size: 1.65rem; font-weight: 500; line-height: 1.1; }
-.card p { margin: 0 0 1.2rem; color: var(--mist); font-size: .84rem; }
+.card-body { padding: 1rem 1.05rem 1.1rem; }
+.card h3 { margin: 0 0 .55rem; font-family: var(--editorial); font-size: 1.3rem; font-weight: 500; line-height: 1.1; }
+.card p { margin: 0 0 .9rem; color: var(--mist); font-size: .75rem; line-height: 1.55; }
 .actions { display: flex; gap: .55rem; flex-wrap: wrap; }
 .actions button, .actions a { padding: .6rem .75rem; color: var(--pearl); background: transparent; border: 1px solid rgba(53,214,241,.34); cursor: pointer; font: 700 .65rem var(--body); letter-spacing: .06em; text-decoration: none; text-transform: uppercase; }
 .actions a { color: var(--midnight); background: var(--starlight); border-color: var(--starlight); }
@@ -85,14 +84,19 @@ footer a { margin-left: auto; }
 .lightbox-close { position: fixed; z-index: 2; top: 1rem; right: 1rem; width: 2.7rem; height: 2.7rem; color: var(--pearl); background: var(--midnight); border: 1px solid var(--line); cursor: pointer; font-size: 1.7rem; }
 .toast { position: fixed; z-index: 30; left: 50%; bottom: 1.5rem; padding: .75rem 1rem; color: var(--midnight); background: var(--starlight); box-shadow: var(--shadow); font-size: .78rem; font-weight: 700; transform: translate(-50%,150%); transition: .25s; }
 .toast.show { transform: translate(-50%,0); }
+@media (max-width:1100px) {
+  .card, .card:nth-child(3n), .card:nth-child(3n+1):not(:first-child) { grid-column: span 6; }
+}
 @media (max-width:900px) {
   .site-header { align-items: flex-start; flex-direction: column; gap: .5rem; }
   .site-header nav { margin-left: -.7rem; }
   .hero { min-height: 500px; }
-  .card, .card:nth-child(3n), .card:nth-child(3n+1):not(:first-child) { grid-column: 1/-1; }
   .empty-panel { align-items: flex-start; }
   .empty-mark { font-size: 2.5rem; }
   footer { flex-wrap: wrap; }
   footer a { margin-left: 0; }
+}
+@media (max-width:640px) {
+  .card, .card:nth-child(3n), .card:nth-child(3n+1):not(:first-child) { grid-column: 1/-1; }
 }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .image-button img,.toast { transition:none; } }
