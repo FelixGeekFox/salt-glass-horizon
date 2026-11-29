@@ -61,6 +61,7 @@ function normalized(value) {
 }
 
 function showToast(message) {
+  if (!els.toast) return;
   window.clearTimeout(showToast.timer);
   els.toast.textContent = message;
   els.toast.classList.add("is-visible");
@@ -201,8 +202,11 @@ async function loadAssets() {
   try {
     const response = await fetch("assets/manifest.json");
     if (!response.ok) throw new Error(`Manifest returned ${response.status}`);
-    state.assets = await response.json();
-    els.assetCount.textContent = state.assets.length;
+    const manifest = await response.json();
+    state.assets = document.body.dataset.assetScope === "roleplay"
+      ? manifest.filter((asset) => asset.category !== "Templates")
+      : manifest;
+    if (els.assetCount) els.assetCount.textContent = state.assets.length;
     renderFilters();
     renderAssets();
   } catch (error) {
@@ -217,6 +221,7 @@ async function loadAssets() {
 }
 
 function renderPrompts() {
+  if (!els.promptGrid) return;
   els.promptGrid.replaceChildren(...prompts.map((prompt, index) => {
     const card = document.createElement("article");
     card.className = "prompt-card";
@@ -252,6 +257,7 @@ function valueOrDefault(value, key) {
 }
 
 function updateThreadPreview() {
+  if (!els.form || !els.threadPreview) return;
   const values = formValues();
   const resolved = Object.fromEntries(Object.keys(defaults).map((key) => [key, valueOrDefault(values[key], key)]));
   els.threadPreview.querySelector(".preview-type").textContent = resolved.type;
@@ -274,6 +280,7 @@ function setupNavigation() {
   const header = document.querySelector("[data-header]");
   const toggle = document.querySelector("[data-nav-toggle]");
   const nav = document.querySelector("[data-nav]");
+  if (!header || !toggle || !nav) return;
   const updateHeader = () => header.classList.toggle("is-stuck", window.scrollY > 520);
   updateHeader();
   window.addEventListener("scroll", updateHeader, { passive: true });
@@ -296,38 +303,38 @@ function setupNavigation() {
   });
 }
 
-els.search.addEventListener("input", (event) => {
+els.search?.addEventListener("input", (event) => {
   state.search = event.target.value;
   renderAssets();
 });
-els.clear.addEventListener("click", () => {
+els.clear?.addEventListener("click", () => {
   state.search = "";
   state.category = "All";
   els.search.value = "";
   renderFilters();
   renderAssets();
 });
-els.modal.querySelector("[data-modal-close]").addEventListener("click", closeModal);
-els.modal.addEventListener("click", (event) => {
+els.modal?.querySelector("[data-modal-close]")?.addEventListener("click", closeModal);
+els.modal?.addEventListener("click", (event) => {
   const bounds = els.modal.getBoundingClientRect();
   if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) closeModal();
 });
-els.modal.querySelector("[data-copy-link]").addEventListener("click", () => {
+els.modal?.querySelector("[data-copy-link]")?.addEventListener("click", () => {
   if (state.activeAsset) copyText(absoluteUrl(state.activeAsset.src), `${state.activeAsset.title} link copied`);
 });
-els.modal.querySelector("[data-copy-markdown]").addEventListener("click", () => {
+els.modal?.querySelector("[data-copy-markdown]")?.addEventListener("click", () => {
   if (!state.activeAsset) return;
   const url = absoluteUrl(state.activeAsset.src);
   copyText(`![${state.activeAsset.title}](${url})`, "Reddit Markdown copied");
 });
-els.form.addEventListener("input", updateThreadPreview);
-els.form.addEventListener("change", updateThreadPreview);
-document.querySelector("[data-copy-thread]").addEventListener("click", () => copyText(threadMarkdown(), "Thread Markdown copied"));
+els.form?.addEventListener("input", updateThreadPreview);
+els.form?.addEventListener("change", updateThreadPreview);
+document.querySelector("[data-copy-thread]")?.addEventListener("click", () => copyText(threadMarkdown(), "Thread Markdown copied"));
 const templatePath = "assets/templates/character-introduction-template.png";
-document.querySelector("[data-copy-template-link]").addEventListener("click", () => copyText(absoluteUrl(templatePath), "Template link copied"));
-document.querySelector("[data-copy-template-markdown]").addEventListener("click", () => copyText(`![Salt Glass Horizon Character Introduction Template](${absoluteUrl(templatePath)})`, "Template Markdown copied"));
+document.querySelector("[data-copy-template-link]")?.addEventListener("click", () => copyText(absoluteUrl(templatePath), "Template link copied"));
+document.querySelector("[data-copy-template-markdown]")?.addEventListener("click", () => copyText(`![Salt Glass Horizon Character Introduction Template](${absoluteUrl(templatePath)})`, "Template Markdown copied"));
 
 setupNavigation();
 renderPrompts();
 updateThreadPreview();
-loadAssets();
+if (els.grid) loadAssets();

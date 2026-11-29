@@ -85,7 +85,7 @@ footer a { margin-left: auto; }
 .lightbox-close { position: fixed; z-index: 2; top: 1rem; right: 1rem; width: 2.7rem; height: 2.7rem; color: var(--pearl); background: var(--midnight); border: 1px solid var(--line); cursor: pointer; font-size: 1.7rem; }
 .toast { position: fixed; z-index: 30; left: 50%; bottom: 1.5rem; padding: .75rem 1rem; color: var(--midnight); background: var(--starlight); box-shadow: var(--shadow); font-size: .78rem; font-weight: 700; transform: translate(-50%,150%); transition: .25s; }
 .toast.show { transform: translate(-50%,0); }
-@media (max-width:760px) {
+@media (max-width:900px) {
   .site-header { align-items: flex-start; flex-direction: column; gap: .5rem; }
   .site-header nav { margin-left: -.7rem; }
   .hero { min-height: 500px; }

@@ -106,7 +106,7 @@ function renderList() {
 function renderEntry(entry) {
   const fragment = document.createDocumentFragment();
   const breadcrumb = el("div", "reader-breadcrumb");
-  breadcrumb.append(el("span", "", "World Archive"), el("span", "", "/"), el("span", "", entry.category));
+  breadcrumb.append(el("span", "", "Wiki"), el("span", "", "/"), el("span", "", entry.category));
   fragment.append(breadcrumb);
 
   const header = el("header", "reader-header");
@@ -170,7 +170,9 @@ function renderEntry(entry) {
 
   fragment.append(el("p", "entry-source-note", `Archive status: ${entry.status}. This entry records only confirmed text, approved event material, or explicitly labelled visual-reference evidence. Unwritten details remain open.`));
   wikiEls.reader.replaceChildren(fragment);
-  document.title = `${entry.title} | Salt Glass Horizon World Archive`;
+  document.title = entry.id === "world-overview"
+    ? "Wiki | Salt Glass Horizon"
+    : `${entry.title} | Salt Glass Horizon Wiki`;
 }
 
 function resetWiki() {

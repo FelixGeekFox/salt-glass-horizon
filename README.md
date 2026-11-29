@@ -20,8 +20,10 @@ A public library of thread graphics, portrait overlays, prompt fragments, and ro
 
 ## Site map
 
-- [`index.html`](index.html) — Creator Kit, asset archive, templates, thread builder, and image prompts
-- [`wiki.html`](wiki.html) — World Archive with canon-status labels and hash-linked entries
+- [`index.html`](index.html) — Three-card landing page for the primary archive areas
+- [`roleplay-assets.html`](roleplay-assets.html) — Roleplay graphics, locations, thread builder, and image prompts
+- [`templates.html`](templates.html) — Official reusable layouts and download tools
+- [`wiki.html`](wiki.html) — Wiki with canon-status labels and hash-linked entries
 - [`reference.html`](reference.html) — Background and location art grouped by region
 
 The World Archive deliberately distinguishes **Confirmed**, **Official Event**, **Visual Reference**, and **Open Canon** material. An unfinished biography or history remains visibly unfinished instead of being padded with inference.
