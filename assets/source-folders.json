@@ -24,6 +24,13 @@
       "destinations": ["Realm Assets / Ternovya / Places"]
     },
     {
+      "id": "realm-bestiaries",
+      "provider": "google-drive",
+      "folderId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY",
+      "recursive": true,
+      "destinations": ["Full Bestiary", "Realm Assets / Bestiary", "Wiki / Bestiary"]
+    },
+    {
       "id": "approved-local-assets",
       "provider": "local-filesystem",
       "path": "C:\\Users\\EliteBook\\OneDrive\\Ryuu\\Projects\\rSaltGlassHorizon\\Assets",

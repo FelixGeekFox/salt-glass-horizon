@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" style="--bestiary-hero:url('assets/wiki/wiki-hero.webp')">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10142f">
+  <meta name="description" content="The complete illustrated Bestiary of Ardessa, Ternovya, and Irdain in Salt Glass Horizon.">
+  <meta property="og:title" content="The Bestiary | Salt Glass Horizon">
+  <meta property="og:description" content="Eighteen documented creatures from the rivers, ridges, reefs, rooftops, and ravines of Salt Glass Horizon.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/realms/ardessa/bestiary/lanternback-toad.png">
+  <title>The Bestiary | Salt Glass Horizon</title>
+  <link rel="icon" href="assets/site/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="navigation.css?v=2">
+  <link rel="stylesheet" href="bestiary.css?v=3">
+  <script src="navigation.js?v=2" defer></script>
+  <script src="bestiary.js?v=2" defer></script>
+</head>
+<body data-realm="">
+  <a class="skip-link" href="#creatures">Skip to the creature directory</a>
+  <header class="global-header"><a class="global-brand" href="index.html"><span class="global-brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 3 39 15l-4 22-11 8-11-8-4-22L24 3Z"/><path d="m24 8 4 13-4 18-4-18 4-13Z"/></svg></span><span class="global-brand-copy"><strong>Salt Glass Horizon</strong><small>The Bestiary</small></span></a><button class="global-menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-global-menu-toggle><span></span><span></span><span></span><span class="sr-only">Toggle full menu</span></button><nav class="global-menu" id="site-menu" aria-label="Full site menu" data-global-menu><a href="index.html">Home</a><a href="wiki.html" aria-current="page">Wiki</a><a href="roleplay-assets.html">Assets</a><a href="comics.html">Comics</a><a href="templates.html">Templates</a><a href="events.html">Events</a><a href="reference.html">Gallery</a><a class="global-menu-cta" href="https://www.reddit.com/r/SaltGlassHorizon/" target="_blank" rel="noreferrer">Visit Reddit ↗</a></nav></header>
+  <main>
+    <section class="bestiary-hero"><div class="bestiary-hero-copy"><p class="bestiary-eyebrow" data-bestiary-eyebrow>Illustrated field guide</p><h1 data-bestiary-title>The Bestiary</h1><p data-bestiary-intro>Eighteen documented creatures from the rivers, ridges, reefs, rooftops and ravines of Salt Glass Horizon.</p><a class="bestiary-master-link" href="bestiary.html" data-realm-bestiary-link hidden></a></div></section>
+    <section class="bestiary-main" id="creatures">
+      <header class="bestiary-directory-heading"><p class="bestiary-eyebrow">Creature directory</p><h2>Choose a field record</h2><p>Select a creature to open its habitat, behaviour, field note, favourite thing, and full illustrated plate.</p></header>
+      <div class="bestiary-tools"><label class="bestiary-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg><span class="sr-only">Search the Bestiary</span><input type="search" placeholder="Search creatures, habitats, or notes" data-bestiary-search></label><p class="bestiary-count" data-bestiary-count>Opening the field guide…</p></div>
+      <div class="bestiary-filters" data-bestiary-filters aria-label="Filter creatures by realm"></div>
+      <nav class="creature-directory" data-bestiary-directory aria-label="Creature directory"></nav>
+      <div class="bestiary-empty" data-bestiary-empty hidden><strong>No creature matches that search.</strong><p>Try a creature name, habitat, epithet, or realm.</p></div>
+      <article class="creature-profile" data-creature-profile aria-live="polite"></article>
+    </section>
+  </main>
+  <footer class="bestiary-footer"><p><strong>Salt Glass Horizon</strong> · Illustrated creature codex</p><nav><a href="wiki.html">Wiki</a><a href="ardessa-bestiary.html">Ardessa</a><a href="ternovya-bestiary.html">Ternovya</a><a href="irdain-bestiary.html">Irdain</a></nav></footer>
+  <noscript><p class="bestiary-empty">JavaScript is required to open the creature field records.</p></noscript>
+</body>
+</html>

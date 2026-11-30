@@ -220,6 +220,12 @@ function renderEntry(entry) {
     fragment.append(link);
   }
 
+  if (entry.externalLink?.href) {
+    const link = el("a", "reference-cta", entry.externalLink.label || "Open related archive →");
+    link.href = entry.externalLink.href;
+    fragment.append(link);
+  }
+
   if (entry.related?.length) {
     const relatedSection = el("section", "related-section");
     relatedSection.append(el("h2", "", "Related archive entries"));
@@ -253,7 +259,7 @@ function resetWiki() {
 
 async function loadWiki() {
   try {
-    const response = await fetch("wiki/entries.json?v=7");
+    const response = await fetch("wiki/entries.json?v=8");
     if (!response.ok) throw new Error(`Archive returned ${response.status}`);
     const data = await response.json();
     wikiState.entries = data.entries;

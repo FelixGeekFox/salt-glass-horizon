@@ -22,8 +22,15 @@
   height: auto;
 }
 
+.home-illustrated-actions .home-bestiary-action {
+  grid-column: 1 / -1;
+  width: calc(50% - 4.5px);
+  justify-self: center;
+}
+
 @media (max-width: 620px) {
   .home-illustrated-actions { gap: 6px; margin-top: 25px; }
+  .home-illustrated-actions .home-bestiary-action { width: calc(50% - 3px); }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -1,0 +1,426 @@
+{
+  "version": 1,
+  "updated": "2026-12-01",
+  "sourceFolderId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY",
+  "realms": {
+    "ardessa": {
+      "name": "Ardessa",
+      "description": "Six creatures of Ardessa, from the river and the Forest Court to the rooftops, markets and harbour of Vessara.",
+      "folderId": "1MnKcOluqLAvYwLxh0_dljjQK35jGy37x",
+      "documentId": "1IuqN1oEa1Hr_6-O_IKO2Nr3hDaXJsKvm",
+      "documentName": "Ardessa_Creature_Codex.docx"
+    },
+    "ternovya": {
+      "name": "Ternovya",
+      "description": "Six creatures of Ternovya, from exposed mountain passes and snowy fir forests to warm bathhouse walls and busy lift stations.",
+      "folderId": "1I4hlpbD1f9YTa5MGHUSQozcbR_TT5rsT",
+      "documentId": "1kpHJk_RVgx5672NAW4J17cD7-zPIbBnP",
+      "documentName": "Ternovya_Creature_Codex.docx"
+    },
+    "irdain": {
+      "name": "Irdain",
+      "description": "Six creatures of Irdain, from sunlit reefs and shell-built neighbourhoods to the deep ravines where Salt Glass lies exposed.",
+      "folderId": "1s0zmh-2zBc2RGds8rkWgUtEFO68UhGtU",
+      "documentId": "1btVewHlMzwXRhpscgpfwvfWSEB0AbDsX",
+      "documentName": "Irdain_Creature_Codex.docx"
+    }
+  },
+  "creatures": [
+    {
+      "id": "lanternback-toad",
+      "realm": "ardessa",
+      "number": "001",
+      "group": "River and Orchard",
+      "name": "Lanternback Toad",
+      "epithet": "The Little Rain Lantern",
+      "habitat": "Vessara's canals and the wetlands across the river",
+      "identification": "A palm-sized olive toad with a pale belly and round golden spots. In dry weather it passes for a patch of moss. Its spots light up one by one before rain and often stay lit through the first part of a shower.",
+      "fieldNote": "Vessaran children say one light means finish your game and three mean find a bridge. The toads are remarkably good at predicting rain and considerably less good at saying when.",
+      "favouriteThing": "The first fat drop of rain right between its eyes.",
+      "image": "assets/realms/ardessa/bestiary/lanternback-toad.png",
+      "preview": "assets/realms/ardessa/bestiary/lanternback-toad.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFileId": "1q-u0XZt0E87cAxgeSCM5nfQG6E0RwwWT",
+        "driveFolderId": "1MnKcOluqLAvYwLxh0_dljjQK35jGy37x",
+        "sourceName": "Lanternback Toad Codex Page-3.png",
+        "modifiedTime": "2026-11-30T20:48:22.076Z"
+      }
+    },
+    {
+      "id": "petalwing-hart",
+      "realm": "ardessa",
+      "number": "002",
+      "group": "River and Orchard",
+      "name": "Petalwing Hart",
+      "epithet": "The Orchard Daydreamer",
+      "habitat": "Old pear orchards and clearings near the Forest Court",
+      "identification": "A shy, slender deer with branching antlers. In spring, their outer layer lifts in thin, rosy curls. A ridge on the underside distinguishes them from fallen petals. Fresh curls retain the scent of whatever the hart last browsed.",
+      "fieldNote": "Ardessan perfumers prize curls found after the pear trees flower. Check low branches where the hart rubbed its antlers once it has moved on.",
+      "favouriteThing": "An undisturbed nap beneath a low pear branch.",
+      "image": "assets/realms/ardessa/bestiary/petalwing-hart.png",
+      "preview": "assets/realms/ardessa/bestiary/petalwing-hart.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFileId": "1PcpfdvLCHX0qm3Q5BTTJ0ehMu_VTsbtI",
+        "driveFolderId": "1MnKcOluqLAvYwLxh0_dljjQK35jGy37x",
+        "sourceName": "Petalwing Hart, Orchard Daydreamer-2.png",
+        "modifiedTime": "2026-11-30T20:48:21.222Z"
+      }
+    },
+    {
+      "id": "inkthief-marten",
+      "realm": "ardessa",
+      "number": "003",
+      "group": "Library and Rooftops",
+      "name": "Inkthief Marten",
+      "epithet": "The Library Menace",
+      "habitat": "Wooded riverbanks, orchard walls and the royal library",
+      "identification": "Look for chestnut fur, a cream throat and four naturally blue-black paws. In the wild it chews bitter bark. In Vessara it seeks out open pots of oak-gall ink. Nobody agrees on what draws it to either.",
+      "fieldNote": "The royal library leaves a cheap pot on the sill as a decoy. It mostly works, provided no one leaves a better pot uncapped inside.",
+      "favouriteThing": "The ink you were saving for something important.",
+      "image": "assets/realms/ardessa/bestiary/inkthief-marten.png",
+      "preview": "assets/realms/ardessa/bestiary/inkthief-marten.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFileId": "1578lMUBsp5izmZAvf6I7V2CWVqmnVrqN",
+        "driveFolderId": "1MnKcOluqLAvYwLxh0_dljjQK35jGy37x",
+        "sourceName": "Inkthief Marten's Library Mischief-1.png",
+        "modifiedTime": "2026-11-30T20:48:21.125Z"
+      }
+    },
+    {
+      "id": "tiletail-gecko",
+      "realm": "ardessa",
+      "number": "004",
+      "group": "Library and Rooftops",
+      "name": "Tiletail Gecko",
+      "epithet": "The Rooftop Sunbather",
+      "habitat": "Terracotta roofs and bakery eaves in Vessara",
+      "identification": "A small apricot-coloured gecko with cream freckles, broad sticky toes and a tail that looks like overlapping roof tiles. It basks on sun-warmed clay and curls its tail over its nose when it settles to sleep.",
+      "fieldNote": "Vessaran roofers tap each tile before lifting it to give any sleeping geckos time to scramble away.",
+      "favouriteThing": "The last warm tile on the roof.",
+      "image": "assets/realms/ardessa/bestiary/tiletail-gecko.png",
+      "preview": "assets/realms/ardessa/bestiary/tiletail-gecko.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFileId": "1uOKEi1RjmsXVduYaixa4jx5QcYR_Y7fR",
+        "driveFolderId": "1MnKcOluqLAvYwLxh0_dljjQK35jGy37x",
+        "sourceName": "Tiletail Gecko Rooftop Sunbather-3.png",
+        "modifiedTime": "2026-11-30T20:48:29.469Z"
+      }
+    },
+    {
+      "id": "crumbbell-sparrow",
+      "realm": "ardessa",
+      "number": "005",
+      "group": "Market and Harbour",
+      "name": "Crumbbell Sparrow",
+      "epithet": "The Market Regular",
+      "habitat": "Bread stalls and canal-side markets in Vessara",
+      "identification": "A round cream-and-chestnut sparrow with a honey-yellow throat and a chirp that sounds like a shop bell. It remembers which stalls hand out scraps and chimes from the awning until someone remembers it back.",
+      "fieldNote": "New bakers often turn around to greet a customer who isn't there. Look up before you call out.",
+      "favouriteThing": "A crumb just slightly too big to carry.",
+      "image": "assets/realms/ardessa/bestiary/crumbbell-sparrow.png",
+      "preview": "assets/realms/ardessa/bestiary/crumbbell-sparrow.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFileId": "1s2sY395wuZX2PZXlZWH6pGudOfvqTQMJ",
+        "driveFolderId": "1MnKcOluqLAvYwLxh0_dljjQK35jGy37x",
+        "sourceName": "Crumbbell Sparrow at the Vessaran Market-1.png",
+        "modifiedTime": "2026-11-30T20:48:28.342Z"
+      }
+    },
+    {
+      "id": "mooring-crab",
+      "realm": "ardessa",
+      "number": "006",
+      "group": "Market and Harbour",
+      "name": "Mooring Crab",
+      "epithet": "The Dockside Decorator",
+      "habitat": "Harbour steps and old mooring walls in Vessara",
+      "identification": "A small sea-green crab with peach-tipped pincers and a tuft of eelgrass on its shell. At low tide it decorates its hideaway with washed-up treasures, setting shells at the threshold and wedging ribbons into cracks overhead.",
+      "fieldNote": "Dockhands leave the occasional bright scrap beside the steps and check the next morning to see if it made the cut.",
+      "favouriteThing": "A ribbon long enough to trail dramatically behind it.",
+      "image": "assets/realms/ardessa/bestiary/mooring-crab.png",
+      "preview": "assets/realms/ardessa/bestiary/mooring-crab.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFileId": "1PNQXNPwp3DH8Unvd1boheslqkFpk3AY-",
+        "driveFolderId": "1MnKcOluqLAvYwLxh0_dljjQK35jGy37x",
+        "sourceName": "Mooring Crab, the Dockside Decorator-2.png",
+        "modifiedTime": "2026-11-30T20:48:28.847Z"
+      }
+    },
+    {
+      "id": "rimehorn-ibex",
+      "realm": "ternovya",
+      "number": "001",
+      "group": "Ridges and Fir Forests",
+      "name": "Rimehorn Ibex",
+      "epithet": "The Ridge Whistler",
+      "habitat": "High passes and exposed ridgelines",
+      "identification": "A stocky, silver-grey ibex with sweeping slate horns. Frost collects along the horn ridges, and a crosswind makes the icy fringe whistle. On exposed rock, the herd crouches low when the gusts pick up.",
+      "fieldNote": "Mountain guides listen for the whistle. If every ibex suddenly flattens itself against the rock, so does the guide.",
+      "favouriteThing": "A ledge with a view and absolutely no wind.",
+      "image": "assets/realms/ternovya/bestiary/rimehorn-ibex.png",
+      "preview": "assets/realms/ternovya/bestiary/rimehorn-ibex.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFileId": "16e7qzqU3TvQr0CR-pWONXZOXX1wrtnql",
+        "driveFolderId": "1I4hlpbD1f9YTa5MGHUSQozcbR_TT5rsT",
+        "sourceName": "Rimehorn Ibex, the Ridge Whistler-2.png",
+        "modifiedTime": "2026-11-30T20:50:01.395Z"
+      }
+    },
+    {
+      "id": "hushwing-owl",
+      "realm": "ternovya",
+      "number": "002",
+      "group": "Ridges and Fir Forests",
+      "name": "Hushwing Owl",
+      "epithet": "The Snowprint Sneak",
+      "habitat": "Snowy fir forests below the mountain forts",
+      "identification": "A round, dark owl with amber eyes and pale wing undersides that disappear against the snow. After a night's hunting, it sometimes leaves two neat wingprints flanking a small hole.",
+      "fieldNote": "Wardens mark known nesting trees on patrol maps so passing patrols can give them a wide berth in winter.",
+      "favouriteThing": "A branch that lets it see you before you see it.",
+      "image": "assets/realms/ternovya/bestiary/hushwing-owl.png",
+      "preview": "assets/realms/ternovya/bestiary/hushwing-owl.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFileId": "1MVTB-3gof-tvMPvxhl680LnKp-sdIoZS",
+        "driveFolderId": "1I4hlpbD1f9YTa5MGHUSQozcbR_TT5rsT",
+        "sourceName": "Hushwing Owl Snowprint Study-5.png",
+        "modifiedTime": "2026-11-30T20:50:03.146Z"
+      }
+    },
+    {
+      "id": "emberback-vole",
+      "realm": "ternovya",
+      "number": "003",
+      "group": "Bathhouses and Mountain Lifts",
+      "name": "Emberback Vole",
+      "epithet": "The Pipe Napper",
+      "habitat": "Geothermal springs and bathhouse walls",
+      "identification": "A rust-red vole that settles belly-down on the warmest stone it can find. It chews roots nearby, often leaving telltale scraps beside its sleeping spot.",
+      "fieldNote": "After a hard freeze, bathhouse keepers look for heaps of chewed roots. They sometimes trace a warm-water pipe everyone forgot was still running.",
+      "favouriteThing": "A heated doorstep with room to stretch all four paws.",
+      "image": "assets/realms/ternovya/bestiary/emberback-vole.png",
+      "preview": "assets/realms/ternovya/bestiary/emberback-vole.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFileId": "1boFF3j4qrMf4bra4fmMbU3nv1TkAG1lv",
+        "driveFolderId": "1I4hlpbD1f9YTa5MGHUSQozcbR_TT5rsT",
+        "sourceName": "Ternovya Emberback Vole Codex-4.png",
+        "modifiedTime": "2026-11-30T20:50:02.568Z"
+      }
+    },
+    {
+      "id": "gearlick-pika",
+      "realm": "ternovya",
+      "number": "004",
+      "group": "Bathhouses and Mountain Lifts",
+      "name": "Gearlick Pika",
+      "epithet": "The Lift Inspector",
+      "habitat": "Mountain lift stations",
+      "identification": "A round, blue-grey pika with small ears and a pale muzzle. It licks road salt from brass handrails and squeaks when a carriage pulls in.",
+      "fieldNote": "At one station, the attendants have started listening for the pika instead of watching the clock.",
+      "favouriteThing": "The corner of the railing the snow brush always misses.",
+      "image": "assets/realms/ternovya/bestiary/gearlick-pika.png",
+      "preview": "assets/realms/ternovya/bestiary/gearlick-pika.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFileId": "1zPI6b0hf_vNQOicnHOvIv5r8q2XbVrw9",
+        "driveFolderId": "1I4hlpbD1f9YTa5MGHUSQozcbR_TT5rsT",
+        "sourceName": "Ternovyan Gearlick Pika at the Lift-1.png",
+        "modifiedTime": "2026-11-30T20:50:00.465Z"
+      }
+    },
+    {
+      "id": "chimney-moth",
+      "realm": "ternovya",
+      "number": "005",
+      "group": "Eaves and Station Gables",
+      "name": "Chimney Moth",
+      "epithet": "The Hearth Visitor",
+      "habitat": "Kitchen windows and sheltered eaves",
+      "identification": "A fuzzy cream moth with charcoal wings and copper rings. Folded up, it looks like a tuft of soot. It shelters against warm masonry during the coldest hours and comes out as the kitchens begin to cool.",
+      "fieldNote": "Look under the eaves first. The copper markings are easier to spot when the moth opens its wings.",
+      "favouriteThing": "The sill above a stove that's been simmering all afternoon.",
+      "image": "assets/realms/ternovya/bestiary/chimney-moth.png",
+      "preview": "assets/realms/ternovya/bestiary/chimney-moth.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFileId": "14j2YswJ3avpOv0oJ1E3YlL24D_7uh7bz",
+        "driveFolderId": "1I4hlpbD1f9YTa5MGHUSQozcbR_TT5rsT",
+        "sourceName": "Chimney Moth of Ternovya-6.png",
+        "modifiedTime": "2026-11-30T20:50:03.878Z"
+      }
+    },
+    {
+      "id": "coilnest-jackdaw",
+      "realm": "ternovya",
+      "number": "006",
+      "group": "Eaves and Station Gables",
+      "name": "Coilnest Jackdaw",
+      "epithet": "The Station Tinkerer",
+      "habitat": "Workshop roofs and station gables",
+      "identification": "A blue-black jackdaw with a silver nape and pale blue eyes. It weaves discarded brass springs into its nest alongside twigs and wool.",
+      "fieldNote": "A poorly wedged coil can pop out halfway through the job. The bird scolds it all the way down, then hops after it and tries again.",
+      "favouriteThing": "A spring shiny enough to admire and stubborn enough to argue with.",
+      "image": "assets/realms/ternovya/bestiary/coilnest-jackdaw.png",
+      "preview": "assets/realms/ternovya/bestiary/coilnest-jackdaw.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFileId": "1Kox2OzvaP2BypBPI-3TeM7dBiU5p2gx0",
+        "driveFolderId": "1I4hlpbD1f9YTa5MGHUSQozcbR_TT5rsT",
+        "sourceName": "Coilnest jackdaw at Ternovyan station-3.png",
+        "modifiedTime": "2026-11-30T20:50:02.014Z"
+      }
+    },
+    {
+      "id": "ribbonbell",
+      "realm": "irdain",
+      "number": "001",
+      "group": "Reefs and Shelves",
+      "name": "Ribbonbell",
+      "epithet": "The Current Dancer",
+      "habitat": "Sheltered reefs and inhabited shallows",
+      "identification": "A translucent jelly with a scalloped bell and long, smoky lilac ribbons. When the current turns, the ribbons curl in close before streaming out in the new direction.",
+      "fieldNote": "Finfolk children learn to read the ribbons before they're allowed to swim beyond the reef. The lesson tends to stick once a current has carried off your lunch.",
+      "favouriteThing": "A slow drift through a sunlit reef arch.",
+      "image": "assets/realms/irdain/bestiary/ribbonbell.png",
+      "preview": "assets/realms/irdain/bestiary/ribbonbell.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFileId": "135eWjIkJqcVCA6KMSR039PAxKZQVslxC",
+        "driveFolderId": "1s0zmh-2zBc2RGds8rkWgUtEFO68UhGtU",
+        "sourceName": "Ribbonbell jellyfish field guide-1.png",
+        "modifiedTime": "2026-11-30T20:51:33.742Z"
+      }
+    },
+    {
+      "id": "vaultback-ray",
+      "realm": "irdain",
+      "number": "002",
+      "group": "Reefs and Shelves",
+      "name": "Vaultback Ray",
+      "epithet": "The Floating Garden",
+      "habitat": "Continental shelf and upper ravines",
+      "identification": "A broad slate-teal ray with a ridged back where soft coral takes hold. The coral sways when the ray banks, and no two gardens grow quite alike.",
+      "fieldNote": "Finfolk guides recognise individual rays by their gardens. One returns to the same ledge each year with a distinctive tuft of white coral above its left eye.",
+      "favouriteThing": "A ledge with just enough current to stir its garden.",
+      "image": "assets/realms/irdain/bestiary/vaultback-ray.png",
+      "preview": "assets/realms/irdain/bestiary/vaultback-ray.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFileId": "1gwgWDG5BTKsAFQTwq3RZB99KCvqGkDeG",
+        "driveFolderId": "1s0zmh-2zBc2RGds8rkWgUtEFO68UhGtU",
+        "sourceName": "Vaultback Ray field guide page-2.png",
+        "modifiedTime": "2026-11-30T20:51:34.511Z"
+      }
+    },
+    {
+      "id": "glasswake-eel",
+      "realm": "irdain",
+      "number": "003",
+      "group": "Ravines and Balconies",
+      "name": "Glasswake Eel",
+      "epithet": "The Ravine Scribbler",
+      "habitat": "Deep Salt Glass ravines",
+      "identification": "Nearly transparent in open water, this eel is easiest to spot by what it leaves behind. Exposed Salt Glass lights up briefly as the eel passes, tracing its route along the ravine wall.",
+      "fieldNote": "Miners sometimes recognise a familiar eel by its wake alone, right down to the sharp turn it makes at the end of its route.",
+      "favouriteThing": "The same quiet bend in the ravine, night after night.",
+      "image": "assets/realms/irdain/bestiary/glasswake-eel.png",
+      "preview": "assets/realms/irdain/bestiary/glasswake-eel.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFileId": "1iOrricLzx_JYiIXl5azb4oE8W8t3fFtJ",
+        "driveFolderId": "1s0zmh-2zBc2RGds8rkWgUtEFO68UhGtU",
+        "sourceName": "Glasswake Eel in the Salt Glass Ravine-6.png",
+        "modifiedTime": "2026-11-30T20:51:37.266Z"
+      }
+    },
+    {
+      "id": "pearlfin-seahorse",
+      "realm": "irdain",
+      "number": "004",
+      "group": "Ravines and Balconies",
+      "name": "Pearlfin Seahorse",
+      "epithet": "The Balcony Clinger",
+      "habitat": "Seagrass beds and shell balconies in Irdainian settlements",
+      "identification": "A small copper-rose seahorse with bony plates, a scalloped neck frill and a tail that curls around whatever is handy. It holds fast while it sleeps, even when the current picks up.",
+      "fieldNote": "Check the seaward side of a balcony rail for napping pearlfins. A young one may be hooked around another seahorse's tail instead.",
+      "favouriteThing": "A sheltered rail with a gentle sway.",
+      "image": "assets/realms/irdain/bestiary/pearlfin-seahorse.png",
+      "preview": "assets/realms/irdain/bestiary/pearlfin-seahorse.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFileId": "1G51iyneG2ZDVKMLlGo2hayRtB1JWmLTd",
+        "driveFolderId": "1s0zmh-2zBc2RGds8rkWgUtEFO68UhGtU",
+        "sourceName": "Pearlfin Seahorse Field Guide-4.png",
+        "modifiedTime": "2026-11-30T20:51:35.766Z"
+      }
+    },
+    {
+      "id": "blushcap-octopus",
+      "realm": "irdain",
+      "number": "005",
+      "group": "Market Arches and Reef Rocks",
+      "name": "Blushcap Octopus",
+      "epithet": "The Shy Little Doorman",
+      "habitat": "Shell-built markets and sheltered reef crevices",
+      "identification": "A small, mottled peach octopus with rounded ear fins and eight curling arms. It flushes a deeper coral pink when startled and pulls a scallop shell across the mouth of its den.",
+      "fieldNote": "If the shell moves a finger's width, wait. A curious blushcap will often peek out again before it decides whether to shut the door.",
+      "favouriteThing": "A shell door it can open just wide enough to spy on the market.",
+      "image": "assets/realms/irdain/bestiary/blushcap-octopus.png",
+      "preview": "assets/realms/irdain/bestiary/blushcap-octopus.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFileId": "1nLBAH-q_-ehuwQ6zI08tVaJuTZnzWIK1",
+        "driveFolderId": "1s0zmh-2zBc2RGds8rkWgUtEFO68UhGtU",
+        "sourceName": "Blushcap octopus field guide-5.png",
+        "modifiedTime": "2026-11-30T20:51:36.448Z"
+      }
+    },
+    {
+      "id": "velvetruff-slug",
+      "realm": "irdain",
+      "number": "006",
+      "group": "Market Arches and Reef Rocks",
+      "name": "Velvetruff Slug",
+      "epithet": "The Reef Florist",
+      "habitat": "Rocky reefs and sheltered coral ledges",
+      "identification": "A teal sea slug with a cream ruffle, two feathery sensory feelers and a red rosette of gills on its back. When disturbed, it tucks the gills away until the water settles.",
+      "fieldNote": "Look closely at the little red tufts among the reef rocks. If one is halfway across a pebble by the time you look back, it wasn't a flower.",
+      "favouriteThing": "Two pebbles just close enough to stretch across.",
+      "image": "assets/realms/irdain/bestiary/velvetruff-slug.png",
+      "preview": "assets/realms/irdain/bestiary/velvetruff-slug.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFileId": "1V1gUWli3rvKcMWOuiVhBzNiGWYJ8Em3o",
+        "driveFolderId": "1s0zmh-2zBc2RGds8rkWgUtEFO68UhGtU",
+        "sourceName": "Velvetruff slug codex-3.png",
+        "modifiedTime": "2026-11-30T20:51:35.044Z"
+      }
+    }
+  ]
+}

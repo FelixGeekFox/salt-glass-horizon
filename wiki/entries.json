@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "entries": [
     {
       "id": "world-overview",
@@ -347,7 +347,7 @@
           ]
         }
       ],
-      "related": ["vessara", "clover", "maksym", "reference-gallery"]
+      "related": ["vessara", "clover", "maksym", "bestiary", "reference-gallery"]
     },
     {
       "id": "vessara",
@@ -409,7 +409,7 @@
           ]
         }
       ],
-      "related": ["salt-glass", "world-overview", "reference-gallery"]
+      "related": ["salt-glass", "world-overview", "bestiary", "reference-gallery"]
     },
     {
       "id": "ternovya",
@@ -459,6 +459,7 @@
       ],
       "related": [
         "briar",
+        "bestiary",
         "reference-gallery",
         "shared-canon"
       ]
@@ -913,6 +914,45 @@
         }
       ],
       "related": ["saltstar-feast", "market-small-wonders", "shared-canon"]
+    },
+    {
+      "id": "bestiary",
+      "title": "The Bestiary",
+      "category": "World Guide",
+      "status": "Confirmed",
+      "kicker": "Illustrated creature codex",
+      "summary": "Eighteen approved creature field records from Ardessa, Ternovya, and Irdain, each with its habitat, identifying behaviour, field note, favourite thing, and illustrated plate.",
+      "image": "assets/realms/ardessa/bestiary/lanternback-toad.png",
+      "imageAlt": "Illustrated field-guide plate for the Lanternback Toad of Ardessa",
+      "imageNote": "Approved creature-codex plate. Select the image to open it at full resolution.",
+      "facts": [
+        { "label": "Total field records", "value": "Eighteen creatures" },
+        { "label": "Ardessa", "value": "Six creatures" },
+        { "label": "Ternovya", "value": "Six creatures" },
+        { "label": "Irdain", "value": "Six creatures" },
+        { "label": "Source", "value": "Approved illustrated field guides and creature codex documents" }
+      ],
+      "sections": [
+        {
+          "title": "A living field guide",
+          "paragraphs": [
+            "The Bestiary gathers the documented wildlife of all three realms into one illustrated directory. Every record preserves the supplied habitat, identification and behaviour, field note, and favourite thing from its approved creature codex.",
+            "Ardessa's records follow creatures through Vessara's canals, orchards, library, rooftops, markets, and harbour. Ternovya's range from exposed ridges and snowy forests to geothermal bathhouses, lift stations, eaves, and gables. Irdain's inhabit reefs, shelves, ravines, balconies, market arches, and coral ledges."
+          ]
+        },
+        {
+          "title": "Using the archive",
+          "paragraphs": [
+            "The master directory can be filtered by realm or searched by creature name, habitat, epithet, behaviour, or field note. Each realm also has its own six-creature Bestiary page from the matching resource hub.",
+            "These records establish the supplied creature details. They do not imply additional ecology, magical properties, ownership, domestication, or story outcomes beyond the approved codex text."
+          ]
+        }
+      ],
+      "externalLink": {
+        "href": "bestiary.html",
+        "label": "Open the full Bestiary →"
+      },
+      "related": ["ardessa", "ternovya", "irdain", "reference-gallery"]
     },
     {
       "id": "reference-gallery",

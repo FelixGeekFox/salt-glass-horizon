@@ -11,6 +11,7 @@ A public library of thread graphics, portrait overlays, prompt fragments, and ro
 - A filterable, searchable asset gallery with 21 initial resources
 - A searchable World Archive for lore, history, magic, places, culture, and text-only character profiles
 - A dedicated background/reference gallery grouped under Ardessa, Irdain, and Ternovya
+- A searchable illustrated Bestiary with 18 sourced creature field records and realm-specific directories
 - A Templates section with the full-resolution Character Introduction Template
 - Direct-link and Reddit Markdown copy tools
 - Downloadable, editable SVG starter assets
@@ -22,8 +23,9 @@ A public library of thread graphics, portrait overlays, prompt fragments, and ro
 
 - [`index.html`](index.html) — Three-card landing page for the primary archive areas
 - [`roleplay-assets.html`](roleplay-assets.html) — Regional gateway to the Ardessa, Ternovya, and Irdain visual-resource archives
-- [`ardessa.html`](ardessa.html), [`ternovya.html`](ternovya.html), [`irdain.html`](irdain.html) — Realm hubs for Places, Clothing and Style, and Races
-- `*-places.html`, `*-clothing-style.html`, `*-races.html` — Dedicated approved visual-reference collections for each realm
+- [`ardessa.html`](ardessa.html), [`ternovya.html`](ternovya.html), [`irdain.html`](irdain.html) — Realm hubs for Places, Clothing and Style, Races, and Bestiary records
+- `*-places.html`, `*-clothing-style.html`, `*-races.html`, `*-bestiary.html` — Dedicated approved visual-reference collections for each realm
+- [`bestiary.html`](bestiary.html) — Complete filterable creature directory with selected field-record profiles
 - [`templates.html`](templates.html) — Official reusable layouts and download tools
 - [`wiki.html`](wiki.html) — Illustrated Wiki gateway for realms and world resources
 - [`lore.html`](lore.html) — Searchable lore archive with canon-status labels and hash-linked entries; legacy `wiki.html#entry` links redirect here
