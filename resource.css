@@ -49,9 +49,7 @@ a:focus-visible,button:focus-visible { outline:2px solid var(--archive-gold); ou
 
 .resource-breadcrumbs { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:24px; color:rgba(255,243,220,.5); font-size:9px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
 .resource-breadcrumbs a { color:var(--archive-gold); text-decoration:none; }
-.resource-gallery { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
-.resource-gallery:has(> .resource-card:only-child) { grid-template-columns:minmax(0,680px); }
-.resource-gallery:has(> .resource-card:nth-child(2):last-child) { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.resource-gallery { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; }
 .resource-card { overflow:hidden; background:linear-gradient(150deg,rgba(37,43,88,.9),rgba(18,22,51,.98)); border:1px solid var(--archive-line); border-radius:16px 16px 3px 3px; box-shadow:0 20px 50px rgba(0,0,0,.25); }
 .resource-card-preview { position:relative; display:block; width:100%; padding:0; overflow:hidden; background:#090c22; border:0; cursor:zoom-in; }
 .resource-card-preview img { width:100%; aspect-ratio:16/10; object-fit:cover; transition:transform .4s ease; }
@@ -80,7 +78,8 @@ a:focus-visible,button:focus-visible { outline:2px solid var(--archive-gold); ou
 .resource-footer a { color:var(--archive-gold); text-decoration:none; }
 
 @media (max-width:960px) {
-  .realm-category-grid,.resource-gallery { grid-template-columns:1fr; }
+  .realm-category-grid { grid-template-columns:1fr; }
+  .resource-gallery { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .realm-category-card { min-height:410px; }
   .resource-card { display:grid; grid-template-columns:minmax(260px,.8fr) 1fr; }
   .resource-card.is-portrait { grid-template-columns:minmax(250px,.6fr) 1fr; }
@@ -91,6 +90,7 @@ a:focus-visible,button:focus-visible { outline:2px solid var(--archive-gold); ou
   .resource-hero h1 { font-size:58px; }
   .resource-section { padding:70px 18px 80px; }
   .resource-section-heading { grid-template-columns:1fr; gap:16px; }
+  .resource-gallery { grid-template-columns:1fr; }
   .resource-card,.resource-card.is-portrait { display:block; }
   .resource-card-preview img { aspect-ratio:16/10; }
   .resource-card.is-portrait .resource-card-preview img { aspect-ratio:3/4; }

@@ -139,9 +139,8 @@ function renderEntry(entry) {
   badge.dataset.status = entry.status;
   badge.append(el("span", `status-dot ${statusClass[entry.status]}`), document.createTextNode(entry.status));
   header.append(heading, badge);
-  fragment.append(header);
-
   if (entry.category === "Characters") fragment.append(buildCharacterDirectory(entry.id));
+  fragment.append(header);
 
   let imageFigure = null;
   if (entry.image) {

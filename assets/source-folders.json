@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "description": "Approved source roots monitored by the Salt Glass Horizon asset sync.",
+  "sources": [
+    {
+      "id": "character-introductions",
+      "provider": "google-drive",
+      "folderId": "1iRKGt0HNAkUL0ErrguYJ-6YgoGRRdWz-",
+      "recursive": true,
+      "destinations": ["Lore Archive character entries"]
+    },
+    {
+      "id": "volume-zero",
+      "provider": "google-drive",
+      "folderId": "1zui8PZx_b5ox_jxSX8QQAQ7iWXSAuylo",
+      "recursive": true,
+      "destinations": ["Comics archive", "Volume 0 reader"]
+    },
+    {
+      "id": "ternovya-places",
+      "provider": "google-drive",
+      "folderId": "1ZxM3kyoxIvAizJbixvfT97qMvxAhzqid",
+      "recursive": true,
+      "destinations": ["Realm Assets / Ternovya / Places"]
+    },
+    {
+      "id": "approved-local-assets",
+      "provider": "local-filesystem",
+      "path": "C:\\Users\\EliteBook\\OneDrive\\Ryuu\\Projects\\rSaltGlassHorizon\\Assets",
+      "recursive": true,
+      "destinations": ["Realm Assets", "Lore Archive", "Comics", "Site artwork"]
+    }
+  ],
+  "syncPolicy": {
+    "identity": "Compare Google Drive file IDs and modified timestamps before filenames.",
+    "deletions": "Never remove published material automatically when a source disappears.",
+    "thumbnails": "Preserve originals and generate WebP thumbnails with a maximum 900 px long edge.",
+    "canon": "Do not infer prose canon, character identity, or relationships from artwork alone."
+  }
+}
