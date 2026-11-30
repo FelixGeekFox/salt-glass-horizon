@@ -24,6 +24,14 @@
       "documentId": "1btVewHlMzwXRhpscgpfwvfWSEB0AbDsX",
       "documentName": "Irdain_Creature_Codex.docx"
     },
+    "forest-court": {
+      "name": "The Forest Court",
+      "description": "Six creatures of the deep Forest Court, from fern banks and ancient roots to high ravine branches and shaded springs.",
+      "driveFolderId": "1x34ZznOh5viAdZzewlMRQJLqPyXyv-sA",
+      "documentId": "1BBqnFkS_Oy1tauMmw_HBN8UnIKg62nw8",
+      "documentName": "Ardessa_Creature_Codex_Deep_Forest.docx",
+      "documentSha256": "88fa932caabfc2c20b39a26a5e06c8db0d7d32174f1abc413f95e6420c766508"
+    },
     "urban": {
       "name": "Towns & Cities",
       "description": "Five little neighbours first documented in Vessara and also encountered in towns and cities across the realms.",
@@ -428,6 +436,144 @@
         "driveFolderId": "1s0zmh-2zBc2RGds8rkWgUtEFO68UhGtU",
         "sourceName": "Velvetruff slug codex-3.png",
         "modifiedTime": "2026-11-30T20:51:35.044Z"
+      }
+    },
+    {
+      "id": "fernmantle-lynx",
+      "realm": "forest-court",
+      "number": "012",
+      "group": "Fern Banks and Fallen Branches",
+      "name": "Fernmantle Lynx",
+      "epithet": "The Green Shadow",
+      "habitat": "Fern banks and fallen timber beneath old-growth trees",
+      "identification": "A small russet lynx with dark spots, broad paws and a short tail. Fern-shaped green markings break up the outline of its back when it crouches in the undergrowth.",
+      "fieldNote": "Its black ear tufts usually give it away first. Watch the top of a fern bank rather than searching at ground level.",
+      "favouriteThing": "A mossy log with a view through the ferns.",
+      "image": "assets/realms/forest-court/bestiary/fernmantle-lynx.png",
+      "preview": "assets/realms/forest-court/bestiary/fernmantle-lynx.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFolderId": "1x34ZznOh5viAdZzewlMRQJLqPyXyv-sA",
+        "driveFileId": "1FYSrhVgpca3doDPZELOdtQkznTBnmIUR",
+        "sourceName": "Cute Fernmantle Lynx Codex-2.png",
+        "modifiedTime": "2026-11-30T22:45:28.622Z",
+        "sha256": "2acf5fb73c74287b35b5ad9ec1fbffba7839b81ad0df8251e08024659e7732e1"
+      }
+    },
+    {
+      "id": "raincup-snail",
+      "realm": "forest-court",
+      "number": "013",
+      "group": "Fern Banks and Fallen Branches",
+      "name": "Raincup Snail",
+      "epithet": "The Canopy Cistern",
+      "habitat": "Fallen branches in damp evergreen hollows",
+      "identification": "A plump woodland snail with a banded spiral shell. The outer lip flares into a little moss-rimmed cup that holds rainwater through dry spells.",
+      "fieldNote": "Look beneath dripping branches after rain. The tiny pool may catch the light before you notice the snail carrying it.",
+      "favouriteThing": "The steady drip from the end of a branch.",
+      "image": "assets/realms/forest-court/bestiary/raincup-snail.png",
+      "preview": "assets/realms/forest-court/bestiary/raincup-snail.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFolderId": "1x34ZznOh5viAdZzewlMRQJLqPyXyv-sA",
+        "driveFileId": "1mXryH1O-cOGPSRmtKBd_QuryaJ6I2SUS",
+        "sourceName": "Chibi Raincup Snail Codex-4.png",
+        "modifiedTime": "2026-11-30T22:45:30.079Z",
+        "sha256": "916f9e5797853fc00a21cae6264ab683ee09a4f8f74b900e328afcc579fd1320"
+      }
+    },
+    {
+      "id": "rootbell-burrower",
+      "realm": "forest-court",
+      "number": "014",
+      "group": "Hollow Roots and Old Trunks",
+      "name": "Rootbell Burrower",
+      "epithet": "The Hollow Tapper",
+      "habitat": "Earthen chambers beneath the roots of ancient trees",
+      "identification": "A round, mole-like digger with velvet-brown fur, a blunt pink nose and broad, fan-shaped forepaws. It taps hollow roots, which carry the sound farther than you'd expect.",
+      "fieldNote": "If you hear two sets of taps, listen from where you are. Another burrower may be answering from the far side of the tree.",
+      "favouriteThing": "A nap in a root chamber lined with dry leaves.",
+      "image": "assets/realms/forest-court/bestiary/rootbell-burrower.png",
+      "preview": "assets/realms/forest-court/bestiary/rootbell-burrower.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFolderId": "1x34ZznOh5viAdZzewlMRQJLqPyXyv-sA",
+        "driveFileId": "1Z1ZDA8bgNOLAULbUKP7O-9XNwv857K9n",
+        "sourceName": "Adorable Rootbell Burrower Codex Page-5.png",
+        "modifiedTime": "2026-11-30T22:45:30.804Z",
+        "sha256": "d24fa6bb1a3e075c3a845b9c88cd5be88ee227ebf09622ea8466c9ecbb6b59f1"
+      }
+    },
+    {
+      "id": "sapglass-beetle",
+      "realm": "forest-court",
+      "number": "015",
+      "group": "Hollow Roots and Old Trunks",
+      "name": "Sapglass Beetle",
+      "epithet": "The Amber Keeper",
+      "habitat": "Resin-streaked trunks in the old forest",
+      "identification": "This thumb-length beetle has a bark-brown head and translucent amber wing covers with tiny bubbles inside. When it holds still, it looks almost exactly like a drop of resin.",
+      "fieldNote": "Watch for the antennae. Just before takeoff, it lifts its amber covers to unfold a pair of fine flight wings.",
+      "favouriteThing": "A shaft of sun on an otherwise shady trunk.",
+      "image": "assets/realms/forest-court/bestiary/sapglass-beetle.png",
+      "preview": "assets/realms/forest-court/bestiary/sapglass-beetle.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFolderId": "1x34ZznOh5viAdZzewlMRQJLqPyXyv-sA",
+        "driveFileId": "1AeXPnUFdRcD1Fi5XY7bhT-B97mwruVa6",
+        "sourceName": "Chibi sapglass beetle codex-6.png",
+        "modifiedTime": "2026-11-30T22:45:31.581Z",
+        "sha256": "bedf3ef256c706ffd3d905f308b8dfb5166cc5152d7cdd487327a5306a5eae9d"
+      }
+    },
+    {
+      "id": "mossbridge-glider",
+      "realm": "forest-court",
+      "number": "016",
+      "group": "Ravines and Springs",
+      "name": "Mossbridge Glider",
+      "epithet": "The Ravine Crosser",
+      "habitat": "High branches above narrow forest ravines",
+      "identification": "A small brown glider with a cream belly, a broad tail and olive membranes stretching from wrists to ankles. It often hangs head-down before launching, then sails from trunk to trunk.",
+      "fieldNote": "A glider pressed flat against the bark is easy to miss. Look for its tail hanging below a branch over the water.",
+      "favouriteThing": "A crossing with a soft, mossy landing.",
+      "image": "assets/realms/forest-court/bestiary/mossbridge-glider.png",
+      "preview": "assets/realms/forest-court/bestiary/mossbridge-glider.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFolderId": "1x34ZznOh5viAdZzewlMRQJLqPyXyv-sA",
+        "driveFileId": "1QVjCodSmfVBLlpsY1UxRMPmFltx4cjy3",
+        "sourceName": "Mossbridge Glider’s Joyful Launch-7.png",
+        "modifiedTime": "2026-11-30T22:45:32.352Z",
+        "sha256": "d542652b1a1da5d6f8ac53b41e90eaf4e045e2e87a837c61e3f58fa4259cf8d0"
+      }
+    },
+    {
+      "id": "veilback-salamander",
+      "realm": "forest-court",
+      "number": "017",
+      "group": "Ravines and Springs",
+      "name": "Veilback Salamander",
+      "epithet": "The Seep Keeper",
+      "habitat": "Shaded springs and trickling shale shelves",
+      "identification": "A short-legged slate-grey salamander with amber eyes and a single tapering tail. In running water it raises the thin, copper-edged fin that follows its back and tail.",
+      "fieldNote": "Look where a trickle emerges from beneath a root. The fin can catch the light even when the rest of the salamander blends into the shale.",
+      "favouriteThing": "A cool trickle over a flat stone.",
+      "image": "assets/realms/forest-court/bestiary/veilback-salamander.png",
+      "preview": "assets/realms/forest-court/bestiary/veilback-salamander.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "driveFolderId": "1x34ZznOh5viAdZzewlMRQJLqPyXyv-sA",
+        "driveFileId": "15Ro4Ppm-JsSnaMpoKAkjCVZQy6gmoZaZ",
+        "sourceName": "Chibi Veilback Salamander Codex-3.png",
+        "modifiedTime": "2026-11-30T22:45:29.389Z",
+        "sha256": "1d9f3053493ac5896953d39e807a2621f3558e6b2237bcf2efa2ae35526d0980"
       }
     },
     {

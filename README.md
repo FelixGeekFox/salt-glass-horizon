@@ -10,8 +10,8 @@ A public library of thread graphics, portrait overlays, prompt fragments, and ro
 
 - A filterable, searchable asset gallery with 21 initial resources
 - A searchable World Archive for lore, history, magic, places, culture, and text-only character profiles
-- A dedicated background/reference gallery grouped under Ardessa, Irdain, and Ternovya
-- A searchable illustrated Bestiary with 23 sourced creature field records, realm-specific directories, and a shared Towns & Cities collection
+- A dedicated background/reference gallery grouped under Ardessa, the Forest Court, Irdain, and Ternovya
+- A searchable illustrated Bestiary with 29 sourced creature field records, realm-specific directories, and a shared Towns & Cities collection
 - A Templates section with the full-resolution Character Introduction Template
 - Direct-link and Reddit Markdown copy tools
 - Downloadable, editable SVG starter assets
@@ -22,8 +22,8 @@ A public library of thread graphics, portrait overlays, prompt fragments, and ro
 ## Site map
 
 - [`index.html`](index.html) — Three-card landing page for the primary archive areas
-- [`roleplay-assets.html`](roleplay-assets.html) — Regional gateway to the Ardessa, Ternovya, and Irdain visual-resource archives
-- [`ardessa.html`](ardessa.html), [`ternovya.html`](ternovya.html), [`irdain.html`](irdain.html) — Realm hubs for Places, Clothing and Style, Races, and Bestiary records
+- [`roleplay-assets.html`](roleplay-assets.html) — Regional gateway to the Ardessa, Forest Court, Ternovya, and Irdain visual-resource archives
+- [`ardessa.html`](ardessa.html), [`forest-court.html`](forest-court.html), [`ternovya.html`](ternovya.html), [`irdain.html`](irdain.html) — Realm hubs for Places, Clothing and Style, Races, and Bestiary records
 - `*-places.html`, `*-clothing-style.html`, `*-races.html`, `*-bestiary.html` — Dedicated approved visual-reference collections for each realm
 - [`bestiary.html`](bestiary.html) — Complete filterable creature directory with selected field-record profiles
 - [`templates.html`](templates.html) — Official reusable layouts and download tools
@@ -74,7 +74,7 @@ The site follows Salt Glass Horizon visual identity v1.0:
 
 - **Palette:** Midnight `#071B43`, Royal Blue `#092E83`, Glacial Blue `#77B9F0`, Saltglass `#35D6F1`, Aurora `#7861CF`, Starlight `#F2CC81`, and Pearl `#FFF3DA`
 - **Typography:** Cinzel for display, Cormorant Garamond for editorial text, and Inter for body copy
-- **Regional expression:** Ardessa uses warm stone, greenery, and lantern gold; Irdain uses deep ocean and luminous cyan; Ternovya uses glacial blue, steel, and warm metal
+- **Regional expression:** Ardessa uses warm stone, greenery, and lantern gold; the Forest Court uses old oak, moss, bronze, and amber; Irdain uses deep ocean and luminous cyan; Ternovya uses glacial blue, steel, and warm metal
 - **Voice:** warm, curious, immersive, inclusive, collaborative, and protective of character autonomy
 
 ## Usage and credit

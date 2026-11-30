@@ -28,7 +28,7 @@
       "provider": "google-drive",
       "folderId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY",
       "recursive": true,
-      "destinations": ["Full Bestiary", "Realm Assets / Bestiary", "Wiki / Bestiary"]
+      "destinations": ["Full Bestiary", "Realm Assets / Bestiary", "Realm Assets / The Forest Court", "Wiki / Bestiary", "Wiki / The Forest Court", "Reference Gallery"]
     },
     {
       "id": "approved-local-assets",

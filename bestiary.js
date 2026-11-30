@@ -2,8 +2,8 @@
   "use strict";
 
   const scope = document.body.dataset.realm || "all";
-  const realmOrder = ["ardessa", "ternovya", "irdain", "urban"];
-  const realmNames = { ardessa: "Ardessa", ternovya: "Ternovya", irdain: "Irdain", urban: "Towns & Cities" };
+  const realmOrder = ["ardessa", "ternovya", "irdain", "forest-court", "urban"];
+  const realmNames = { ardessa: "Ardessa", ternovya: "Ternovya", irdain: "Irdain", "forest-court": "The Forest Court", urban: "Towns & Cities" };
   const state = { data: null, filter: scope, search: "", currentId: "" };
 
   const els = {
@@ -52,7 +52,7 @@
     if (scope === "all") {
       els.eyebrow.textContent = "Illustrated field guide";
       els.title.textContent = "The Bestiary";
-      els.intro.textContent = "Twenty-three documented creatures from the rivers, ridges, reefs, rooftops, ravines, and shared city streets of Salt Glass Horizon.";
+      els.intro.textContent = "Twenty-nine documented creatures from the rivers, ridges, reefs, rooftops, deep forests, and shared city streets of Salt Glass Horizon.";
       els.realmLink.hidden = true;
       return;
     }
@@ -154,7 +154,7 @@
     imageLink.setAttribute("aria-label", `Open the full-resolution ${creature.name} plate`);
     const image = document.createElement("img");
     image.src = creature.preview;
-    image.alt = `${creature.name}, ${creature.epithet.toLocaleLowerCase()}, from the ${realmNames[creature.realm]} creature codex`;
+    image.alt = `${creature.name}, ${creature.epithet.toLocaleLowerCase()}, from ${realmNames[creature.realm]} creature codex`;
     image.width = 675;
     image.height = 900;
     imageLink.append(image);
@@ -244,7 +244,7 @@
 
   async function loadBestiary() {
     try {
-      const response = await fetch("assets/bestiary.json?v=2");
+      const response = await fetch("assets/bestiary.json?v=3");
       if (!response.ok) throw new Error(`Bestiary returned ${response.status}`);
       state.data = await response.json();
       renderHeader();

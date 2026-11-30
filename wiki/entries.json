@@ -62,7 +62,7 @@
       "category": "World Guide",
       "status": "Confirmed",
       "kicker": "Brand guide v1.0",
-      "summary": "Cinematic illustrated fantasy, luminous coastal magic, and a palette that connects warm Ardessa, submerged Irdain, and glacial Ternovya.",
+      "summary": "Cinematic illustrated fantasy, luminous coastal magic, and a palette connecting urban Ardessa, its woodland Forest Court, submerged Irdain, and glacial Ternovya.",
       "image": "assets/site/brand-banner.webp",
       "imageAlt": "Salt Glass Horizon wordmark above warm coastal and glacial mountain realms",
       "imageNote": "Official visual-identity banner from the Salt Glass Horizon brand guide.",
@@ -83,7 +83,7 @@
           "title": "Art direction",
           "paragraphs": [
             "Salt Glass Horizon uses cinematic fantasy with clean anime-inspired illustration, smooth textures, and luminous lighting. Coastal stone cities, snowy peaks, auroras, and submerged crystals create a shared visual language.",
-            "Regional expression remains distinct: Ardessa uses warm stone, greenery, and lantern gold; Irdain uses deep ocean and luminous cyan; Ternovya uses glacial blue, steel, and warm metal."
+            "Regional expression remains distinct: Vessara and wider Ardessa use warm stone, coastal colour, greenery, and lantern gold; the Forest Court leans into old oak, moss, woven wool, bronze, and amber light; Irdain uses deep ocean and luminous cyan; Ternovya uses glacial blue, steel, and warm metal."
           ]
         },
         {
@@ -94,7 +94,7 @@
           ]
         }
       ],
-      "related": ["world-overview", "shared-canon", "ardessa", "irdain", "ternovya"]
+      "related": ["world-overview", "shared-canon", "ardessa", "forest-court", "irdain", "ternovya"]
     },
     {
       "id": "shared-canon",
@@ -239,7 +239,7 @@
       "category": "Culture & Events",
       "status": "Confirmed",
       "kicker": "Character creation guide",
-      "summary": "Humans live across the setting, alongside named Greenkin of Ardessa, peoples of the deep in Irdain, and mountain peoples of Ternovya.",
+      "summary": "A guide to everyday life across three realms through four places: Vessara, the Forest Court, Irdain, and Ternovya.",
       "facts": [
         {
           "label": "Across the setting",
@@ -260,13 +260,17 @@
         {
           "label": "Character freedom",
           "value": "The guide is a starting point, not a restrictive menu"
+        },
+        {
+          "label": "Places covered",
+          "value": "Vessara, the Forest Court, Irdain, and Ternovya"
         }
       ],
     "galleryTitle": "Race reference guides",
     "gallery": [
       {
         "title": "Greenkin of Ardessa",
-        "src": "assets/realms/ardessa/races/seven-human-fae-of-vessara.webp",
+        "src": "assets/realms/forest-court/races/greenkin-of-ardessa.webp",
         "alt": "Illustrated compendium of the seven Greenkin peoples of Ardessa"
       },
       {
@@ -284,13 +288,15 @@
         {
           "title": "Humans",
           "paragraphs": [
-            "Human characters may come from Ardessa, Ternovya, or elsewhere in the setting."
+            "Humans live throughout the setting alongside Greenkin, birdfolk, dragonborn, sea-kin, elves, dwarves, snow-leopardkin, and other peoples. Place, household, trade, chosen community, and family history can matter as much as ancestry.",
+            "The customs in this guide are starting points for characters, not rules about how everyone from a place behaves."
           ]
         },
         {
-          "title": "Ardessa · Greenkin",
+          "title": "Ardessa and the Forest Court · Greenkin",
           "paragraphs": [
-            "Ardessa's published Greenkin include Briarfox with tall fox ears and sweeping tails; Fernhart with deer-like dappling and optional antlers; Bramblehare with long hare ears and powerful hind legs; Duskwing with wide eyes and feathered arms; Pinebough with golden throats and long marten tails; Roottusk with bristled crests and curved tusks; and Mosswhistle with wide-set eyes and webbed hands."
+            "Ardessa's published Greenkin include Briarfox with tall fox ears and sweeping tails; Fernhart with deer-like dappling and optional antlers; Bramblehare with long hare ears and powerful hind legs; Duskwing with wide eyes and feathered arms; Pinebough with golden throats and long marten tails; Roottusk with bristled crests and curved tusks; and Mosswhistle with wide-set eyes and webbed hands.",
+            "The Forest Court is home to Greenkin, including Bramblehares, alongside human neighbours and other residents. Some households have ties to both banks of the river."
           ]
         },
         {
@@ -306,6 +312,13 @@
           ]
         },
         {
+          "title": "Everyday life across four places",
+          "paragraphs": [
+            "Vessara is a multicultural capital shaped by its harbour, market, palace, and families with roots across the setting. The Forest Court is a smaller woodland community across the river, where kinship, trade, shared work, and regular crossings connect it to the city.",
+            "Irdain is a network of submerged ravine settlements rather than one city with a single outlook. Ternovya stretches from a rugged coast into snowy passes and forested valleys, with Derzhovar drawing apprentices, merchants, engineers, and officials from across the empire."
+          ]
+        },
+        {
           "title": "Creating beyond the list",
           "paragraphs": [
             "These compendiums are starting points, not a character-creation menu that everyone must follow. Writers may invent their own kin or create characters of mixed heritage, provided the idea remains grounded in Salt Glass Horizon and any change to established shared canon is discussed with the moderators."
@@ -314,6 +327,7 @@
       ],
       "related": [
         "ardessa",
+        "forest-court",
         "irdain",
         "ternovya",
         "shared-canon"
@@ -325,7 +339,7 @@
       "category": "Places",
       "status": "Confirmed",
       "kicker": "Coastal kingdom",
-      "summary": "A coastal kingdom of rivers, forests, maritime life, and old stone architecture, governed as a hereditary monarchy from Vessara.",
+      "summary": "A coastal kingdom whose capital, Vessara, and woodland Forest Court stand on opposite banks of the same river.",
       "image": "assets/locations/ardessa/ardessas-palace-at-the-confluence.webp",
       "imageAlt": "Ardessa's palace rising where waterways meet",
       "imageNote": "Visual reference: Ardessa's Palace at the Confluence.",
@@ -343,11 +357,12 @@
           "title": "Known profile",
           "paragraphs": [
             "Ardessa is a coastal kingdom associated with rivers, forests, maritime life, and old stone architecture. Its capital is Vessara, its people are Ardessan, and its government is a hereditary monarchy. It was founded 412 years before the currently referenced setting period, although an exact calendar year has not been established.",
-            "The kingdom's motto is ‘Through wisdom, we endure.’ Felix's approved project library includes the royal palace, palace gardens, harbour, marketplace, tidal beach, outer forest, and forest village centre. The forest court is home to Maksym; its political status, borders, and governance still require confirmation."
+            "Vessara and the Forest Court are both in Ardessa, on opposite banks of the same river. Vessara is the multicultural capital; the Forest Court is a smaller woodland community close enough to trade with the city while maintaining its own rhythms of work, kinship, and shared life.",
+            "The kingdom's motto is ‘Through wisdom, we endure.’ The exact administrative status, borders, and internal governance of the Forest Court remain open beyond its confirmed place within Ardessa."
           ]
         }
       ],
-      "related": ["vessara", "clover", "maksym", "bestiary", "reference-gallery"]
+      "related": ["vessara", "forest-court", "clover", "maksym", "bestiary", "reference-gallery"]
     },
     {
       "id": "vessara",
@@ -355,69 +370,179 @@
       "category": "Places",
       "status": "Confirmed",
       "kicker": "Capital of Ardessa",
-      "summary": "The coastal capital of Ardessa, represented by a working harbour, sunlit market square, and tidal beach at blue hour.",
+      "summary": "The multicultural coastal capital of Ardessa, where rivers meet the sea and harbour, market, palace, and overseas traditions shape everyday life.",
       "image": "assets/locations/ardessa/vessaras-working-harbour-at-golden-hour.webp",
       "imageAlt": "Vessara's working harbour in warm golden light",
       "imageNote": "Visual reference: Vessara's Working Harbour at Golden Hour.",
       "facts": [
-        { "label": "Named references", "value": "Market Square, Tidal Beach, Working Harbour" },
+        { "label": "Named references", "value": "Market Square, Tidal Beach, Working Harbour, Dockyards, terrace, river landing, artisan alley, and estuary inn" },
         { "label": "Kingdom", "value": "Ardessa" },
         { "label": "Role", "value": "Capital" },
-        { "label": "Formal history", "value": "Awaiting canon" }
+        { "label": "Community", "value": "Ardessan humans, Greenkin, birdfolk, dragonborn, overseas families, sea-kin visitors, and sailors" },
+        { "label": "Everyday dress", "value": "Linen sleeves, fitted waistcoats, cloth sashes, and waxed canvas on the quay" }
+      ],
+      "galleryTitle": "Everyday Vessara",
+      "gallery": [
+        { "title": "Vessara Terrace at Blue Hour", "src": "assets/locations/ardessa/vessara-terrace-at-blue-hour.webp", "alt": "A Vessaran terrace overlooking the waterways at blue hour" },
+        { "title": "Forest Court River Landing", "src": "assets/locations/ardessa/vessara-forest-court-river-landing.webp", "alt": "The Vessaran river landing used for crossings towards the Forest Court" },
+        { "title": "Potter and Dyer Alley", "src": "assets/locations/ardessa/vessara-potter-and-dyer-alley.webp", "alt": "A working Vessaran alley lined with potters and dyers" },
+        { "title": "Lanternlit Inn by the Estuary", "src": "assets/locations/ardessa/lanternlit-inn-by-the-estuary.webp", "alt": "A warm lanternlit inn beside the Ardessan estuary" }
       ],
       "sections": [
         {
-          "title": "What the archive confirms",
+          "title": "People and belonging",
           "paragraphs": [
-            "Vessara is the capital of Ardessa. It appears across three background references: a sunlit market square, a tidal beach at blue hour, and a working harbour at golden hour.",
-            "The archive does not yet contain a detailed civic history, districts, population, economy, or system of local government."
+            "Vessara grew where the rivers meet the sea. Ardessan humans, Greenkin, birdfolk, and dragonborn are part of everyday city life, alongside families with roots in Ternovya and elsewhere. Sea-kin visitors from Irdain and sailors from farther shores add to the mix.",
+            "Belonging can be intensely local. A resident may answer a question about where they come from with a harbour street rather than a realm, and a family can keep an overseas tradition while still thinking of Market Square as home."
+          ]
+        },
+        {
+          "title": "Daily life and dress",
+          "paragraphs": [
+            "The harbour and dockyards set their clocks by the tide. Shipwrights work beneath terracotta-roofed sheds, fishmongers climb towards Market Square, sellers switch languages mid-bargain, and local food sits beside traditions carried from abroad.",
+            "Linen sleeves, fitted waistcoats, and cloth sashes suit the warm city. Waxed canvas handles spray on the quay. Palace formality uses finer cloth and clover embroidery without abandoning the city's basic silhouette."
+          ]
+        },
+        {
+          "title": "Customs and tensions",
+          "paragraphs": [
+            "Around the quay, keeping your word and showing up when promised carries weight. At court, surname and accent can still affect who is heard, making Vessara genuinely welcoming without making it fair to everyone.",
+            "During Saltstar, the Market of Small Wonders draws artisans and visitors from across Ardessa. Evening lanterns hang above open-air stalls in Vessara's warm weather rather than over snowy streets."
+          ]
+        },
+        {
+          "title": "A place to start",
+          "paragraphs": [
+            "A shipwright's apprentice carries a repaired keepsake up the market steps to find its owner. They know the family's stall but not which language to use when they knock."
           ]
         }
       ],
-      "related": ["ardessa", "reference-gallery"]
+      "related": ["ardessa", "forest-court", "peoples", "reference-gallery"]
+    },
+    {
+      "id": "forest-court",
+      "title": "The Forest Court",
+      "category": "Places",
+      "status": "Confirmed",
+      "kicker": "Woodland community within Ardessa",
+      "summary": "A close-knit woodland community across the river from Vessara, connected to the capital by trade, kinship, labour, and regular crossings.",
+      "image": "assets/wiki/realm-forest-court.webp",
+      "imageAlt": "The Forest Court gathered among old oaks in golden woodland light",
+      "imageNote": "Visual reference: the Forest Court in golden light.",
+      "facts": [
+        { "label": "Realm", "value": "Ardessa" },
+        { "label": "Relationship to Vessara", "value": "Across the same river; closely connected by trade and households with ties to both banks" },
+        { "label": "Community", "value": "Greenkin, including Bramblehares, human neighbours, and other residents" },
+        { "label": "Named places", "value": "The green, communal well, Old Oak, Court Hall, exchange stall, and woodland footbridge" },
+        { "label": "Everyday work", "value": "Gardening, herb gathering, woodwork, cloth repair, weaving, and market trade" },
+        { "label": "Visual direction", "value": "Old oak, moss, oakleaf embroidery, bronze, wool, and amber light" }
+      ],
+      "galleryTitle": "Forest Court references",
+      "gallery": [
+        { "title": "The Forest Court in Golden Light", "src": "assets/locations/forest-court/forest-court-in-golden-light.webp", "alt": "The Forest Court beneath old oaks in golden light" },
+        { "title": "Forest Court Dress", "src": "assets/realms/forest-court/clothing/forest-court.webp", "alt": "Everyday, council, envoy, and ceremonial dress of the Forest Court" },
+        { "title": "Greenkin of Ardessa", "src": "assets/realms/forest-court/races/greenkin-of-ardessa.webp", "alt": "Illustrated compendium of seven Greenkin peoples" }
+      ],
+      "sections": [
+        {
+          "title": "People and belonging",
+          "paragraphs": [
+            "The Forest Court is part of Ardessa, close enough to trade with Vessara but small enough that a newcomer is noticed. Greenkin, including Bramblehares, live here alongside human neighbours and other residents. Some households have ties to both banks.",
+            "Being born across the river is less revealing than whether someone has kin here, a trade here, or a reason to keep returning. A craftsperson might sell at Vessara's market and come home to the green that evening."
+          ]
+        },
+        {
+          "title": "Daily life and dress",
+          "paragraphs": [
+            "The communal well and Old Oak are places to catch up. The timber Court Hall overlooks the green, and a small exchange stall handles trade that does not justify a trip to town. An old stone footbridge crosses a woodland creek beyond the cottages; it is distinct from the main river between the Court and Vessara.",
+            "Residents tend gardens, gather herbs, work wood, and repair or weave cloth. Shaped wool layers sit over linen with soft boots, woven sashes, and bronze fastenings. Clothing accommodates its wearer: cloaks can split for tails and hoods can be cut around upright ears."
+          ]
+        },
+        {
+          "title": "Customs and tensions",
+          "paragraphs": [
+            "An introduction on the green can happen through a shared chore. A newcomer may be handed a bucket or shown the spare stool before anyone asks for their story. That closeness can feel comforting or stifling.",
+            "Some residents value the quick trade and anonymity of Vessara, while others worry that the city takes woodland labour and resources for granted. Regular river crossings do not mean everyone agrees about what should cross with them."
+          ]
+        },
+        {
+          "title": "A place to start",
+          "paragraphs": [
+            "A quiet resident offers an unfamiliar traveller the dry end of the bench beneath the Old Oak. They answer questions about the road but change the subject when asked why they never go into Vessara."
+          ]
+        },
+        {
+          "title": "Open questions",
+          "paragraphs": [
+            "The Forest Court's exact administrative status, borders, and internal governance within Ardessa remain open beyond the confirmed community life documented here."
+          ]
+        }
+      ],
+      "related": ["ardessa", "vessara", "peoples", "maksym", "bestiary", "reference-gallery"]
     },
     {
       "id": "irdain",
       "title": "Irdain",
       "category": "Places",
       "status": "Confirmed",
-      "kicker": "Region of saltglass",
-      "summary": "An underwater realm associated with ancient civilisation, aquatic peoples, magical knowledge, and most of the world's saltglass.",
+      "kicker": "Civilisation across submerged ravines",
+      "summary": "A network of deep settlements carved into submerged ravine walls, whose communities navigate by ledge, current, depth, household, and trade route.",
       "image": "assets/locations/irdain/irdains-underwater-salt-glass-archive.webp",
       "imageAlt": "An underwater archive built around luminous saltglass",
       "imageNote": "Visual reference: Irdain's Underwater Salt Glass Archive.",
       "facts": [
         { "label": "Confirmed significance", "value": "Most saltglass lies here" },
-        { "label": "Realm", "value": "Underwater" },
-        { "label": "Known associations", "value": "Ancient civilisation, aquatic peoples, magical knowledge" },
+        { "label": "Realm", "value": "Underwater network of ravine settlements" },
+        { "label": "Known peoples", "value": "Finfolk, Inkkin, and other sea-kin" },
         { "label": "Visual labels", "value": "Underwater archive, homes, split-stone settlement, deep-rock seam, moonpool" },
         { "label": "Visual direction", "value": "Deep ocean, luminous cyan" },
-        { "label": "Political history", "value": "Awaiting canon" }
+        { "label": "Surface guest district", "value": "The air-filled Stillwater Quarter" },
+        { "label": "Salt Glass distinction", "value": "Recovered Salt Glass in the Repository is distinct from natural deep-rock deposits" }
       ],
       "sections": [
         {
-          "title": "Confirmed knowledge",
+          "title": "People and belonging",
           "paragraphs": [
-            "Irdain is an underwater realm connected to ancient civilisation, aquatic peoples, magical knowledge, and saltglass. The public world premise names it as the place where most saltglass lies.",
-            "Its capital, government, exact political arrangements, ancient chronology, and approved names for its peoples remain open pending source review."
+            "Irdain is a network of settlements in the deep rather than a single city with one outlook. Finfolk, Inkkin, and other sea-kin live in communities carved into ravine walls. Which ledge someone grew up on, the routes they know, and where their household trades can matter as much as ancestry.",
+            "Some Irdaini deal with surface visitors regularly. Others have never needed to leave their part of the ravine."
           ]
         },
         {
-          "title": "Reference archive",
+          "title": "Daily life and dress",
           "paragraphs": [
-            "Felix's visual library names an underwater salt-glass archive, Irdaini underwater home terraces, a split-stone settlement, a salt-glass seam in deep rock, and arrival at the Stillwater moonpool. These are reference labels, not a complete geographic or historical account."
+            "Doors open directly into water and neighbours swim between homes at different depths. Resting mats are tethered, pottery fits into stone niches, and shell mosaics distinguish doorways. Fitted wraps, secured pockets, and kelp braid prevent cloth from fouling fins or tentacles; ceremonial sea-silk can be held with small pearl weights.",
+            "The Stillwater Quarter is an air-filled guest district. Its arrival pool leads to dry corridors for surface visitors, while an adjoining water gallery lets submerged hosts remain in the water."
+          ]
+        },
+        {
+          "title": "Customs and tensions",
+          "paragraphs": [
+            "An apparently direct route on a flat chart may hide a depth change. A local escort who understands the currents can offer more practical welcome than elaborate ceremony.",
+            "Recovered Salt Glass guarded in the Repository is distinct from natural deposits embedded in deeper rock. Communities disagree over what should be shared with surface realms, and different access to magical currents means an agreement does not benefit every settlement equally."
+          ]
+        },
+        {
+          "title": "A place to start",
+          "paragraphs": [
+            "A Stillwater host waits at the arrival pool with dry towels and news that a familiar swim route is closed. Getting a guest to their meeting means calling in a favour from the other side of the ravine."
+          ]
+        },
+        {
+          "title": "Open questions",
+          "paragraphs": [
+            "Irdain's capital, government, exact political arrangements, and ancient chronology remain open pending explicit source confirmation."
           ]
         }
       ],
-      "related": ["salt-glass", "world-overview", "bestiary", "reference-gallery"]
+      "related": ["salt-glass", "peoples", "world-overview", "bestiary", "reference-gallery"]
     },
     {
       "id": "ternovya",
       "title": "Ternovya",
       "category": "Places",
       "status": "Confirmed",
-      "kicker": "Homeland of Prince Briar Ternov",
-      "summary": "A magitek-focused empire ruled by House Ternov, associated with engineering and the relationship between magic and technological innovation.",
+      "kicker": "Mountain empire with its capital at Derzhovar",
+      "summary": "A mountain empire stretching from a rugged coast into snowy passes and forested valleys, with magitek woven into the working life of Derzhovar.",
       "facts": [
         {
           "label": "State style",
@@ -428,8 +553,8 @@
           "value": "House Ternov"
         },
         {
-          "label": "Known imperial seat",
-          "value": "An imperial palace in Derzhovar"
+          "label": "Capital",
+          "value": "Derzhovar"
         },
         {
           "label": "Imperial heir",
@@ -444,21 +569,48 @@
           "value": "Glacial blue, steel, warm metal"
         },
         {
-          "label": "Formal government and capital",
-          "value": "Awaiting explicit confirmation"
+          "label": "Known peoples",
+          "value": "Humans, elves, dwarves, snow-leopardkin, and other Ternovyans"
         }
       ],
       "sections": [
         {
-          "title": "Archive status",
+          "title": "People and belonging",
           "paragraphs": [
-            "Ternovya is an empire ruled by House Ternov and the homeland of Prince Briar Ternov, its imperial heir and future sovereign. Briar was raised in the imperial palace in Derzhovar by scholars, political advisers, and military instructors.",
-            "The empire is associated with magitek, engineering, and the relationship between magic and technological innovation. Its formal system of government, whether Derzhovar is the capital, heraldry, and national colours still require explicit confirmation. The exact relationship among Ternovyan magitek, Irdain, and saltglass must not be inferred beyond approved lore."
+            "Ternovya stretches from a rugged coast into snowy passes and forested valleys. Its people include humans, elves, dwarves, snow-leopardkin, and others whose lives are no more interchangeable than those of a harbour trader and an imperial courtier.",
+            "Derzhovar is the capital and draws apprentices, merchants, engineers, and officials from across the empire. A family rooted in a forge settlement may still have coastal relatives who know more about ships than smithing."
+          ]
+        },
+        {
+          "title": "Daily life and dress",
+          "paragraphs": [
+            "Mountain weather shapes travel and work. Coastal goods move inland along valley roads, and settlements depend on people who know when a pass is worth attempting. In Derzhovar, magitek is part of the working city as well as a source of prestige.",
+            "Raised collars, layered wool, and lined boots are practical across the realm. Smiths use heavy canvas and split leather aprons; court dress carries structured cuts, oxblood brocade, antique goldwork, and restrained thorn embroidery."
+          ]
+        },
+        {
+          "title": "Customs and tensions",
+          "paragraphs": [
+            "Competence is an easy currency where a broken fitting or late supply wagon can spoil a week, but that does not make Ternovyans uniformly stern. Serious forge crews can still maintain decades-long jokes about whose turn it is to put the kettle on.",
+            "Reliance on magitek helps explain why controlled Salt Glass extraction appeals to the empire. Engineers, carriers, and court officials may still disagree about acceptable risk and who should bear it."
+          ]
+        },
+        {
+          "title": "A place to start",
+          "paragraphs": [
+            "A young engineer sent to meet a shipment at the coastal harbour finds a letter from home asking for one spare part. They have permission to buy it but no agreement on whose work gets delayed to make it."
+          ]
+        },
+        {
+          "title": "Open questions",
+          "paragraphs": [
+            "The empire is ruled by House Ternov and Prince Briar Ternov is its imperial heir. Detailed formal government, heraldry, and national colours remain open beyond the confirmed material."
           ]
         }
       ],
       "related": [
         "briar",
+        "peoples",
         "bestiary",
         "reference-gallery",
         "shared-canon"
@@ -724,14 +876,14 @@
       "category": "Characters",
       "status": "Confirmed",
       "kicker": "Canopy Courier",
-      "summary": "Known as Maks, a sugar glider kin and canopy courier from Ardessa's Forest Court.",
+      "summary": "Known as Maks, a sugar glider kin and canopy courier from the Forest Court, a woodland community within Ardessa.",
       "image": "assets/wiki/characters/headshots/maksym.webp",
       "imageAlt": "Approved headshot of Maksym",
       "imageNote": "Approved character headshot. Select the image to open it at full resolution.",
       "facts": [
         { "label": "Name", "value": "Maksym" },
         { "label": "Also known as", "value": "Maks" },
-        { "label": "Origin", "value": "Ardessa's Forest Court" },
+        { "label": "Origin", "value": "The Forest Court, Ardessa" },
         { "label": "Occupation / role", "value": "Canopy courier" },
         { "label": "Race / kin", "value": "Sugar glider kin" },
         { "label": "Pronouns", "value": "He/him" }
@@ -740,12 +892,12 @@
         {
           "title": "Confirmed place in the world",
           "paragraphs": [
-            "Maksym, often called Maks, is a canopy courier and sugar glider kin from Ardessa's Forest Court.",
-            "His approved introduction sheet establishes his visual reference and he/him pronouns. The forest court's political status and Maksym's wider history, personality, abilities, and relationships remain open until supported by approved prose sources."
+            "Maksym, often called Maks, is a canopy courier and sugar glider kin from the Forest Court, a woodland community across the river from Vessara within Ardessa.",
+            "His approved introduction sheet establishes his visual reference and he/him pronouns. Maksym's wider history, personality, abilities, and relationships remain open until supported by approved prose sources."
           ]
         }
       ],
-      "related": ["ardessa", "vessara"]
+      "related": ["forest-court", "ardessa", "vessara"]
     },
     {
       "id": "claude",
@@ -921,15 +1073,16 @@
       "category": "World Guide",
       "status": "Confirmed",
       "kicker": "Illustrated creature codex",
-      "summary": "Twenty-three approved creature field records from Ardessa, Ternovya, Irdain, and the shared streets of towns and cities, each with its habitat, identifying behaviour, field note, favourite thing, and illustrated plate.",
+      "summary": "Twenty-nine approved creature field records from Ardessa, Ternovya, Irdain, the Forest Court, and shared town and city streets, each with its habitat, behaviour, field note, favourite thing, and illustrated plate.",
       "image": "assets/realms/ardessa/bestiary/lanternback-toad.png",
       "imageAlt": "Illustrated field-guide plate for the Lanternback Toad of Ardessa",
       "imageNote": "Approved creature-codex plate. Select the image to open it at full resolution.",
       "facts": [
-        { "label": "Total field records", "value": "Twenty-three creatures" },
+        { "label": "Total field records", "value": "Twenty-nine creatures" },
         { "label": "Ardessa", "value": "Six creatures" },
         { "label": "Ternovya", "value": "Six creatures" },
         { "label": "Irdain", "value": "Six creatures" },
+        { "label": "The Forest Court", "value": "Six deep-forest creatures" },
         { "label": "Towns & Cities", "value": "Five shared urban creatures" },
         { "label": "Source", "value": "Approved illustrated field guides and creature codex documents" }
       ],
@@ -937,8 +1090,8 @@
         {
           "title": "A living field guide",
           "paragraphs": [
-            "The Bestiary gathers twenty-three documented creatures into one illustrated directory. Every record preserves the supplied habitat, identification and behaviour, field note, and favourite thing from its approved creature codex.",
-            "Ardessa's regional records follow creatures through Vessara's canals, orchards, library, rooftops, markets, and harbour. Ternovya's range from exposed ridges and snowy forests to geothermal bathhouses, lift stations, eaves, and gables. Irdain's inhabit reefs, shelves, ravines, balconies, market arches, and coral ledges.",
+            "The Bestiary gathers twenty-nine documented creatures into one illustrated directory. Every record preserves the supplied habitat, identification and behaviour, field note, and favourite thing from its approved creature codex.",
+            "Ardessa's regional records follow creatures through Vessara's canals, orchards, library, rooftops, markets, and harbour. Ternovya's range from exposed ridges and snowy forests to geothermal bathhouses, lift stations, eaves, and gables. Irdain's inhabit reefs, shelves, ravines, balconies, market arches, and coral ledges. The Forest Court codex follows six creatures through fern banks, hollow roots, old trunks, ravines, and shaded springs.",
             "Five little neighbours first documented in Vessara can also appear across towns and cities throughout the realms: Wicklings, Hedgebloom, Mosscoll, House Moths, and Glowcap. They have their own shared urban filter rather than being assigned exclusively to one regional codex."
           ]
         },
@@ -954,7 +1107,7 @@
         "href": "bestiary.html",
         "label": "Open the full Bestiary →"
       },
-      "related": ["ardessa", "ternovya", "irdain", "reference-gallery"]
+      "related": ["ardessa", "ternovya", "irdain", "forest-court", "reference-gallery"]
     },
     {
       "id": "reference-gallery",
@@ -962,9 +1115,10 @@
       "category": "World Guide",
       "status": "Visual Reference",
       "kicker": "External archive page",
-      "summary": "A dedicated visual index of confirmed background and location artwork grouped under Ardessa, Irdain, and Ternovya.",
+      "summary": "A dedicated visual index of confirmed background and location artwork grouped under Ardessa, the Forest Court, Irdain, and Ternovya.",
       "facts": [
-        { "label": "Ardessa", "value": "Ten background references" },
+        { "label": "Ardessa", "value": "Eleven background references" },
+        { "label": "The Forest Court", "value": "Three background references" },
         { "label": "Irdain", "value": "Five background references" },
         { "label": "Ternovya", "value": "Ten background references" }
       ],
@@ -977,7 +1131,7 @@
           ]
         }
       ],
-      "related": ["ardessa", "irdain", "ternovya"]
+      "related": ["ardessa", "forest-court", "irdain", "ternovya"]
     }
   ]
 }

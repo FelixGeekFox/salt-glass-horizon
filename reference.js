@@ -103,7 +103,7 @@
 
   async function loadGallery() {
     try {
-      const response = await fetch(new URL("assets/manifest.json?v=9", document.baseURI));
+      const response = await fetch(new URL("assets/manifest.json?v=10", document.baseURI));
       if (!response.ok) throw new Error(`Archive request failed (${response.status})`);
       const manifest = await response.json();
       const assets = manifest.filter((asset) =>

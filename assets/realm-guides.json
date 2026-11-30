@@ -1,10 +1,22 @@
 [
   {
+    "id": "forest-court-clothing",
+    "realm": "forest-court",
+    "category": "clothing",
+    "title": "The Forest Court",
+    "description": "Everyday court, council, woodland-envoy, and ceremonial dress in linen, wool, leather, and woven braid.",
+    "src": "assets/realms/forest-court/clothing/forest-court.png",
+    "preview": "assets/realms/forest-court/clothing/forest-court.webp",
+    "width": 1448,
+    "height": 1086,
+    "source": {"provider": "google-drive", "folderId": "1AxwX_hHfshWJrREoTxPR2n2tbBg7sckE", "fileId": "1kuS5rpdamSXo4j1-1uogMVLx2mdqM89-", "sourceName": "The forest court.png", "modifiedTime": "2026-11-29T23:43:11.102Z", "sha256": "f6adc40df840005c23ee8b62bb4710969d3da018bed9ee8e216f72687f271d7e"}
+  },
+  {
     "id": "ardessa-forest-court",
     "realm": "ardessa",
     "category": "clothing",
     "title": "The Forest Court",
-    "description": "An illustrated clothing and style guide from the Ardessa archive.",
+    "description": "An illustrated clothing and style guide from the Forest Court, a woodland community within Ardessa.",
     "src": "assets/realms/ardessa/clothing/forest-court.png",
     "preview": "assets/realms/ardessa/clothing/forest-court.webp",
     "width": 1448,
@@ -22,11 +34,23 @@
     "height": 1086
   },
   {
+    "id": "forest-court-greenkin",
+    "realm": "forest-court",
+    "category": "races",
+    "title": "Greenkin of Ardessa",
+    "description": "An illustrated Forest Court compendium of Briarfox, Fernhart, Bramblehare, Duskwing, Pinebough, Roottusk, and Mosswhistle Greenkin.",
+    "src": "assets/realms/forest-court/races/greenkin-of-ardessa.png",
+    "preview": "assets/realms/forest-court/races/greenkin-of-ardessa.webp",
+    "width": 1086,
+    "height": 1448,
+    "source": {"provider": "google-drive", "folderId": "10ZDMSMzRmsi51MR8zyzEoXtEaOfq-Kim", "fileId": "1P9xZlGB6z08SmLkRpRvyWKVk_g4-em0I", "sourceName": "Seven Human Fae of Vessara.png", "modifiedTime": "2026-11-29T23:45:22.374Z", "sha256": "8926ade0ed3e036f6eb43e7762ae616e5ecd422bfe3d0d361ca3187432054b35"}
+  },
+  {
     "id": "ardessa-seven-human-fae",
     "realm": "ardessa",
     "category": "races",
-    "title": "Seven Human-Fae of Vessara",
-    "description": "An illustrated peoples guide from the Ardessa archive.",
+    "title": "Greenkin of Ardessa",
+    "description": "The Ardessan compendium of seven Greenkin peoples, also indexed under the Forest Court.",
     "src": "assets/realms/ardessa/races/seven-human-fae-of-vessara.png",
     "preview": "assets/realms/ardessa/races/seven-human-fae-of-vessara.webp",
     "width": 1086,

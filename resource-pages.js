@@ -17,6 +17,14 @@ const realmPages = {
     summary: "Approved visual references from Irdain, arranged by place, clothing and style, and peoples.",
     hero: "assets/wiki/realm-irdain.webp",
   },
+  "forest-court": {
+    name: "The Forest Court",
+    sentenceName: "the Forest Court",
+    manifestName: "Forest Court",
+    tagline: "Oakleaf, moss and amber",
+    summary: "Approved visual references from the woodland Court, arranged by place, clothing and style, and peoples.",
+    hero: "assets/wiki/realm-forest-court.webp",
+  },
 };
 
 const categoryPages = {
@@ -44,8 +52,8 @@ function preparePage() {
   setText("[data-realm-name]", realm.name);
   setText("[data-realm-tagline]", realm.tagline);
   setText("[data-category-name]", category.label);
-  setText("[data-resource-summary]", `${category.label} references from the approved ${realm.name} archive.`);
-  document.title = `${category.label} of ${realm.name} | Salt Glass Horizon`;
+  setText("[data-resource-summary]", `${category.label} references from the approved ${realm.sentenceName || realm.name} archive.`);
+  document.title = `${category.label} of ${realm.sentenceName || realm.name} | Salt Glass Horizon`;
   const hub = document.querySelector("[data-realm-hub-link]");
   if (hub) hub.href = `${realmId}.html`;
   document.querySelectorAll("[data-sibling]").forEach(link => {
@@ -119,14 +127,14 @@ async function loadResources() {
   try {
     let assets;
     if (categoryId === "places") {
-      const response = await fetch("assets/manifest.json?v=9");
+      const response = await fetch("assets/manifest.json?v=10");
       if (!response.ok) throw new Error(`Places manifest returned ${response.status}`);
       const manifest = await response.json();
       assets = manifest
-        .filter(asset => asset.category === `${realm.name} locations`)
+        .filter(asset => asset.category === `${realm.manifestName || realm.name} locations`)
         .map(normalizePlace);
     } else {
-      const response = await fetch("assets/realm-guides.json?v=1");
+      const response = await fetch("assets/realm-guides.json?v=2");
       if (!response.ok) throw new Error(`Guide manifest returned ${response.status}`);
       assets = (await response.json())
         .filter(asset => asset.realm === realmId && asset.category === categoryId)
