@@ -164,7 +164,7 @@
   {
     "id": "vessara-market-square",
     "title": "Vessara's Sunlit Market Square",
-    "category": "Forest Court locations",
+    "category": "Ardessa locations",
     "description": "A visual reference of Vessara's colourful market square in full daylight.",
     "src": "assets/locations/ardessa/vessaras-sunlit-market-square.png",
     "preview": "assets/locations/ardessa/vessaras-sunlit-market-square.webp",
@@ -221,7 +221,7 @@
   {
     "id": "ardessa-forest-court-golden-light",
     "title": "Ardessa's Forest Court in Golden Light",
-    "category": "Ardessa locations",
+    "category": "Forest Court locations",
     "description": "An approved visual reference of Ardessa's Forest Court in golden light.",
     "src": "assets/locations/forest-court/forest-court-in-golden-light.png",
     "preview": "assets/locations/forest-court/forest-court-in-golden-light.webp",
