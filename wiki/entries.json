@@ -921,29 +921,31 @@
       "category": "World Guide",
       "status": "Confirmed",
       "kicker": "Illustrated creature codex",
-      "summary": "Eighteen approved creature field records from Ardessa, Ternovya, and Irdain, each with its habitat, identifying behaviour, field note, favourite thing, and illustrated plate.",
+      "summary": "Twenty-three approved creature field records from Ardessa, Ternovya, Irdain, and the shared streets of towns and cities, each with its habitat, identifying behaviour, field note, favourite thing, and illustrated plate.",
       "image": "assets/realms/ardessa/bestiary/lanternback-toad.png",
       "imageAlt": "Illustrated field-guide plate for the Lanternback Toad of Ardessa",
       "imageNote": "Approved creature-codex plate. Select the image to open it at full resolution.",
       "facts": [
-        { "label": "Total field records", "value": "Eighteen creatures" },
+        { "label": "Total field records", "value": "Twenty-three creatures" },
         { "label": "Ardessa", "value": "Six creatures" },
         { "label": "Ternovya", "value": "Six creatures" },
         { "label": "Irdain", "value": "Six creatures" },
+        { "label": "Towns & Cities", "value": "Five shared urban creatures" },
         { "label": "Source", "value": "Approved illustrated field guides and creature codex documents" }
       ],
       "sections": [
         {
           "title": "A living field guide",
           "paragraphs": [
-            "The Bestiary gathers the documented wildlife of all three realms into one illustrated directory. Every record preserves the supplied habitat, identification and behaviour, field note, and favourite thing from its approved creature codex.",
-            "Ardessa's records follow creatures through Vessara's canals, orchards, library, rooftops, markets, and harbour. Ternovya's range from exposed ridges and snowy forests to geothermal bathhouses, lift stations, eaves, and gables. Irdain's inhabit reefs, shelves, ravines, balconies, market arches, and coral ledges."
+            "The Bestiary gathers twenty-three documented creatures into one illustrated directory. Every record preserves the supplied habitat, identification and behaviour, field note, and favourite thing from its approved creature codex.",
+            "Ardessa's regional records follow creatures through Vessara's canals, orchards, library, rooftops, markets, and harbour. Ternovya's range from exposed ridges and snowy forests to geothermal bathhouses, lift stations, eaves, and gables. Irdain's inhabit reefs, shelves, ravines, balconies, market arches, and coral ledges.",
+            "Five little neighbours first documented in Vessara can also appear across towns and cities throughout the realms: Wicklings, Hedgebloom, Mosscoll, House Moths, and Glowcap. They have their own shared urban filter rather than being assigned exclusively to one regional codex."
           ]
         },
         {
           "title": "Using the archive",
           "paragraphs": [
-            "The master directory can be filtered by realm or searched by creature name, habitat, epithet, behaviour, or field note. Each realm also has its own six-creature Bestiary page from the matching resource hub.",
+            "The master directory can be filtered by realm or by shared Towns & Cities records, and searched by creature name, habitat, range, epithet, behaviour, or field note. Each realm also has its own six-creature Bestiary page from the matching resource hub.",
             "These records establish the supplied creature details. They do not imply additional ecology, magical properties, ownership, domestication, or story outcomes beyond the approved codex text."
           ]
         }

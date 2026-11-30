@@ -23,6 +23,14 @@
       "folderId": "1s0zmh-2zBc2RGds8rkWgUtEFO68UhGtU",
       "documentId": "1btVewHlMzwXRhpscgpfwvfWSEB0AbDsX",
       "documentName": "Irdain_Creature_Codex.docx"
+    },
+    "urban": {
+      "name": "Towns & Cities",
+      "description": "Five little neighbours first documented in Vessara and also encountered in towns and cities across the realms.",
+      "localSourcePath": "WIKI/Creatures",
+      "documentName": "Ardessa_Creature_Codex_Little_Neighbours.docx",
+      "documentSha256": "5f2f31c417ee4929ab90313824d3f9e695d12d8c707e4f9c0b78d0fb17777b96",
+      "documentModifiedTime": "2026-11-30T22:17:37.577142Z"
     }
   },
   "creatures": [
@@ -420,6 +428,121 @@
         "driveFolderId": "1s0zmh-2zBc2RGds8rkWgUtEFO68UhGtU",
         "sourceName": "Velvetruff slug codex-3.png",
         "modifiedTime": "2026-11-30T20:51:35.044Z"
+      }
+    },
+    {
+      "id": "wicklings",
+      "realm": "urban",
+      "number": "007",
+      "group": "Reading Rooms and Street Hedges",
+      "name": "Wicklings",
+      "epithet": "Little Lights of Vessara",
+      "habitat": "Libraries, bedrooms and old wall lanterns",
+      "range": "First documented in Vessara; also encountered in towns and cities across the realms.",
+      "identification": "These little wax sprites leave coloured footprints and give light without scorching paper. The golden Honeywick settles by open books. The lavender Duskdrip dims its blue-violet flame when the room goes quiet. The rust-brown Emberstub watches passers-by from its lantern.",
+      "fieldNote": "The royal librarians leave a brass saucer on the returns desk. It's usually occupied by dusk.",
+      "favouriteThing": "Honeywicks especially like being read to.",
+      "image": "assets/realms/shared/bestiary/wicklings.png",
+      "preview": "assets/realms/shared/bestiary/wicklings.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "localPath": "WIKI/Creatures/Wicklings of Vessara-4.png",
+        "sourceName": "Wicklings of Vessara-4.png",
+        "modifiedTime": "2026-11-30T22:19:09.665751Z",
+        "sha256": "d1afb26872ba93615baf25aac2e0a14d650cd8013bd4e59b31020dd061790cae"
+      }
+    },
+    {
+      "id": "hedgebloom",
+      "realm": "urban",
+      "number": "008",
+      "group": "Reading Rooms and Street Hedges",
+      "name": "Hedgebloom",
+      "epithet": "The Street-Side Peeker",
+      "habitat": "Flowering hedges and front steps",
+      "range": "First documented in Vessara; also encountered in towns and cities across the realms.",
+      "identification": "A round, leafy-footed creature with a face framed by petals. It takes on the colour of the blossoms around it. Look for a flower that turns to watch you pass when the others stay still.",
+      "fieldNote": "Vessaran gardeners leave a gap at the bottom of a freshly clipped hedge so its residents still have a front door.",
+      "favouriteThing": "A drop of dew straight from the tip of a leaf.",
+      "image": "assets/realms/shared/bestiary/hedgebloom.png",
+      "preview": "assets/realms/shared/bestiary/hedgebloom.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "localPath": "WIKI/Creatures/Hedgebloom, the Street-Side Peeker.png",
+        "sourceName": "Hedgebloom, the Street-Side Peeker.png",
+        "modifiedTime": "2026-11-30T22:18:57.346499Z",
+        "sha256": "a37bf7824a4cd46bd78e5b7a1842b55c4f62e9f0644a481efbcb5d2a697651f3"
+      }
+    },
+    {
+      "id": "mosscoll",
+      "realm": "urban",
+      "number": "009",
+      "group": "Courtyards and Eaves",
+      "name": "Mosscoll",
+      "epithet": "The Fountain Axolotl",
+      "habitat": "Courtyard fountains and shallow stone basins",
+      "range": "First documented in Vessara; also encountered in towns and cities across the realms.",
+      "identification": "A moss-backed swimmer with leafy gills, tiny sprouts and a broad tail like a curled leaf. It naps where fountains overflow, then paddles into the shallows when the paving stones get too warm.",
+      "fieldNote": "Watch for a patch of moss that blinks. A snoozing Mosscoll will often leave just its eyes and leafy gills above the water.",
+      "favouriteThing": "A damp ledge right beside the trickle.",
+      "image": "assets/realms/shared/bestiary/mosscoll.png",
+      "preview": "assets/realms/shared/bestiary/mosscoll.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "localPath": "WIKI/Creatures/Mosscoll, the Fountain Axolotl-3.png",
+        "sourceName": "Mosscoll, the Fountain Axolotl-3.png",
+        "modifiedTime": "2026-11-30T22:19:08.883858Z",
+        "sha256": "783ea2456abad14232d70572cf1453b12cf2332c41d7726cce89d96070853c74"
+      }
+    },
+    {
+      "id": "house-moths",
+      "realm": "urban",
+      "number": "010",
+      "group": "Courtyards and Eaves",
+      "name": "House Moths",
+      "epithet": "The Night Shift",
+      "habitat": "Lamp brackets, book spines and wooden shutters",
+      "range": "First documented in Vessara; also encountered in towns and cities across the realms.",
+      "identification": "The gold-winged Lamploom Moth collects loose lantern beads. The Pageveil Moth folds its dusty indigo wings into a paper-like triangle. The Shutterleaf Moth has scalloped green and rose wings and emerges from shutters at dusk.",
+      "fieldNote": "A Pageveil resting on an old book can look just like a paper repair. If it has feelers, leave it be.",
+      "favouriteThing": "A sheltered perch close to the evening's first light.",
+      "image": "assets/realms/shared/bestiary/house-moths.png",
+      "preview": "assets/realms/shared/bestiary/house-moths.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "localPath": "WIKI/Creatures/Three House Moths of Ardessa-2.png",
+        "sourceName": "Three House Moths of Ardessa-2.png",
+        "modifiedTime": "2026-11-30T22:19:07.864197Z",
+        "sha256": "47d9a99a2cb6dddd3cb3879bf450f1116ec0ea0377051521061649f06066f2e5"
+      }
+    },
+    {
+      "id": "glowcap",
+      "realm": "urban",
+      "number": "011",
+      "group": "Under the Stairs",
+      "name": "Glowcap",
+      "epithet": "The Cellar Nightlight",
+      "habitat": "Damp cellars and the foot of stone stairs",
+      "range": "First documented in Vessara; also encountered in towns and cities across the realms.",
+      "identification": "A shy mushroom spirit with a broad, dark cap, amber spots and honey-gold gills. It ducks when it hears unfamiliar footsteps, leaving what looks like an ordinary mushroom beside a barrel.",
+      "fieldNote": "Innkeepers know a Glowcap has got used to them when the bottom stair lights up before they reach it.",
+      "favouriteThing": "The quiet behind a barrel after closing time.",
+      "image": "assets/realms/shared/bestiary/glowcap.png",
+      "preview": "assets/realms/shared/bestiary/glowcap.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "localPath": "WIKI/Creatures/Glowcap beneath the cellar stairs-1.png",
+        "sourceName": "Glowcap beneath the cellar stairs-1.png",
+        "modifiedTime": "2026-11-30T22:19:07.086049Z",
+        "sha256": "3a96a74f9dd0127245a35ed817852823d42069a6f1925ae70296fcfcf595ed47"
       }
     }
   ]

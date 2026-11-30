@@ -2,8 +2,8 @@
   "use strict";
 
   const scope = document.body.dataset.realm || "all";
-  const realmOrder = ["ardessa", "ternovya", "irdain"];
-  const realmNames = { ardessa: "Ardessa", ternovya: "Ternovya", irdain: "Irdain" };
+  const realmOrder = ["ardessa", "ternovya", "irdain", "urban"];
+  const realmNames = { ardessa: "Ardessa", ternovya: "Ternovya", irdain: "Irdain", urban: "Towns & Cities" };
   const state = { data: null, filter: scope, search: "", currentId: "" };
 
   const els = {
@@ -31,6 +31,7 @@
       creature.name,
       creature.epithet,
       creature.habitat,
+      creature.range,
       creature.group,
       creature.identification,
       creature.fieldNote,
@@ -51,7 +52,7 @@
     if (scope === "all") {
       els.eyebrow.textContent = "Illustrated field guide";
       els.title.textContent = "The Bestiary";
-      els.intro.textContent = "Eighteen documented creatures from the rivers, ridges, reefs, rooftops and ravines of Salt Glass Horizon.";
+      els.intro.textContent = "Twenty-three documented creatures from the rivers, ridges, reefs, rooftops, ravines, and shared city streets of Salt Glass Horizon.";
       els.realmLink.hidden = true;
       return;
     }
@@ -138,9 +139,11 @@
     const breadcrumbs = el("div", "bestiary-breadcrumbs");
     const allLink = el("a", "", "Bestiary");
     allLink.href = "bestiary.html";
-    const realmLink = el("a", "", realmNames[creature.realm]);
-    realmLink.href = `${creature.realm}-bestiary.html`;
-    breadcrumbs.append(allLink, el("span", "", "/"), realmLink, el("span", "", "/"), el("span", "", creature.name));
+    const realmCrumb = creature.realm === "urban"
+      ? el("span", "", realmNames[creature.realm])
+      : el("a", "", realmNames[creature.realm]);
+    if (creature.realm !== "urban") realmCrumb.href = `${creature.realm}-bestiary.html`;
+    breadcrumbs.append(allLink, el("span", "", "/"), realmCrumb, el("span", "", "/"), el("span", "", creature.name));
 
     const layout = el("div", "creature-profile-layout");
     const figure = el("figure", "creature-profile-image");
@@ -179,6 +182,11 @@
     const group = el("div");
     group.append(el("dt", "", "Codex shelf"), el("dd", "", creature.group));
     habitat.append(habitatGroup, group);
+    if (creature.range) {
+      const range = el("div");
+      range.append(el("dt", "", "Known range"), el("dd", "", creature.range));
+      habitat.append(range);
+    }
     copy.append(
       heading,
       habitat,
@@ -190,11 +198,16 @@
     copy.append(favourite);
 
     const source = el("div", "creature-source");
-    const sourceLink = el("a", "", "View approved source folder ↗");
-    sourceLink.href = `https://drive.google.com/drive/folders/${creature.source.driveFolderId}`;
-    sourceLink.target = "_blank";
-    sourceLink.rel = "noreferrer";
-    source.append(el("p", "", "Source: approved illustrated creature codex and field-guide plate."), sourceLink);
+    source.append(el("p", "", "Source: approved illustrated creature codex and field-guide plate."));
+    if (creature.source.driveFolderId) {
+      const sourceLink = el("a", "", "View approved source folder ↗");
+      sourceLink.href = `https://drive.google.com/drive/folders/${creature.source.driveFolderId}`;
+      sourceLink.target = "_blank";
+      sourceLink.rel = "noreferrer";
+      source.append(sourceLink);
+    } else {
+      source.append(el("span", "creature-local-source", "Approved local source"));
+    }
     copy.append(source);
     layout.append(figure, copy);
     fragment.append(breadcrumbs, layout);
@@ -231,7 +244,7 @@
 
   async function loadBestiary() {
     try {
-      const response = await fetch("assets/bestiary.json?v=1");
+      const response = await fetch("assets/bestiary.json?v=2");
       if (!response.ok) throw new Error(`Bestiary returned ${response.status}`);
       state.data = await response.json();
       renderHeader();

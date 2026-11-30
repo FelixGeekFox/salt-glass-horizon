@@ -11,7 +11,7 @@ A public library of thread graphics, portrait overlays, prompt fragments, and ro
 - A filterable, searchable asset gallery with 21 initial resources
 - A searchable World Archive for lore, history, magic, places, culture, and text-only character profiles
 - A dedicated background/reference gallery grouped under Ardessa, Irdain, and Ternovya
-- A searchable illustrated Bestiary with 18 sourced creature field records and realm-specific directories
+- A searchable illustrated Bestiary with 23 sourced creature field records, realm-specific directories, and a shared Towns & Cities collection
 - A Templates section with the full-resolution Character Introduction Template
 - Direct-link and Reddit Markdown copy tools
 - Downloadable, editable SVG starter assets
