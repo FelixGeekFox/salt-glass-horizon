@@ -922,9 +922,9 @@
       "kicker": "External archive page",
       "summary": "A dedicated visual index of confirmed background and location artwork grouped under Ardessa, Irdain, and Ternovya.",
       "facts": [
-        { "label": "Ardessa", "value": "Seven background references" },
+        { "label": "Ardessa", "value": "Ten background references" },
         { "label": "Irdain", "value": "Five background references" },
-        { "label": "Ternovya", "value": "Section reserved; no backgrounds filed yet" }
+        { "label": "Ternovya", "value": "Ten background references" }
       ],
       "sections": [
         {
