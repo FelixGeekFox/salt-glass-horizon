@@ -25,7 +25,8 @@ A public library of thread graphics, portrait overlays, prompt fragments, and ro
 - [`ardessa.html`](ardessa.html), [`ternovya.html`](ternovya.html), [`irdain.html`](irdain.html) — Realm hubs for Places, Clothing and Style, and Races
 - `*-places.html`, `*-clothing-style.html`, `*-races.html` — Dedicated approved visual-reference collections for each realm
 - [`templates.html`](templates.html) — Official reusable layouts and download tools
-- [`wiki.html`](wiki.html) — Wiki with canon-status labels and hash-linked entries
+- [`wiki.html`](wiki.html) — Illustrated Wiki gateway for realms and world resources
+- [`lore.html`](lore.html) — Searchable lore archive with canon-status labels and hash-linked entries; legacy `wiki.html#entry` links redirect here
 - [`events.html`](events.html) — Official community event calendar and archive
 - [`reference.html`](reference.html) — Background and location art grouped by region
 
