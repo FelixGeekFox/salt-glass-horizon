@@ -121,11 +121,17 @@ function renderEntry(entry) {
 
   if (entry.image) {
     const figure = el("figure", "reader-hero-image");
+    const imageLink = el("a", "reader-image-link");
+    imageLink.href = entry.image;
+    imageLink.target = "_blank";
+    imageLink.rel = "noreferrer";
+    imageLink.setAttribute("aria-label", `Open ${entry.title} image at full resolution`);
     const image = document.createElement("img");
     image.src = entry.image;
     image.alt = entry.imageAlt || "";
     image.loading = "eager";
-    figure.append(image);
+    imageLink.append(image);
+    figure.append(imageLink);
     if (entry.imageNote) figure.append(el("figcaption", "image-note", entry.imageNote));
     fragment.append(figure);
   }
@@ -150,6 +156,12 @@ function renderEntry(entry) {
   if (entry.id === "reference-gallery") {
     const link = el("a", "reference-cta", "Open the Reference Gallery →");
     link.href = "reference.html";
+    fragment.append(link);
+  }
+
+  if (entry.id === "bloom-and-thorn") {
+    const link = el("a", "reference-cta", "Read SGH Comic →");
+    link.href = "comics.html";
     fragment.append(link);
   }
 
@@ -186,7 +198,7 @@ function resetWiki() {
 
 async function loadWiki() {
   try {
-    const response = await fetch("wiki/entries.json?v=4");
+    const response = await fetch("wiki/entries.json?v=5");
     if (!response.ok) throw new Error(`Archive returned ${response.status}`);
     const data = await response.json();
     wikiState.entries = data.entries;

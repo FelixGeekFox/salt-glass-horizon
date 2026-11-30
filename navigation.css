@@ -7,6 +7,7 @@
   --nav-line: rgba(229,197,138,.42);
 }
 html { overflow-x:clip; }
+.sr-only { position:absolute!important; width:1px!important; height:1px!important; padding:0!important; margin:-1px!important; overflow:hidden!important; clip:rect(0,0,0,0)!important; white-space:nowrap!important; border:0!important; }
 
 .global-header {
   position: absolute;
@@ -42,6 +43,7 @@ html { overflow-x:clip; }
 .global-menu-toggle[aria-expanded="true"] span:nth-child(1) { transform:translateY(6px) rotate(45deg); }
 .global-menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity:0; }
 .global-menu-toggle[aria-expanded="true"] span:nth-child(3) { transform:translateY(-6px) rotate(-45deg); }
+.site-credit { position:relative; z-index:1; padding:15px 24px 17px; color:rgba(255,243,220,.4); background:#050819; border-top:1px solid rgba(229,197,138,.15); font:700 8px "Inter",sans-serif; letter-spacing:.09em; text-align:center; text-transform:uppercase; }
 
 @media (max-width:1120px) {
   .global-menu { gap:16px; }

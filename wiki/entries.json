@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "entries": [
     {
       "id": "world-overview",
@@ -25,7 +25,7 @@
         },
         {
           "label": "Central storyline",
-          "value": "Bloom and Thorn is one story within the wider world"
+          "value": "SGH Comic is one story within the wider world"
         },
         {
           "label": "Story principle",
@@ -452,6 +452,9 @@
       "status": "Confirmed",
       "kicker": "Crown Prince of Ardessa",
       "summary": "The warm-hearted Crown Prince of Ardessa, a royal heir and diplomat whose bond with Prince Briar Ternov has grown from childhood friendship into private romantic love.",
+      "image": "assets/wiki/characters/clover.webp",
+      "imageAlt": "Prince Clover Ardessa character introduction sheet",
+      "imageNote": "Approved character introduction sheet. Select the image to open it at full resolution.",
       "facts": [
         {
           "label": "Canonical full name",
@@ -502,7 +505,7 @@
           ]
         },
         {
-          "title": "Bloom and Thorn",
+          "title": "SGH Comic",
           "paragraphs": [
             "Clover meets Prince Briar Ternov during a childhood diplomatic visit and tries to make him laugh. Their connection grows through later garden encounters and adolescence into a private romantic love, shaped by royal expectations and periods of separation.",
             "Ryuu is Clover's trusted adviser and confidant, as well as his bodyguard. Prince Briar Ternov is another of his closest companions."
@@ -525,6 +528,9 @@
       "status": "Confirmed",
       "kicker": "Imperial heir of Ternovya",
       "summary": "The composed imperial heir of Ternovya, a diplomat and strategist whose private warmth and long-standing love for Prince Clover Ardessa sit beneath a reserved public manner.",
+      "image": "assets/wiki/characters/briar.webp",
+      "imageAlt": "Prince Briar Ternov character introduction sheet",
+      "imageNote": "Approved character introduction sheet. Select the image to open it at full resolution.",
       "facts": [
         {
           "label": "Canonical full name",
@@ -596,6 +602,9 @@
       "status": "Confirmed",
       "kicker": "Ardessan royal household",
       "summary": "Prince Clover Ardessa's trusted adviser, confidant, and bodyguard.",
+      "image": "assets/wiki/characters/ryuu.webp",
+      "imageAlt": "Ryuu character introduction sheet",
+      "imageNote": "Approved character introduction sheet. Select the image to open it at full resolution.",
       "facts": [
         {
           "label": "Name",
@@ -606,12 +615,16 @@
           "value": "Trusted adviser, confidant, and bodyguard"
         },
         {
-          "label": "Associated character",
-          "value": "Prince Clover Ardessa"
+          "label": "Origin",
+          "value": "Kingdom of Ardessa"
         },
         {
-          "label": "Full profile",
-          "value": "Awaiting approved reference material"
+          "label": "Race / kin",
+          "value": "Human"
+        },
+        {
+          "label": "Pronouns",
+          "value": "He/him"
         }
       ],
       "sections": [
@@ -619,7 +632,7 @@
           "title": "Confirmed role",
           "paragraphs": [
             "Ryuu serves as Prince Clover Ardessa's trusted adviser, confidant, and bodyguard.",
-            "Appearance, heritage, personality, abilities, history, and wider relationships should remain open until the latest approved character sheet is reviewed."
+            "His approved introduction sheet additionally establishes his Ardessan origin, human kin, and he/him pronouns. Personality, abilities, history, and wider relationships remain open until supported by approved prose sources."
           ]
         }
       ],
@@ -636,42 +649,80 @@
       "status": "Confirmed",
       "kicker": "Palace alchemist and inventor",
       "summary": "An alchemist and inventor associated with the Ardessan palace and Prince Clover Ardessa.",
+      "image": "assets/wiki/characters/whim.webp",
+      "imageAlt": "Whim character introduction sheet",
+      "imageNote": "Approved character introduction sheet. Select the image to open it at full resolution.",
       "facts": [
         { "label": "Name", "value": "Whim" },
+        { "label": "Title", "value": "The Glitch Bard" },
+        { "label": "Origin", "value": "Vessara, Ardessa" },
         { "label": "Role", "value": "Palace alchemist and inventor" },
-        { "label": "Associated character", "value": "Prince Clover Ardessa" },
-        { "label": "Full profile", "value": "Awaiting approved reference material" }
+        { "label": "Race / kin", "value": "Human" },
+        { "label": "Pronouns", "value": "He/him" }
       ],
       "sections": [
         {
           "title": "Confirmed role",
           "paragraphs": [
             "Whim is the palace alchemist and inventor and is part of Prince Clover Ardessa's known circle.",
-            "Appearance, heritage, personality, specialities, inventions, history, and wider relationships remain open until approved source material is reviewed."
+            "His approved introduction sheet additionally establishes his Vessaran origin, title as the Glitch Bard, human kin, and he/him pronouns. Personality, specialities, inventions, history, and wider relationships remain open until supported by approved prose sources."
           ]
         }
       ],
       "related": ["clover", "ardessa", "salt-glass", "bloom-and-thorn"]
     },
     {
+      "id": "envee",
+      "title": "Envee",
+      "category": "Characters",
+      "status": "Visual Reference",
+      "kicker": "Bramblepath Guide",
+      "summary": "An approved visual-reference character from the Ardessan Forest, identified as a woodland guide and Bramblehare Greenkin.",
+      "image": "assets/wiki/characters/envee.webp",
+      "imageAlt": "Envee character introduction sheet",
+      "imageNote": "Approved character introduction sheet. Select the image to open it at full resolution.",
+      "facts": [
+        { "label": "Name", "value": "Envee" },
+        { "label": "Origin", "value": "Ardessan Forest" },
+        { "label": "Occupation / role", "value": "Woodland guide" },
+        { "label": "Race / kin", "value": "Bramblehare Greenkin" },
+        { "label": "Pronouns", "value": "He/they" }
+      ],
+      "sections": [
+        {
+          "title": "Approved visual reference",
+          "paragraphs": [
+            "Envee's approved introduction sheet identifies him as a Bramblepath Guide from the Ardessan Forest, working as a woodland guide and belonging to the Bramblehare Greenkin.",
+            "His wider history, personality, abilities, relationships, and place in shared story canon remain open until supported by approved prose sources."
+          ]
+        }
+      ],
+      "related": ["ardessa", "maksym"]
+    },
+    {
       "id": "maksym",
       "title": "Maksym",
       "category": "Characters",
       "status": "Confirmed",
-      "kicker": "Denizen of Ardessa's forest court",
-      "summary": "Known as Maks, a denizen of Ardessa's forest court whose full character profile awaits approved reference material.",
+      "kicker": "Canopy Courier",
+      "summary": "Known as Maks, a sugar glider kin and canopy courier from Ardessa's Forest Court.",
+      "image": "assets/wiki/characters/maksym.webp",
+      "imageAlt": "Maksym character introduction sheet",
+      "imageNote": "Approved character introduction sheet. Select the image to open it at full resolution.",
       "facts": [
         { "label": "Name", "value": "Maksym" },
         { "label": "Also known as", "value": "Maks" },
-        { "label": "Home", "value": "Ardessa's forest court" },
-        { "label": "Full profile", "value": "Awaiting approved reference material" }
+        { "label": "Origin", "value": "Ardessa's Forest Court" },
+        { "label": "Occupation / role", "value": "Canopy courier" },
+        { "label": "Race / kin", "value": "Sugar glider kin" },
+        { "label": "Pronouns", "value": "He/him" }
       ],
       "sections": [
         {
           "title": "Confirmed place in the world",
           "paragraphs": [
-            "Maksym, often called Maks, is a denizen of Ardessa's forest court.",
-            "The forest court's political status and Maksym's appearance, heritage, personality, occupation, abilities, and relationships should remain open until the latest approved character material is reviewed."
+            "Maksym, often called Maks, is a canopy courier and sugar glider kin from Ardessa's Forest Court.",
+            "His approved introduction sheet establishes his visual reference and he/him pronouns. The forest court's political status and Maksym's wider history, personality, abilities, and relationships remain open until supported by approved prose sources."
           ]
         }
       ],
@@ -684,6 +735,9 @@
       "status": "Confirmed",
       "kicker": "Ternovyan magitech specialist",
       "summary": "A Ternovyan government magitech specialist and long-standing friend of Prince Briar Ternov.",
+      "image": "assets/wiki/characters/claude.webp",
+      "imageAlt": "Claude Sonev character introduction sheet",
+      "imageNote": "Approved character introduction sheet. Select the image to open it at full resolution.",
       "facts": [
         {
           "label": "Name",
@@ -723,7 +777,7 @@
     },
     {
       "id": "bloom-and-thorn",
-      "title": "Bloom and Thorn",
+      "title": "SGH Comic",
       "category": "Stories",
       "status": "Confirmed",
       "kicker": "A central Salt Glass Horizon storyline",
@@ -750,7 +804,7 @@
         {
           "title": "Premise",
           "paragraphs": [
-            "Bloom and Thorn follows Prince Clover Ardessa and Prince Briar Ternov as a childhood connection develops into close friendship and private romantic love alongside the expectations of royal life.",
+            "SGH Comic follows Prince Clover Ardessa and Prince Briar Ternov as a childhood connection develops into close friendship and private romantic love alongside the expectations of royal life.",
             "With Ardessa and Ternovya approaching war over saltglass, the princes travel beneath the sea to open peace talks with Irdain. Their story is central, but Salt Glass Horizon remains a shared world for original characters, independent stories, community events, art, and collaborative roleplay beyond the royal storyline."
           ]
         },

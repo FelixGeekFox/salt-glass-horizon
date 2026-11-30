@@ -1,0 +1,32 @@
+{
+  "updated": "2026-11-30",
+  "volumes": [
+    {
+      "id": "volume-0",
+      "number": 0,
+      "title": "Prologue",
+      "series": "Salt Glass Horizon",
+      "description": "The prologue to Salt Glass Horizon. It began softly, with a promise neither spoke.",
+      "cover": "assets/comics/volume-0/cover.webp",
+      "readerUrl": "comic.html?volume=volume-0",
+      "storyPageCount": 13,
+      "pages": [
+        { "label": "Cover", "src": "assets/comics/volume-0/pages/000-cover.webp", "width": 1086, "height": 1448 },
+        { "label": "Page 0.1", "src": "assets/comics/volume-0/pages/001-page-1.webp", "width": 1086, "height": 1448 },
+        { "label": "Page 0.2", "src": "assets/comics/volume-0/pages/002-page-2.webp", "width": 1024, "height": 1536 },
+        { "label": "Page 1", "src": "assets/comics/volume-0/pages/003-page-3.webp", "width": 1086, "height": 1448 },
+        { "label": "Page 4", "src": "assets/comics/volume-0/pages/004-page-4.webp", "width": 1086, "height": 1448 },
+        { "label": "Page 5", "src": "assets/comics/volume-0/pages/005-page-5.webp", "width": 1070, "height": 1470 },
+        { "label": "Page 6", "src": "assets/comics/volume-0/pages/006-page-6.webp", "width": 1070, "height": 1470 },
+        { "label": "Page 7", "src": "assets/comics/volume-0/pages/007-page-7.webp", "width": 1086, "height": 1448 },
+        { "label": "Page 8", "src": "assets/comics/volume-0/pages/008-page-8.webp", "width": 1086, "height": 1448 },
+        { "label": "Page 9", "src": "assets/comics/volume-0/pages/009-page-9.webp", "width": 1086, "height": 1448 },
+        { "label": "Page 10", "src": "assets/comics/volume-0/pages/010-page-10.webp", "width": 1086, "height": 1448 },
+        { "label": "Page 11", "src": "assets/comics/volume-0/pages/011-page-11.webp", "width": 1086, "height": 1448 },
+        { "label": "Page 12", "src": "assets/comics/volume-0/pages/012-page-12.webp", "width": 1087, "height": 1446 },
+        { "label": "Page 13", "src": "assets/comics/volume-0/pages/013-page-13.webp", "width": 1086, "height": 1448 },
+        { "label": "Back cover", "src": "assets/comics/volume-0/pages/014-back-cover.webp", "width": 1086, "height": 1448 }
+      ]
+    }
+  ]
+}

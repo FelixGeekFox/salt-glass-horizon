@@ -27,12 +27,16 @@ A public library of thread graphics, portrait overlays, prompt fragments, and ro
 - [`templates.html`](templates.html) — Official reusable layouts and download tools
 - [`wiki.html`](wiki.html) — Illustrated Wiki gateway for realms and world resources
 - [`lore.html`](lore.html) — Searchable lore archive with canon-status labels and hash-linked entries; legacy `wiki.html#entry` links redirect here
+- [`comics.html`](comics.html) — Chronological comic-volume shelf
+- [`comic.html`](comic.html) — Full-resolution, keyboard- and swipe-enabled comic reader driven by `assets/comics/manifest.json`
 - [`events.html`](events.html) — Official community event calendar and archive
 - [`reference.html`](reference.html) — Background and location art grouped by region
 
 The World Archive deliberately distinguishes **Confirmed**, **Official Event**, **Visual Reference**, and **Open Canon** material. An unfinished biography or history remains visibly unfinished instead of being padded with inference.
 
 The Wiki and realm-resource pages use a shared midnight-indigo, ivory, and antique-gold design system. Existing Wiki hashes and legacy gallery URLs remain stable.
+
+Approved character introduction sheets live under `assets/wiki/characters/` and are attached to their matching Lore Archive entries. New comic volumes should be added to `assets/comics/` and then registered in the comic manifest.
 
 ## Adding an asset
 
