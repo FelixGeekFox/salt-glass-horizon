@@ -1,21 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1731" height="909" viewBox="0 0 1731 909" role="img" aria-labelledby="title desc">
   <title id="title">Salt Glass Horizon Creator Kit</title>
-  <desc id="desc">A sea-glass crystal rises above a moonlit fantasy horizon.</desc>
-  <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071B43"/><stop offset="1" stop-color="#092E83"/></linearGradient>
-    <linearGradient id="g" x2="1"><stop stop-color="#35D6F1" stop-opacity=".15"/><stop offset=".5" stop-color="#35D6F1" stop-opacity=".72"/><stop offset="1" stop-color="#7861CF" stop-opacity=".2"/></linearGradient>
-    <radialGradient id="sun"><stop stop-color="#F2CC81" stop-opacity=".3"/><stop offset="1" stop-color="#F2CC81" stop-opacity="0"/></radialGradient>
-  </defs>
-  <rect width="1200" height="630" fill="url(#bg)"/>
-  <circle cx="935" cy="235" r="165" fill="url(#sun)" stroke="#d8b66a" stroke-opacity=".38"/>
-  <path d="M865 458 938 92l75 366Z" fill="url(#g)" stroke="#a9f0e8" stroke-opacity=".6"/>
-  <path d="m938 92 2 366M888 350l52-258 39 258" fill="none" stroke="#d9fff9" stroke-opacity=".3"/>
-  <path d="M0 454c132-36 249 35 372 0s239 42 371 2 272 31 457-10v184H0Z" fill="#092e39"/>
-  <path d="M0 480c150 38 283-35 425 4s267-27 405 4 241-26 370-3" fill="none" stroke="#64d7cf" stroke-opacity=".25" stroke-width="3"/>
-  <path d="M98 93h72" stroke="#64d7cf"/>
-  <text x="98" y="82" fill="#a9f0e8" font-family="Arial, sans-serif" font-size="16" letter-spacing="5">THE GLASSHOUSE ARCHIVE</text>
-  <text x="98" y="205" fill="#f6f1e6" font-family="Georgia, serif" font-size="72">Salt Glass</text>
-  <text x="98" y="280" fill="#f3d991" font-family="Georgia, serif" font-size="72" font-style="italic">Horizon</text>
-  <text x="102" y="332" fill="#a9b8bb" font-family="Arial, sans-serif" font-size="19" letter-spacing="7">CREATOR KIT</text>
-  <text x="102" y="388" fill="#d5ddda" font-family="Georgia, serif" font-size="21">Assets and tools for stories at the edge of a glass-bright sea.</text>
+  <desc id="desc">The Glasshouse Archive Creator Kit beside a luminous salt-glass crystal rising from the sea.</desc>
+  <image href="og-card.webp" width="1731" height="909" preserveAspectRatio="xMidYMid slice"/>
 </svg>

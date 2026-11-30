@@ -104,6 +104,28 @@ function renderList() {
   }));
 }
 
+function buildCharacterDirectory(currentId) {
+  const section = el("section", "character-directory");
+  section.append(el("h2", "", "Character directory"));
+  const grid = el("nav", "character-directory-grid");
+  grid.setAttribute("aria-label", "Choose a character");
+
+  wikiState.entries.filter(item => item.category === "Characters" && item.image).forEach(item => {
+    const link = el("a", "character-directory-card");
+    link.href = `#${item.id}`;
+    if (item.id === currentId) link.setAttribute("aria-current", "page");
+    const image = document.createElement("img");
+    image.src = item.image.replace("/headshots/", "/headshots/thumbs/");
+    image.alt = "";
+    image.loading = "lazy";
+    link.append(image, el("span", "", item.title));
+    grid.append(link);
+  });
+
+  section.append(grid);
+  return section;
+}
+
 function renderEntry(entry) {
   const fragment = document.createDocumentFragment();
   const breadcrumb = el("div", "reader-breadcrumb");
@@ -119,8 +141,11 @@ function renderEntry(entry) {
   header.append(heading, badge);
   fragment.append(header);
 
+  if (entry.category === "Characters") fragment.append(buildCharacterDirectory(entry.id));
+
+  let imageFigure = null;
   if (entry.image) {
-    const figure = el("figure", "reader-hero-image");
+    imageFigure = el("figure", "reader-hero-image");
     const imageLink = el("a", "reader-image-link");
     imageLink.href = entry.image;
     imageLink.target = "_blank";
@@ -131,19 +156,50 @@ function renderEntry(entry) {
     image.alt = entry.imageAlt || "";
     image.loading = "eager";
     imageLink.append(image);
-    figure.append(imageLink);
-    if (entry.imageNote) figure.append(el("figcaption", "image-note", entry.imageNote));
-    fragment.append(figure);
+    imageFigure.append(imageLink);
+    if (entry.imageNote) imageFigure.append(el("figcaption", "image-note", entry.imageNote));
   }
 
+  let factGrid = null;
   if (entry.facts.length) {
-    const facts = el("dl", "fact-grid");
+    factGrid = el("dl", "fact-grid");
     entry.facts.forEach(fact => {
       const group = el("div");
       group.append(el("dt", "", fact.label), el("dd", "", fact.value));
-      facts.append(group);
+      factGrid.append(group);
     });
-    fragment.append(facts);
+  }
+
+  if (entry.category === "Characters" && imageFigure && factGrid) {
+    imageFigure.classList.add("character-headshot");
+    const profile = el("div", "character-profile");
+    profile.append(imageFigure, factGrid);
+    fragment.append(profile);
+  } else {
+    if (imageFigure) fragment.append(imageFigure);
+    if (factGrid) fragment.append(factGrid);
+  }
+
+  if (entry.gallery?.length) {
+    const gallery = el("section", "reader-gallery");
+    gallery.append(el("h2", "", entry.galleryTitle || "Visual references"));
+    const grid = el("div", "reader-gallery-grid");
+    entry.gallery.forEach(item => {
+      const figure = el("figure");
+      const link = el("a");
+      link.href = item.src;
+      link.target = "_blank";
+      link.rel = "noreferrer";
+      const image = document.createElement("img");
+      image.src = item.src;
+      image.alt = item.alt || "";
+      image.loading = "lazy";
+      link.append(image);
+      figure.append(link, el("figcaption", "", item.title));
+      grid.append(figure);
+    });
+    gallery.append(grid);
+    fragment.append(gallery);
   }
 
   entry.sections.forEach(section => {
@@ -198,7 +254,7 @@ function resetWiki() {
 
 async function loadWiki() {
   try {
-    const response = await fetch("wiki/entries.json?v=5");
+    const response = await fetch("wiki/entries.json?v=7");
     if (!response.ok) throw new Error(`Archive returned ${response.status}`);
     const data = await response.json();
     wikiState.entries = data.entries;

@@ -8,7 +8,7 @@
       "status": "Confirmed",
       "kicker": "World premise",
       "summary": "A shared fantasy roleplay world on the brink of war, where saltglass holds magic and no single storyline defines the whole setting.",
-      "image": "assets/site/og-card.svg",
+      "image": "assets/site/og-card.webp",
       "imageAlt": "Salt-glass crystal rising above a moonlit fantasy horizon",
       "facts": [
         {
@@ -262,6 +262,24 @@
           "value": "The guide is a starting point, not a restrictive menu"
         }
       ],
+    "galleryTitle": "Race reference guides",
+    "gallery": [
+      {
+        "title": "Greenkin of Ardessa",
+        "src": "assets/realms/ardessa/races/seven-human-fae-of-vessara.webp",
+        "alt": "Illustrated compendium of the seven Greenkin peoples of Ardessa"
+      },
+      {
+        "title": "Five Peoples of Ternovya",
+        "src": "assets/realms/ternovya/races/five-peoples-of-ternovya.webp",
+        "alt": "Illustrated reference guide to five peoples of Ternovya"
+      },
+      {
+        "title": "Irdain Merfolk Field Guide",
+        "src": "assets/realms/irdain/races/irdain-merfolk-field-guide.webp",
+        "alt": "Illustrated field guide to the merfolk peoples of Irdain"
+      }
+    ],
       "sections": [
         {
           "title": "Humans",
@@ -452,9 +470,9 @@
       "status": "Confirmed",
       "kicker": "Crown Prince of Ardessa",
       "summary": "The warm-hearted Crown Prince of Ardessa, a royal heir and diplomat whose bond with Prince Briar Ternov has grown from childhood friendship into private romantic love.",
-      "image": "assets/wiki/characters/clover.webp",
-      "imageAlt": "Prince Clover Ardessa character introduction sheet",
-      "imageNote": "Approved character introduction sheet. Select the image to open it at full resolution.",
+      "image": "assets/wiki/characters/headshots/clover.webp",
+      "imageAlt": "Approved headshot of Prince Clover Ardessa",
+      "imageNote": "Approved character headshot. Select the image to open it at full resolution.",
       "facts": [
         {
           "label": "Canonical full name",
@@ -528,9 +546,9 @@
       "status": "Confirmed",
       "kicker": "Imperial heir of Ternovya",
       "summary": "The composed imperial heir of Ternovya, a diplomat and strategist whose private warmth and long-standing love for Prince Clover Ardessa sit beneath a reserved public manner.",
-      "image": "assets/wiki/characters/briar.webp",
-      "imageAlt": "Prince Briar Ternov character introduction sheet",
-      "imageNote": "Approved character introduction sheet. Select the image to open it at full resolution.",
+      "image": "assets/wiki/characters/headshots/briar.webp",
+      "imageAlt": "Approved headshot of Prince Briar Ternov",
+      "imageNote": "Approved character headshot. Select the image to open it at full resolution.",
       "facts": [
         {
           "label": "Canonical full name",
@@ -602,9 +620,9 @@
       "status": "Confirmed",
       "kicker": "Ardessan royal household",
       "summary": "Prince Clover Ardessa's trusted adviser, confidant, and bodyguard.",
-      "image": "assets/wiki/characters/ryuu.webp",
-      "imageAlt": "Ryuu character introduction sheet",
-      "imageNote": "Approved character introduction sheet. Select the image to open it at full resolution.",
+      "image": "assets/wiki/characters/headshots/ryuu.webp",
+      "imageAlt": "Approved headshot of Ryuu",
+      "imageNote": "Approved character headshot. Select the image to open it at full resolution.",
       "facts": [
         {
           "label": "Name",
@@ -649,9 +667,9 @@
       "status": "Confirmed",
       "kicker": "Palace alchemist and inventor",
       "summary": "An alchemist and inventor associated with the Ardessan palace and Prince Clover Ardessa.",
-      "image": "assets/wiki/characters/whim.webp",
-      "imageAlt": "Whim character introduction sheet",
-      "imageNote": "Approved character introduction sheet. Select the image to open it at full resolution.",
+      "image": "assets/wiki/characters/headshots/whim.webp",
+      "imageAlt": "Approved headshot of Whim",
+      "imageNote": "Approved character headshot. Select the image to open it at full resolution.",
       "facts": [
         { "label": "Name", "value": "Whim" },
         { "label": "Title", "value": "The Glitch Bard" },
@@ -678,9 +696,9 @@
       "status": "Visual Reference",
       "kicker": "Bramblepath Guide",
       "summary": "An approved visual-reference character from the Ardessan Forest, identified as a woodland guide and Bramblehare Greenkin.",
-      "image": "assets/wiki/characters/envee.webp",
-      "imageAlt": "Envee character introduction sheet",
-      "imageNote": "Approved character introduction sheet. Select the image to open it at full resolution.",
+      "image": "assets/wiki/characters/headshots/envee.webp",
+      "imageAlt": "Approved headshot of Envee",
+      "imageNote": "Approved character headshot. Select the image to open it at full resolution.",
       "facts": [
         { "label": "Name", "value": "Envee" },
         { "label": "Origin", "value": "Ardessan Forest" },
@@ -706,9 +724,9 @@
       "status": "Confirmed",
       "kicker": "Canopy Courier",
       "summary": "Known as Maks, a sugar glider kin and canopy courier from Ardessa's Forest Court.",
-      "image": "assets/wiki/characters/maksym.webp",
-      "imageAlt": "Maksym character introduction sheet",
-      "imageNote": "Approved character introduction sheet. Select the image to open it at full resolution.",
+      "image": "assets/wiki/characters/headshots/maksym.webp",
+      "imageAlt": "Approved headshot of Maksym",
+      "imageNote": "Approved character headshot. Select the image to open it at full resolution.",
       "facts": [
         { "label": "Name", "value": "Maksym" },
         { "label": "Also known as", "value": "Maks" },
@@ -735,9 +753,9 @@
       "status": "Confirmed",
       "kicker": "Ternovyan magitech specialist",
       "summary": "A Ternovyan government magitech specialist and long-standing friend of Prince Briar Ternov.",
-      "image": "assets/wiki/characters/claude.webp",
-      "imageAlt": "Claude Sonev character introduction sheet",
-      "imageNote": "Approved character introduction sheet. Select the image to open it at full resolution.",
+      "image": "assets/wiki/characters/headshots/claude.webp",
+      "imageAlt": "Approved headshot of Claude Sonev",
+      "imageNote": "Approved character headshot. Select the image to open it at full resolution.",
       "facts": [
         {
           "label": "Name",
