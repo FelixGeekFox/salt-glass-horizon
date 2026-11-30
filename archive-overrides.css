@@ -1,0 +1,21 @@
+.archive-resource-page { color:#fff3dc; background:#10142f; }
+.archive-resource-page .page-hero { color:#fff3dc; background:linear-gradient(90deg,rgba(16,20,47,.98),rgba(16,20,47,.75) 56%,rgba(16,20,47,.2)),url("assets/wiki/wiki-hero.webp") center/cover no-repeat; border-bottom:1px solid rgba(229,197,138,.35); }
+.archive-resource-page .page-hero .eyebrow { color:#e5c58a; }
+.archive-resource-page .page-hero > div > p:last-child { color:rgba(255,243,220,.7); }
+.archive-resource-page .page-hero-mark { color:rgba(169,151,218,.18); }
+.archive-resource-page .template-section { background:radial-gradient(circle at 100% 0,rgba(169,151,218,.12),transparent 30rem),#10142f; }
+.archive-resource-page .section-heading h2 { color:#fff3dc; }
+.archive-resource-page .section-heading > p { color:#c8c1d5; }
+.archive-resource-page .template-showcase { background:#1b2047; border-color:rgba(229,197,138,.42); box-shadow:0 30px 75px rgba(0,0,0,.3); }
+.archive-resource-page .template-preview { background:#0a0e27; border-right-color:rgba(229,197,138,.24); }
+.archive-resource-page .template-info h3 { color:#fff3dc; }
+.archive-resource-page .template-info > p { color:#c8c1d5; }
+.archive-resource-page .template-details div { border-top-color:rgba(229,197,138,.22); }
+.archive-resource-page .template-details dt { color:#e5c58a; }
+.archive-resource-page .template-details dd { color:#c8c1d5; }
+.archive-resource-page .template-actions .button-primary { color:#10142f; background:#e5c58a; border-color:#e5c58a; }
+.archive-resource-page .template-actions .button-ghost { color:#fff3dc; border-color:rgba(229,197,138,.38); }
+.archive-resource-page .template-note { color:#c8c1d5; background:rgba(37,43,88,.65); border-color:rgba(229,197,138,.3); }
+.archive-resource-page .site-footer { color:rgba(255,243,220,.45); background:#070a1e; border-top:1px solid rgba(229,197,138,.18); }
+.archive-resource-page .site-footer strong { color:#fff3dc; }
+.archive-resource-page .site-footer a { color:#e5c58a; }

@@ -14,19 +14,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="landing.css?v=2">
+  <link rel="stylesheet" href="landing.css?v=3">
+  <link rel="stylesheet" href="navigation.css?v=1">
+  <script src="navigation.js?v=1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#portals">Skip to the archive doors</a>
-  <header class="landing-header">
-    <a class="brand" href="index.html" aria-label="Salt Glass Horizon home">
-      <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M24 3 39 15l-4 22-11 8-11-8-4-22L24 3Z"/><path d="m24 8 4 13-4 18-4-18 4-13Z"/><path d="m12 17 8 4m16-4-8 4"/></svg>
-      <span><strong>Salt Glass Horizon</strong><small>Creator Archive</small></span>
-    </a>
-    <div class="landing-header-actions">
-      <a class="events-link" href="events.html">Events</a>
-      <a class="reddit-link" href="https://www.reddit.com/r/SaltGlassHorizon/" target="_blank" rel="noreferrer">Visit the world <span aria-hidden="true">↗</span></a>
-    </div>
+  <header class="global-header">
+    <a class="global-brand" href="index.html" aria-label="Salt Glass Horizon home"><span class="global-brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 3 39 15l-4 22-11 8-11-8-4-22L24 3Z"/><path d="m24 8 4 13-4 18-4-18 4-13Z"/></svg></span><span class="global-brand-copy"><strong>Salt Glass Horizon</strong><small>Creator Archive</small></span></a>
+    <button class="global-menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-global-menu-toggle><span></span><span></span><span></span><span class="sr-only">Toggle full menu</span></button>
+    <nav class="global-menu" id="site-menu" aria-label="Full site menu" data-global-menu><a href="index.html" aria-current="page">Home</a><a href="wiki.html">Wiki</a><a href="roleplay-assets.html">Assets</a><a href="templates.html">Templates</a><a href="events.html">Events</a><a href="reference.html">Gallery</a><a class="global-menu-cta" href="https://www.reddit.com/r/SaltGlassHorizon/" target="_blank" rel="noreferrer">Visit Reddit ↗</a></nav>
   </header>
 
   <main>
@@ -50,7 +47,6 @@
         <a class="portal-card assets-card" href="roleplay-assets.html">
           <img src="assets/locations/ardessa/vessaras-working-harbour-at-golden-hour.webp" alt="Vessara harbour glowing at golden hour">
           <span class="portal-shade" aria-hidden="true"></span>
-          <span class="portal-number">01</span>
           <span class="portal-copy">
             <small>Build the scene</small>
             <strong>Roleplay Assets</strong>
@@ -62,7 +58,6 @@
         <a class="portal-card templates-card" href="templates.html">
           <img src="assets/templates/character-introduction-template.webp" alt="Salt Glass Horizon Character Introduction Template">
           <span class="portal-shade" aria-hidden="true"></span>
-          <span class="portal-number">02</span>
           <span class="portal-copy">
             <small>Shape the introduction</small>
             <strong>Templates</strong>
@@ -74,7 +69,6 @@
         <a class="portal-card wiki-card" href="wiki.html">
           <img src="assets/locations/irdain/irdains-underwater-salt-glass-archive.webp" alt="The luminous underwater salt-glass archive of Irdain">
           <span class="portal-shade" aria-hidden="true"></span>
-          <span class="portal-number">03</span>
           <span class="portal-copy">
             <small>Read the living record</small>
             <strong>Wiki</strong>

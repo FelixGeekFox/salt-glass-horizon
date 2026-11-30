@@ -1,13 +1,13 @@
 :root {
-  --midnight: #071b43;
-  --royal: #092e83;
-  --glacial: #77b9f0;
-  --saltglass: #35d6f1;
-  --aurora: #7861cf;
-  --starlight: #f2cc81;
-  --pearl: #fff3da;
-  --mist: #b8cae5;
-  --line: rgba(119, 185, 240, .22);
+  --midnight: #10142f;
+  --royal: #1b2047;
+  --glacial: #a997da;
+  --saltglass: #e5c58a;
+  --aurora: #7968b4;
+  --starlight: #e5c58a;
+  --pearl: #fff3dc;
+  --mist: #c8c1d5;
+  --line: rgba(229,197,138,.34);
   --display: "Cinzel", Georgia, serif;
   --editorial: "Cormorant Garamond", Georgia, serif;
   --body: "Inter", Arial, sans-serif;
@@ -15,7 +15,7 @@
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 20px; }
-body { margin: 0; min-width: 320px; color: var(--pearl); background: var(--midnight); font-family: var(--body); line-height: 1.55; background-image: radial-gradient(circle at 85% 8%, rgba(53,214,241,.11), transparent 28rem), linear-gradient(rgba(255,255,255,.018) 1px, transparent 1px); background-size: auto, 100% 5rem; }
+body { margin: 0; min-width: 320px; color: var(--pearl); background: var(--midnight); font-family: var(--body); line-height: 1.55; background-image: radial-gradient(circle at 85% 8%, rgba(169,151,218,.12), transparent 28rem), linear-gradient(rgba(255,255,255,.018) 1px, transparent 1px); background-size: auto, 100% 5rem; }
 a { color: inherit; }
 button { font: inherit; }
 img { display: block; max-width: 100%; }
@@ -33,7 +33,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--starlight); out
 .site-header nav a:hover { color: var(--pearl); }
 .site-header .nav-cta { color: var(--starlight); border: 1px solid rgba(242,204,129,.5); }
 main { overflow: hidden; }
-.hero { position: relative; min-height: 540px; padding: clamp(4.5rem,10vw,8rem) clamp(1.3rem,8vw,8rem) 5rem; overflow: hidden; border-bottom: 1px solid var(--line); background: linear-gradient(90deg,rgba(7,27,67,.98),rgba(7,27,67,.83) 48%,rgba(7,27,67,.32)),url("assets/site/twilight-horizon.webp") center/cover no-repeat; }
+.hero { position: relative; min-height: 540px; padding: clamp(8rem,12vw,10rem) clamp(1.3rem,8vw,8rem) 5rem; overflow: hidden; border-bottom: 1px solid var(--line); background: linear-gradient(90deg,rgba(16,20,47,.98),rgba(16,20,47,.82) 48%,rgba(16,20,47,.24)),url("assets/wiki/wiki-hero.webp") center/cover no-repeat; }
 .hero::after { content: "◇"; position: absolute; right: 6vw; top: 3rem; color: rgba(53,214,241,.12); font-family: var(--editorial); font-size: min(38vw,28rem); line-height: 1; }
 .hero > * { position: relative; z-index: 1; }
 .eyebrow, .realm-heading p { margin: 0 0 .7rem; color: var(--starlight); font-size: .68rem; font-weight: 800; letter-spacing: .19em; text-transform: uppercase; }

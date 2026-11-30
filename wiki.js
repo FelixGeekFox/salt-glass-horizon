@@ -12,6 +12,7 @@ const wikiEls = {
   reader: document.querySelector("[data-wiki-reader]"),
   empty: document.querySelector("[data-wiki-empty]"),
   count: document.querySelector("[data-entry-count]"),
+  updated: document.querySelector("[data-wiki-updated]"),
   toast: document.querySelector("[data-wiki-toast]"),
 };
 
@@ -185,11 +186,16 @@ function resetWiki() {
 
 async function loadWiki() {
   try {
-    const response = await fetch("wiki/entries.json?v=3");
+    const response = await fetch("wiki/entries.json?v=4");
     if (!response.ok) throw new Error(`Archive returned ${response.status}`);
     const data = await response.json();
     wikiState.entries = data.entries;
     wikiEls.count.textContent = String(data.entries.length);
+    if (wikiEls.updated && data.updated) {
+      const date = new Date(`${data.updated}T00:00:00`);
+      wikiEls.updated.dateTime = data.updated;
+      wikiEls.updated.textContent = new Intl.DateTimeFormat("en-AU", { day: "numeric", month: "long", year: "numeric" }).format(date);
+    }
     renderCategories();
     const requested = decodeURIComponent(location.hash.slice(1));
     const initial = data.entries.some(entry => entry.id === requested) ? requested : "world-overview";
@@ -210,6 +216,12 @@ wikiEls.search.addEventListener("input", event => {
 });
 document.querySelector("[data-clear-wiki]").addEventListener("click", resetWiki);
 document.querySelector("[data-reset-wiki]").addEventListener("click", resetWiki);
+document.addEventListener("click", event => {
+  const link = event.target.closest("[data-wiki-entry]");
+  if (!link) return;
+  event.preventDefault();
+  navigateTo(link.dataset.wikiEntry);
+});
 document.addEventListener("keydown", event => {
   if ((event.ctrlKey || event.metaKey) && event.key.toLocaleLowerCase() === "k") {
     event.preventDefault();

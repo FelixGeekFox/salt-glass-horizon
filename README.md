@@ -21,13 +21,17 @@ A public library of thread graphics, portrait overlays, prompt fragments, and ro
 ## Site map
 
 - [`index.html`](index.html) — Three-card landing page for the primary archive areas
-- [`roleplay-assets.html`](roleplay-assets.html) — Regional gateway to approved Ardessa, Ternovya, and Irdain location references
+- [`roleplay-assets.html`](roleplay-assets.html) — Regional gateway to the Ardessa, Ternovya, and Irdain visual-resource archives
+- [`ardessa.html`](ardessa.html), [`ternovya.html`](ternovya.html), [`irdain.html`](irdain.html) — Realm hubs for Places, Clothing and Style, and Races
+- `*-places.html`, `*-clothing-style.html`, `*-races.html` — Dedicated approved visual-reference collections for each realm
 - [`templates.html`](templates.html) — Official reusable layouts and download tools
 - [`wiki.html`](wiki.html) — Wiki with canon-status labels and hash-linked entries
 - [`events.html`](events.html) — Official community event calendar and archive
 - [`reference.html`](reference.html) — Background and location art grouped by region
 
 The World Archive deliberately distinguishes **Confirmed**, **Official Event**, **Visual Reference**, and **Open Canon** material. An unfinished biography or history remains visibly unfinished instead of being padded with inference.
+
+The Wiki and realm-resource pages use a shared midnight-indigo, ivory, and antique-gold design system. Existing Wiki hashes and legacy gallery URLs remain stable.
 
 ## Adding an asset
 

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "ardessa-forest-court",
+    "realm": "ardessa",
+    "category": "clothing",
+    "title": "The Forest Court",
+    "description": "An illustrated clothing and style guide from the Ardessa archive.",
+    "src": "assets/realms/ardessa/clothing/forest-court.png",
+    "preview": "assets/realms/ardessa/clothing/forest-court.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  {
+    "id": "ardessa-vessara-coastal-fashion",
+    "realm": "ardessa",
+    "category": "clothing",
+    "title": "Vessara Coastal Fashion Atlas",
+    "description": "An illustrated clothing and style guide from the Vessara archive.",
+    "src": "assets/realms/ardessa/clothing/vessara-coastal-fashion-atlas.png",
+    "preview": "assets/realms/ardessa/clothing/vessara-coastal-fashion-atlas.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  {
+    "id": "ardessa-seven-human-fae",
+    "realm": "ardessa",
+    "category": "races",
+    "title": "Seven Human-Fae of Vessara",
+    "description": "An illustrated peoples guide from the Ardessa archive.",
+    "src": "assets/realms/ardessa/races/seven-human-fae-of-vessara.png",
+    "preview": "assets/realms/ardessa/races/seven-human-fae-of-vessara.webp",
+    "width": 1086,
+    "height": 1448
+  },
+  {
+    "id": "irdain-dress-guide",
+    "realm": "irdain",
+    "category": "clothing",
+    "title": "The Dress of Irdain",
+    "description": "An illustrated clothing and style guide from the Irdain archive.",
+    "src": "assets/realms/irdain/clothing/dress-of-irdain.png",
+    "preview": "assets/realms/irdain/clothing/dress-of-irdain.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  {
+    "id": "irdain-merfolk-field-guide",
+    "realm": "irdain",
+    "category": "races",
+    "title": "Irdain Merfolk Field Guide",
+    "description": "An illustrated peoples guide from the Irdain archive.",
+    "src": "assets/realms/irdain/races/irdain-merfolk-field-guide.png",
+    "preview": "assets/realms/irdain/races/irdain-merfolk-field-guide.webp",
+    "width": 1086,
+    "height": 1448
+  },
+  {
+    "id": "ternovya-dress-style-guide",
+    "realm": "ternovya",
+    "category": "clothing",
+    "title": "Ternovyan Dress and Style Guide",
+    "description": "An illustrated clothing and style guide from the Ternovya archive.",
+    "src": "assets/realms/ternovya/clothing/ternovyan-dress-and-style-guide.png",
+    "preview": "assets/realms/ternovya/clothing/ternovyan-dress-and-style-guide.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  {
+    "id": "ternovya-five-peoples",
+    "realm": "ternovya",
+    "category": "races",
+    "title": "Five Peoples of Ternovya",
+    "description": "An illustrated peoples guide from the Ternovya archive.",
+    "src": "assets/realms/ternovya/races/five-peoples-of-ternovya.png",
+    "preview": "assets/realms/ternovya/races/five-peoples-of-ternovya.webp",
+    "width": 1086,
+    "height": 1448
+  }
+]

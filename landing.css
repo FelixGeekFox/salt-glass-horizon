@@ -50,7 +50,6 @@ h1 em { color: var(--starlight); font-family: var(--editorial); font-weight: 400
 .templates-card > img { object-position: center 19%; }
 .wiki-card > img { object-position: center; }
 .portal-shade { position: absolute; inset: 0; background: linear-gradient(180deg,rgba(7,27,67,.05),rgba(7,27,67,.34) 42%,rgba(7,27,67,.98) 90%); transition: background .35s ease; }
-.portal-number { position: absolute; top: 20px; left: 20px; padding: 6px 8px; color: var(--starlight); background: rgba(7,27,67,.74); border: 1px solid rgba(242,204,129,.35); font: 600 9px var(--body); letter-spacing: .12em; }
 .portal-copy { position: relative; z-index: 1; display: flex; width: 100%; flex-direction: column; padding: 31px; }
 .portal-copy small { color: var(--saltglass); font-size: 9px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
 .portal-copy strong { margin: 8px 0 12px; font-family: var(--display); font-size: clamp(29px,3vw,42px); font-weight: 400; line-height: 1; }
