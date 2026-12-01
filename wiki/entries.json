@@ -426,9 +426,16 @@
       "status": "Confirmed",
       "kicker": "Woodland community within Ardessa",
       "summary": "A close-knit woodland community across the river from Vessara, connected to the capital by trade, kinship, labour, and regular crossings.",
-      "image": "assets/wiki/realm-forest-court.webp",
-      "imageAlt": "The Forest Court gathered among old oaks in golden woodland light",
-      "imageNote": "Visual reference: the Forest Court in golden light.",
+      "image": "assets/wiki/realm-forest-court-town-centre.webp",
+      "imageAlt": "The Forest Court town centre gathered around an ancient oak beside clear woodland water",
+      "imageNote": "Official Forest Court realm cover: Forest Court Town Centre.",
+      "coverSource": {
+        "provider": "google-drive",
+        "fileId": "1mwR61_G3nGEdxTHEDx1yLizEJQLJTUkq",
+        "sourceName": "forest court town centre.png",
+        "modifiedTime": "2026-12-01T23:41:04.728Z",
+        "sha256": "31d8b5a475dadda6955dcf543082c5f290040a0382d1dc7894fd94d635b1e6f6"
+      },
       "facts": [
         { "label": "Realm", "value": "Ardessa" },
         { "label": "Relationship to Vessara", "value": "Across the same river; closely connected by trade and households with ties to both banks" },

@@ -23,7 +23,7 @@ const realmPages = {
     manifestName: "Forest Court",
     tagline: "Oakleaf, moss and amber",
     summary: "Approved visual references from the woodland Court, arranged by place, clothing and style, and peoples.",
-    hero: "assets/wiki/realm-forest-court.webp",
+    hero: "assets/wiki/realm-forest-court-town-centre.webp",
   },
 };
 
