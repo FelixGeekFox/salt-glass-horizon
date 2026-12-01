@@ -996,28 +996,102 @@
     },
     {
       "id": "saltstar-feast",
-      "title": "The Saltstar Feast",
+      "title": "Saltstar",
       "category": "Culture & Events",
       "status": "Official Event",
-      "kicker": "Saltstar season",
-      "summary": "A winter celebration shaped by glowing salt-glass stars, safe roads, shared tables, handmade gifts, remembrance, and offers of temporary peace.",
-      "image": "assets/starter/saltstar-sigil.svg",
-      "imageAlt": "A luminous crystalline Saltstar sigil",
+      "kicker": "The Festival of Returning Light",
+      "summary": "A yearly celebration centred on the winter solstice, marking the longest night and the gradual return of daylight.",
+      "image": "assets/events/saltstar/starbloom-tree.webp",
+      "imageAlt": "The broad-branched Starbloom Tree decorated with coloured glass stars, ribbons, wishes, and lanterns",
+      "imageNote": "Saltstar concept illustration from the approved illustrated lore document.",
       "facts": [
-        { "label": "Season", "value": "Winter / Saltstar season" },
-        { "label": "Approved programme", "value": "Two community events" },
-        { "label": "Core imagery", "value": "Salt-glass stars, safe roads, shared tables, gifts, remembrance, peace" }
+        { "label": "Timing", "value": "Yearly, around the winter solstice and longest night" },
+        { "label": "Ardessan focus", "value": "Starlight, the sea, remembrance, craftsmanship, renewal, and enduring connection" },
+        { "label": "Festival maxim", "value": "Even in the longest darkness, the sea remembers the stars." },
+        { "label": "Official community programme", "value": "The Market of Small Wonders and The Saltstar Feast & Glassmask Ball" },
+        { "label": "Development boundary", "value": "Detailed folklore, customs, cross-realm variants, and in-world dates remain proposed lore" }
+      ],
+      "galleryTitle": "Saltstar concept illustrations",
+      "gallery": [
+        { "title": "Saltstar Market", "src": "assets/events/saltstar/saltstar-market.webp", "full": "assets/events/saltstar/saltstar-market.jpg", "alt": "A lanternlit open-air Saltstar market decorated in purple, teal, and gold" },
+        { "title": "The Returning Tide", "src": "assets/events/saltstar/returning-tide-lanterns.webp", "full": "assets/events/saltstar/returning-tide-lanterns.jpg", "alt": "Biodegradable flower-shaped lanterns floating across Vessara's harbour beneath the stars" },
+        { "title": "Saltglass Artisan Stall", "src": "assets/events/saltstar/saltglass-artisan-stall.webp", "full": "assets/events/saltstar/saltglass-artisan-stall.jpg", "alt": "An artisan display of star instruments, glass charms, and luminous saltglass" },
+        { "title": "The Starbloom Tree", "src": "assets/events/saltstar/starbloom-tree.webp", "full": "assets/events/saltstar/starbloom-tree.jpg", "alt": "A broad old tree decorated with coloured stars, ribbons, wishes, and lanterns" },
+        { "title": "Harbour Lanterns", "src": "assets/events/saltstar/harbour-lanterns.webp", "full": "assets/events/saltstar/harbour-lanterns.jpg", "alt": "Lanterns lining Vessara's harbour while floating lights drift across the water" },
+        { "title": "Ceramics and Glass", "src": "assets/events/saltstar/market-ceramics-and-glass.webp", "full": "assets/events/saltstar/market-ceramics-and-glass.jpg", "alt": "Handmade ceramics and star-patterned glass displayed at a Saltstar stall" },
+        { "title": "Saltstar Sweets", "src": "assets/events/saltstar/saltstar-sweets.webp", "full": "assets/events/saltstar/saltstar-sweets.jpg", "alt": "Star-shaped pastries with figs, citrus, honey, pistachios, and powdered sugar" },
+        { "title": "Starbinding Cords", "src": "assets/events/saltstar/starbinding-cords.webp", "full": "assets/events/saltstar/starbinding-cords.jpg", "alt": "Braided silk cords in jewel colours with small glass star charms" },
+        { "title": "Vessara on Saltstar Night", "src": "assets/events/saltstar/vessara-on-saltstar-night.webp", "full": "assets/events/saltstar/vessara-on-saltstar-night.jpg", "alt": "Vessara glowing with warm lantern light beneath a deep starry sky" },
+        { "title": "Saltstar Glass Charms", "src": "assets/events/saltstar/saltstar-glass-charms.webp", "full": "assets/events/saltstar/saltstar-glass-charms.jpg", "alt": "Eight-pointed glass star charms suspended above pieces of luminous saltglass" },
+        { "title": "Saltstar Street Decorations", "src": "assets/events/saltstar/saltstar-street-decorations.webp", "full": "assets/events/saltstar/saltstar-street-decorations.jpg", "alt": "A warm coastal street dressed with flowing ribbons, flowering vines, lanterns, and glass stars" },
+        { "title": "Saltstar Wreath", "src": "assets/events/saltstar/saltstar-wreath.webp", "full": "assets/events/saltstar/saltstar-wreath.jpg", "alt": "A flowering Saltstar wreath with olive leaves, ribbons, and an eight-pointed glass charm" }
       ],
       "sections": [
         {
-          "title": "Approved festival material",
+          "title": "The Festival of Returning Light",
           "paragraphs": [
-            "The Saltstar Feast was selected as Salt Glass Horizon's Christmas-like winter celebration. Its approved imagery centres warmth, handmade gifts, remembrance, shared meals, safer roads, and temporary offers of peace beneath glowing salt-glass stars.",
-            "The official community programme was intentionally reduced to two events: The Market of Small Wonders and The Saltstar Feast & Glassmask Ball. Earlier draft activities were cancelled and are not part of the archive."
+            "Saltstar is a yearly seasonal celebration centred on the winter solstice. It marks the longest night of the year and the gradual return of daylight, celebrating the connections that endure through darkness and distance.",
+            "In Ardessa's relatively warm coastal climate, the festival centres starlight, the sea, remembrance, craftsmanship, renewal, handmade gifts, shared tables, safe returns, and offers of peace. Its visual language deliberately avoids importing snowy Christmas imagery into Vessara."
+          ]
+        },
+        {
+          "title": "Proposed folklore · The Legend of the Saltstar",
+          "paragraphs": [
+            "The illustrated source proposes an old Ardessan story about a night when every star vanished. Sailors lost their bearings, fishing vessels failed to return, and coastal settlements waited in darkness until a single luminous star rose beneath the ocean and guided the lost home.",
+            "In the proposed legend, the sky's stars return as dawn approaches. Ardessan scholars debate whether the story is only folklore or a distant encounter with Salt Glass. This legend remains open for development rather than fixed historical fact."
+          ]
+        },
+        {
+          "title": "Proposed Ardessan traditions",
+          "paragraphs": [
+            "The Starbloom Tree is imagined as a great broad-branched tree in Vessara's central square, decorated with coloured glass stars, silk ribbons, and handwritten wishes. Its branches represent the many paths people take through life.",
+            "During the Returning Tide, people gather along the harbour on the longest night to release small biodegradable floating lanterns for loved ones, absent friends, and those they hope will return. The already-approved Market of Small Wonders gathers artisans from across Ardessa and favours handmade gifts exchanged as appreciation rather than obligation.",
+            "Proposed Saltstar sweets include star-shaped pastries filled with honey, figs, dried fruit, and citrus, alongside sea-salted caramels, sugared almonds, and chilled spiced fruit drinks.",
+            "Starbinding cords are braided silk cords with small glass charms, each carrying a wish for the recipient. They may be exchanged between lovers, friends, family, or strangers.",
+            "At the deepest point of the longest night, the proposed Quiet Hour stills the music and festivities. Each household leaves a single lantern burning for reflection before the celebration resumes. These detailed customs remain proposed lore unless separately confirmed."
+          ]
+        },
+        {
+          "title": "Visual identity",
+          "paragraphs": [
+            "Saltstar's concept palette uses Deep Ocean #163E52, Sea Glass #4B827F, Lavender #8063A5, Starlight #D9B76D, and Pearl #F5E9D1.",
+            "Concept decorations use olive branches, flowering vines, seashells, polished glass, eight-pointed stars, flowing ribbons, and luminous lanterns. Snow, candy canes, Santa imagery, and traditional Christmas baubles do not belong to its visual direction."
+          ]
+        },
+        {
+          "title": "Proposed traditions across the three realms",
+          "paragraphs": [
+            "The source proposes Saltstar as a shared ancient celebration that evolved differently across each civilisation. Ardessa would emphasise returning light, community, craftsmanship, and travellers coming safely home. Ternovya would emphasise endurance through winter, warmth shared between households, and the aurora above the longest night. Irdain would use bioluminescent processions, illuminated coral gardens, and gatherings where stars and living lights blur together.",
+            "The possibility that no realm remembers who celebrated first remains an open invitation for later lore, not a settled historical claim."
+          ]
+        },
+        {
+          "title": "Proposed festival calendar",
+          "paragraphs": [
+            "The concept calendar uses 6 December as the opening of seasonal festivities and the Market of Small Wonders, followed by community celebrations through 20 December, the Returning Tide on 20 December, Saltstar Night and the Quiet Hour on 21 December, and First Light celebrations on 22 December.",
+            "These are proposed in-world dates aligned with the community calendar rather than a fixed astronomical calendar. They do not replace the separately published real-world dates for official community events, including the Saltstar Feast & Glassmask Ball."
+          ]
+        },
+        {
+          "title": "A connection across the sea · proposed character image",
+          "paragraphs": [
+            "The source imagines Clover and Briar growing up beneath the same festival stars on opposite shores: lighting lanterns, exchanging handmade charms when they can meet, and wishing during the Quiet Hour for the distance between them to become smaller. This is evocative proposed lore rather than a newly fixed scene in their chronology."
+          ]
+        },
+        {
+          "title": "Official community programme",
+          "paragraphs": [
+            "The official 2026 community programme remains intentionally focused on two published events: The Market of Small Wonders and The Saltstar Feast & Glassmask Ball. Earlier draft activities are not restored by the proposed in-world festival calendar."
           ]
         }
       ],
-      "related": ["market-small-wonders", "glassmask-ball", "salt-glass"]
+      "source": {
+        "provider": "local-filesystem",
+        "relativePath": "WIKI/Events/SGH_Saltstar_Illustrated_Lore.docx",
+        "modifiedTime": "2026-12-01T18:29:33.595813Z",
+        "sha256": "3fbf6f89fe9967743cc1e4602b9db2ca7731d5be2dcf01b3f60d9cfad3fe30c7"
+      },
+      "related": ["market-small-wonders", "glassmask-ball", "ardessa", "vessara", "ternovya", "irdain", "salt-glass"]
     },
     {
       "id": "market-small-wonders",

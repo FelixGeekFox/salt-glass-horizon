@@ -186,7 +186,7 @@ function renderEntry(entry) {
     entry.gallery.forEach(item => {
       const figure = el("figure");
       const link = el("a");
-      link.href = item.src;
+      link.href = item.full || item.src;
       link.target = "_blank";
       link.rel = "noreferrer";
       const image = document.createElement("img");
@@ -259,7 +259,7 @@ function resetWiki() {
 
 async function loadWiki() {
   try {
-    const response = await fetch("wiki/entries.json?v=10");
+    const response = await fetch("wiki/entries.json?v=11");
     if (!response.ok) throw new Error(`Archive returned ${response.status}`);
     const data = await response.json();
     wikiState.entries = data.entries;
