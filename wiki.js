@@ -259,7 +259,7 @@ function resetWiki() {
 
 async function loadWiki() {
   try {
-    const response = await fetch("wiki/entries.json?v=11");
+    const response = await fetch("wiki/entries.json?v=12");
     if (!response.ok) throw new Error(`Archive returned ${response.status}`);
     const data = await response.json();
     wikiState.entries = data.entries;
