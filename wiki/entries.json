@@ -247,7 +247,7 @@
         },
         {
           "label": "Ardessa",
-          "value": "Greenkin"
+          "value": "Humans, Greenkin, birdfolk, and dragonborn"
         },
         {
           "label": "Irdain",
@@ -266,21 +266,38 @@
           "value": "Vessara, the Forest Court, Irdain, and Ternovya"
         }
       ],
-    "galleryTitle": "Race reference guides",
+    "galleryTitle": "Peoples reference guides",
     "gallery": [
+      {
+        "title": "Vessara City Denizens",
+        "src": "assets/realms/ardessa/races/vessara-city-denizens.webp",
+        "full": "assets/realms/ardessa/races/vessara-city-denizens.png",
+        "layout": "portrait",
+        "alt": "Illustrated Ardessan compendium showing humans, birdfolk, and dragonborn in Vessara",
+        "source": {
+          "provider": "google-drive",
+          "fileId": "1IYyLuajx5c29fv_SrkUAElFkRhxOdjGh",
+          "sourceName": "Ardessa’s peoples_ Harbor, wings, and horns.png",
+          "modifiedTime": "2026-11-30T22:58:43.909Z",
+          "sha256": "e2e51f07068eff5e7d8c85ed02eb4186fcadc68085cdc3b3a28a2d758048b05a"
+        }
+      },
       {
         "title": "Greenkin of Ardessa",
         "src": "assets/realms/forest-court/races/greenkin-of-ardessa.webp",
+        "layout": "portrait",
         "alt": "Illustrated compendium of the seven Greenkin peoples of Ardessa"
       },
       {
         "title": "Five Peoples of Ternovya",
         "src": "assets/realms/ternovya/races/five-peoples-of-ternovya.webp",
+        "layout": "portrait",
         "alt": "Illustrated reference guide to five peoples of Ternovya"
       },
       {
         "title": "Irdain Merfolk Field Guide",
         "src": "assets/realms/irdain/races/irdain-merfolk-field-guide.webp",
+        "layout": "portrait",
         "alt": "Illustrated field guide to the merfolk peoples of Irdain"
       }
     ],
@@ -290,6 +307,12 @@
           "paragraphs": [
             "Humans live throughout the setting alongside Greenkin, birdfolk, dragonborn, sea-kin, elves, dwarves, snow-leopardkin, and other peoples. Place, household, trade, chosen community, and family history can matter as much as ancestry.",
             "The customs in this guide are starting points for characters, not rules about how everyone from a place behaves."
+          ]
+        },
+        {
+          "title": "Vessara · City denizens",
+          "paragraphs": [
+            "Vessara's published city-denizen guide presents humans, birdfolk, and dragonborn as part of everyday Ardessan life. Humans live from Vessara's harbour streets to Ardessa's river valleys. Birdfolk have humanlike faces with feathers, crests, or wings. Dragonborn have scaled markings, horns, and draconic tails."
           ]
         },
         {

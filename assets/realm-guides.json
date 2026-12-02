@@ -46,6 +46,18 @@
     "source": {"provider": "google-drive", "folderId": "10ZDMSMzRmsi51MR8zyzEoXtEaOfq-Kim", "fileId": "1P9xZlGB6z08SmLkRpRvyWKVk_g4-em0I", "sourceName": "Seven Human Fae of Vessara.png", "modifiedTime": "2026-11-29T23:45:22.374Z", "sha256": "8926ade0ed3e036f6eb43e7762ae616e5ecd422bfe3d0d361ca3187432054b35"}
   },
   {
+    "id": "ardessa-vessara-city-denizens",
+    "realm": "ardessa",
+    "category": "races",
+    "title": "Vessara City Denizens",
+    "description": "An illustrated Ardessan compendium of humans, birdfolk, and dragonborn in Vessara.",
+    "src": "assets/realms/ardessa/races/vessara-city-denizens.png",
+    "preview": "assets/realms/ardessa/races/vessara-city-denizens.webp",
+    "width": 1086,
+    "height": 1448,
+    "source": {"provider": "google-drive", "fileId": "1IYyLuajx5c29fv_SrkUAElFkRhxOdjGh", "sourceName": "Ardessa’s peoples_ Harbor, wings, and horns.png", "modifiedTime": "2026-11-30T22:58:43.909Z", "sha256": "e2e51f07068eff5e7d8c85ed02eb4186fcadc68085cdc3b3a28a2d758048b05a"}
+  },
+  {
     "id": "ardessa-seven-human-fae",
     "realm": "ardessa",
     "category": "races",

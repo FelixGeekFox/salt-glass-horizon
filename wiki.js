@@ -184,7 +184,7 @@ function renderEntry(entry) {
     gallery.append(el("h2", "", entry.galleryTitle || "Visual references"));
     const grid = el("div", "reader-gallery-grid");
     entry.gallery.forEach(item => {
-      const figure = el("figure");
+      const figure = el("figure", item.layout === "portrait" ? "is-portrait" : "");
       const link = el("a");
       link.href = item.full || item.src;
       link.target = "_blank";
@@ -259,7 +259,7 @@ function resetWiki() {
 
 async function loadWiki() {
   try {
-    const response = await fetch("wiki/entries.json?v=13");
+    const response = await fetch("wiki/entries.json?v=14");
     if (!response.ok) throw new Error(`Archive returned ${response.status}`);
     const data = await response.json();
     wikiState.entries = data.entries;
