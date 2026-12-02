@@ -127,7 +127,7 @@ async function loadResources() {
   try {
     let assets;
     if (categoryId === "places") {
-      const response = await fetch("assets/manifest.json?v=11");
+      const response = await fetch("assets/manifest.json?v=12");
       if (!response.ok) throw new Error(`Places manifest returned ${response.status}`);
       const manifest = await response.json();
       assets = manifest
