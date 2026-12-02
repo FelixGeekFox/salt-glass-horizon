@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "entries": [
     {
       "id": "world-overview",
@@ -798,18 +798,18 @@
     },
     {
       "id": "ryuu",
-      "title": "Ryuu",
+      "title": "Ryuu Kurogane",
       "category": "Characters",
       "status": "Confirmed",
       "kicker": "Ardessan royal household",
-      "summary": "Prince Clover Ardessa's trusted adviser, confidant, and bodyguard.",
+      "summary": "Prince Clover Ardessa's trusted adviser and bodyguard, known around Vessara for his black-and-gold court presence and quieter life beyond the palace.",
       "image": "assets/wiki/characters/headshots/ryuu.webp",
       "imageAlt": "Approved headshot of Ryuu",
       "imageNote": "Approved character headshot. Select the image to open it at full resolution.",
       "facts": [
         {
           "label": "Name",
-          "value": "Ryuu"
+          "value": "Ryuu Kurogane"
         },
         {
           "label": "Role",
@@ -826,17 +826,43 @@
         {
           "label": "Pronouns",
           "value": "He/him"
+        },
+        {
+          "label": "Off-duty interests",
+          "value": "Sparring, visiting village armourers, and walking the tidal beach"
+        }
+      ],
+      "galleryTitle": "Approved character reference",
+      "gallery": [
+        {
+          "title": "Ryuu Kurogane introduction sheet",
+          "src": "assets/wiki/characters/ryuu.webp",
+          "layout": "portrait",
+          "alt": "Approved illustrated introduction sheet for Ryuu Kurogane"
         }
       ],
       "sections": [
         {
-          "title": "Confirmed role",
+          "title": "At Prince Clover's side",
           "paragraphs": [
-            "Ryuu serves as Prince Clover Ardessa's trusted adviser, confidant, and bodyguard.",
-            "His approved introduction sheet additionally establishes his Ardessan origin, human kin, and he/him pronouns. Personality, abilities, history, and wider relationships remain open until supported by approved prose sources."
+            "Most people in Vessara know Ryuu Kurogane by sight as the man in black and gold a half-step behind Prince Clover Ardessa. He serves as Clover's bodyguard and adviser and is one of the few people willing to tell the prince plainly when an idea is terrible.",
+            "His approved introduction sheet establishes his Ardessan origin, human kin, and he/him pronouns."
+          ]
+        },
+        {
+          "title": "Beyond court",
+          "paragraphs": [
+            "Ryuu is easier to read in the sparring yard, where a good opponent can coax a grin from him before the first round is over. On his days off, he visits village armourers while insisting that he is only browsing.",
+            "When he has had enough of people, he takes the long way home along the tidal beach. He does not mind company there, provided a companion can allow a little silence first. His abilities, earlier history, and wider relationships remain open beyond these published details."
           ]
         }
       ],
+      "source": {
+        "provider": "reddit",
+        "postId": "1yaljh9",
+        "title": "Meet Ryuu Kurogane",
+        "url": "https://www.reddit.com/r/SaltGlassHorizon/comments/1yaljh9/meet_ryuu_kurogane/"
+      },
       "related": [
         "clover",
         "ardessa",
@@ -876,28 +902,51 @@
       "id": "envee",
       "title": "Envee",
       "category": "Characters",
-      "status": "Visual Reference",
-      "kicker": "Bramblepath Guide",
-      "summary": "An approved visual-reference character from the Ardessan Forest, identified as a woodland guide and Bramblehare Greenkin.",
+      "status": "Confirmed",
+      "kicker": "Forest Court emissary",
+      "summary": "A Bramblehare Greenkin and former woodland guide who now carries the Forest Court's letters as its emissary to Vessara.",
       "image": "assets/wiki/characters/headshots/envee.webp",
       "imageAlt": "Approved headshot of Envee",
       "imageNote": "Approved character headshot. Select the image to open it at full resolution.",
       "facts": [
         { "label": "Name", "value": "Envee" },
-        { "label": "Origin", "value": "Ardessan Forest" },
-        { "label": "Occupation / role", "value": "Woodland guide" },
+        { "label": "Origin", "value": "The Forest Court, Ardessa" },
+        { "label": "Current role", "value": "Forest Court emissary to Vessara" },
+        { "label": "Former work", "value": "Woodland guide" },
         { "label": "Race / kin", "value": "Bramblehare Greenkin" },
         { "label": "Pronouns", "value": "He/they" }
       ],
+      "galleryTitle": "Approved character reference",
+      "gallery": [
+        {
+          "title": "Envee introduction sheet",
+          "src": "assets/wiki/characters/envee.webp",
+          "layout": "portrait",
+          "alt": "Approved illustrated introduction sheet for Envee"
+        }
+      ],
       "sections": [
         {
-          "title": "Approved visual reference",
+          "title": "From guide to emissary",
           "paragraphs": [
-            "Envee's approved introduction sheet identifies him as a Bramblepath Guide from the Ardessan Forest, working as a woodland guide and belonging to the Bramblehare Greenkin.",
-            "His wider history, personality, abilities, relationships, and place in shared story canon remain open until supported by approved prose sources."
+            "Envee once guided travellers through the Forest Court, finding safe ways home after storms, remembering unreliable stepping stones, and mending clothes caught by the brambles. He now walks those paths in a finer cloak, carrying letters sealed with green wax.",
+            "The Forest Court has asked him to serve as its emissary to Vessara. He is still adjusting to being the person others turn to when it is time to speak."
+          ]
+        },
+        {
+          "title": "Temperament",
+          "paragraphs": [
+            "Envee is shy around strangers and takes time to warm up, but he listens closely and remembers what people tell him. Asking about a trail he likes can make him forget his nerves and start talking freely.",
+            "His approved introduction sheet identifies him as a Bramblehare Greenkin with he/they pronouns. His abilities, earlier history, and wider relationships remain open beyond the details he has publicly introduced."
           ]
         }
       ],
+      "source": {
+        "provider": "reddit",
+        "postId": "1yarudf",
+        "title": "Meet Envee",
+        "url": "https://www.reddit.com/r/SaltGlassHorizon/comments/1yarudf/meet_envee/"
+      },
       "related": ["ardessa", "maksym"]
     },
     {
@@ -1065,6 +1114,13 @@
           ]
         },
         {
+          "title": "Confirmed 2026 Vessara preparations",
+          "paragraphs": [
+            "Official event announcements establish Vessara's preparations for the 2026 Saltstar season: coloured silk ribbons and shimmering glass stars hang between buildings, artisans prepare their stalls, and the Starbloom Tree is decorated in the town square. Honey-and-fig pastries are among the seasonal food available while the city gets ready to welcome travellers from across the three realms.",
+            "Prince Clover is overseeing preparations, speaking with merchants, and sampling the bakery's work. These details belong to the published 2026 event scene. They do not by themselves confirm every custom, date, legend, or cross-realm variation explored elsewhere in the development material."
+          ]
+        },
+        {
           "title": "Open folklore · The Legend of the Saltstar",
           "paragraphs": [
             "The illustrated source presents an open Ardessan story about a night when every star vanished. Sailors lost their bearings, fishing vessels failed to return, and coastal settlements waited in darkness until a single luminous star rose beneath the ocean and guided the lost home.",
@@ -1121,6 +1177,20 @@
         "modifiedTime": "2026-12-01T18:29:33.595813Z",
         "sha256": "3fbf6f89fe9967743cc1e4602b9db2ca7731d5be2dcf01b3f60d9cfad3fe30c7"
       },
+      "publicSources": [
+        {
+          "provider": "reddit",
+          "postId": "1y9ybjq",
+          "title": "Vessara Prepares for Saltstar",
+          "url": "https://www.reddit.com/r/SaltGlassHorizon/comments/1y9ybjq/vessara_prepares_for_saltstar/"
+        },
+        {
+          "provider": "reddit",
+          "postId": "1yabee1",
+          "title": "Vessara is Getting Ready for Saltstar!",
+          "url": "https://www.reddit.com/r/SaltGlassHorizon/comments/1yabee1/vessara_is_getting_ready_for_saltstar/"
+        }
+      ],
       "related": ["market-small-wonders", "glassmask-ball", "ardessa", "vessara", "ternovya", "irdain", "salt-glass"]
     },
     {
