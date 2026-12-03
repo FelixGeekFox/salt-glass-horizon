@@ -875,7 +875,7 @@
       "category": "Characters",
       "status": "Confirmed",
       "kicker": "Palace alchemist and inventor",
-      "summary": "An alchemist and inventor associated with the Ardessan palace and Prince Clover Ardessa.",
+      "summary": "Vessara's palace alchemist, an inquisitive inventor and lute player who can draw magic directly from saltglass.",
       "image": "assets/wiki/characters/headshots/whim.webp",
       "imageAlt": "Approved headshot of Whim",
       "imageNote": "Approved character headshot. Select the image to open it at full resolution.",
@@ -891,8 +891,22 @@
         {
           "title": "Confirmed role",
           "paragraphs": [
-            "Whim is the palace alchemist and inventor and is part of Prince Clover Ardessa's known circle.",
-            "His approved introduction sheet additionally establishes his Vessaran origin, title as the Glitch Bard, human kin, and he/him pronouns. Personality, specialities, inventions, history, and wider relationships remain open until supported by approved prose sources."
+            "Whim is Vessara's palace alchemist and an inventor by inclination. He is part of Prince Clover Ardessa's known circle and carries the title the Glitch Bard.",
+            "He is fascinated by unusual behaviour rather than discouraged by it: his published introduction characterises a flaw as a note he has not yet learnt to play."
+          ]
+        },
+        {
+          "title": "Saltglass and invention",
+          "paragraphs": [
+            "Whim is one of the few people in Ardessa able to draw magic directly from saltglass. Much of his work involves setting it into jewellery and observing what changes when he reworks the setting.",
+            "His curiosity also extends to Ternovyan inventions. He asks to see demonstrations repeated and wants to understand how unfamiliar mechanisms work. A brass swallow is among the devices he tests around Vessara's harbour."
+          ]
+        },
+        {
+          "title": "Beyond the workbench",
+          "paragraphs": [
+            "Whim plays the lute whenever he can slip away from his workbench, including by a fountain after dark. He takes requests even when he does not already know the tune.",
+            "He is also known to take the long way home through the Forest Court. A strange trinket, a song request or news of an invention from another homeland are all likely to earn his attention and a great many questions."
           ]
         }
       ],
