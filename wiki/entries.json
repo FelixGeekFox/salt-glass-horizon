@@ -182,50 +182,103 @@
     },
     {
       "id": "salt-glass",
-      "title": "Saltglass",
+      "title": "Salt Glass",
       "category": "Magic",
       "status": "Confirmed",
       "kicker": "Central magical material",
-      "summary": "Saltglass holds magic. Most of it lies in Irdain, and the surface realms are approaching war over it, while its deeper properties remain protected shared canon.",
+      "summary": "Salt Glass stores a spell but cannot make one. Irdain's deepest ravines hold the finest known deposits, while Ardessan and Ternovyan uses of the material sharpen the political stakes around it.",
       "image": "assets/locations/irdain/salt-glass-seam-in-deep-rock.webp",
-      "imageAlt": "A luminous seam of crystalline saltglass running through deep rock",
+      "imageAlt": "A luminous seam of crystalline Salt Glass running through deep rock",
       "imageNote": "Visual reference for a deep-rock salt-glass seam.",
       "facts": [
         {
           "label": "Confirmed property",
-          "value": "Holds magic"
+          "value": "Stores one spell; cannot make one"
         },
         {
           "label": "Primary known location",
           "value": "Most lies in Irdain"
         },
         {
-          "label": "Natural occurrence",
-          "value": "Deposits embedded in Irdaini seawalls"
+          "label": "Identification",
+          "value": "Translucent, pearly facets with tiny pockets of brine"
+        },
+        {
+          "label": "Use cycle",
+          "value": "Charge, hold, release, then recharge"
+        },
+        {
+          "label": "Known applications",
+          "value": "Dive lanterns, paired shells, watergates, relays, pass beacons, lifts, and frost wards"
         },
         {
           "label": "Political significance",
           "value": "Ardessa and Ternovya are approaching war over it"
         },
         {
-          "label": "Rules and limitations",
-          "value": "Open canon; moderator approval required"
+          "label": "Safety rule",
+          "value": "Never fit a cracked shard; the stored spell may escape through the fracture"
         }
+      ],
+      "galleryTitle": "Salt Glass field folios",
+      "galleryLayout": "maps",
+      "gallery": [
+        { "title": "Irdain Deepwater Survey · Field Folio 01", "src": "assets/lore/salt-glass/irdain-deepwater-survey-folio-01.webp", "full": "assets/lore/salt-glass/irdain-deepwater-survey-folio-01.png", "layout": "wide", "alt": "Illustrated field journal identifying raw Salt Glass and a vein in Irdain's deepest ravines" },
+        { "title": "How Salt Glass Works · Field Folio 02", "src": "assets/lore/salt-glass/how-salt-glass-works-folio-02.webp", "full": "assets/lore/salt-glass/how-salt-glass-works-folio-02.png", "layout": "wide", "alt": "Illustrated field folio explaining how Salt Glass is charged, held, released, and used in Irdaini devices" },
+        { "title": "Ternovyan Magitek · Field Folio 03", "src": "assets/lore/salt-glass/ternovyan-magitek-folio-03.webp", "full": "assets/lore/salt-glass/ternovyan-magitek-folio-03.png", "layout": "wide", "alt": "Illustrated Ternovyan field folio showing Salt Glass relays, pass beacons, a cliff lift, and frost wards" },
+        { "title": "Irdain Deepwater Survey reference plate", "src": "assets/lore/salt-glass/irdain-deepwater-survey-reference.webp", "full": "assets/lore/salt-glass/irdain-deepwater-survey-reference.png", "layout": "portrait", "alt": "Salt Glass identification and extraction reference plate from the Irdain Deepwater Survey" }
       ],
       "sections": [
         {
-          "title": "Confirmed knowledge",
+          "title": "Identification and extraction",
           "paragraphs": [
-            "Saltglass is the central magical material named by the setting. The public premise confirms that it holds magic and that most of it lies in Irdain. Natural deposits are associated with Irdaini seawalls.",
-            "Ardessa and Ternovya are approaching war over saltglass. Prince Clover Ardessa and Prince Briar Ternov travel to Irdain to seek peace, while Irdain retains its own people to protect and terms to set."
+            "Raw Salt Glass is translucent, with a pearly sheen and tiny pockets of brine trapped among its glassy facets. It occurs in veins through host rock in Irdain's deepest ravines. Survey crews lift narrow sections by hand because a fracture can run along the vein.",
+            "Fresh-cut faces sometimes continue to glow after the lanterns go out. The Deepwater Survey records the warning plainly: ‘The ravine went dark. The seam did not.’"
           ]
         },
         {
-          "title": "Questions still unanswered",
+          "title": "How it works",
           "paragraphs": [
-            "The archive does not yet define how saltglass forms, how magic is stored or released, what using it costs, how competing claims arose, or what limitations it obeys. These are not accidental omissions. The live rules protect the nature and rules of saltglass magic as major shared canon."
+            "Salt Glass stores a spell; it cannot make one. A spell is cast into the shard to charge it, its polished facets keep the spell dormant while held, and an etched channel guides the spell out when released. Once spent, the shard must be charged again. The surrounding device determines when and where the stored spell is released.",
+            "A cracked shard must never be fitted into a device because the spell may escape through the fracture. The approved folios establish this operating cycle without making every spell, charging method, or failure mode interchangeable."
+          ]
+        },
+        {
+          "title": "Irdaini devices",
+          "paragraphs": [
+            "Known Irdaini applications include a dive lantern whose shutter lets stored light out, paired shells in which a pulse makes the partner ring, and a watergate whose steady charge holds the seal. These are confirmed examples rather than a complete catalogue of possible devices."
+          ]
+        },
+        {
+          "title": "Ternovyan relays",
+          "paragraphs": [
+            "Ternovyan magitek uses relays: one shard holds the spell and the relay lets that spell wake the next. A field example senses frost, sends a pulse to trip the relay, and uses a second pulse to open a heat channel. No shard charges itself; spent shards are swapped and charged again.",
+            "Confirmed relay applications include pass beacons that wake the next light along a snowbound route, linked shards that chime if a cliff lift or its brake fails, and buried frost-ward channels that warm a road when ice forms. Ternovya forges the relays, while the field folio states that the best glass still comes from Irdain."
+          ]
+        },
+        {
+          "title": "Political stakes",
+          "paragraphs": [
+            "Ardessa and Ternovya are approaching war over Salt Glass. Prince Clover Ardessa and Prince Briar Ternov travel to Irdain to seek peace, while Irdain retains its own people to protect and terms to set."
+          ]
+        },
+        {
+          "title": "Boundaries still protected",
+          "paragraphs": [
+            "The field folios now define identification, storage, release, recharging, extraction risks, and several devices. They do not yet establish how Salt Glass forms, which spells are compatible, what charging costs, the complete limits of relay chains, or how competing political claims first arose. New foundational rules remain protected shared canon and require moderator approval."
           ]
         }
+      ],
+      "source": {
+        "provider": "google-drive",
+        "folderId": "1y9gqwGGxGR-qPfBYBbtTGGW7AIqiiLYu",
+        "title": "Salt Glass"
+      },
+      "sourceFiles": [
+        { "id": "1CCuE1dBL3GqS-JZrFk_LLqWApmmvdlr8", "name": "Salt Glass Deepwater Field Journal.png", "md5": "1ba694f49467b33770d5ce93b02a441f" },
+        { "id": "1HAjPmHgHYBoA4cvvszMWCjhl0M4GSuMF", "name": "Irdain Salt Glass Folio.png", "md5": "03b932b558971f54b924e0f96f6db10d" },
+        { "id": "17IYR6HugTzlpxgAZhqu6vgBcThAD8ss9", "name": "Salt Glass Relay Field Journal.png", "md5": "43fc941d9675ad04c87b2a8cf6319b7a" },
+        { "id": "1U12BMjP79qTJ-mNWP-LkelPK_REmhzPy", "name": "Salt Glass_ Irdain deepwater survey.png", "md5": "cb64d72d8e4e730323591f24dbf30580" }
       ],
       "related": [
         "irdain",
@@ -372,8 +425,14 @@
         { "label": "Government", "value": "Hereditary monarchy" },
         { "label": "Founded", "value": "412 years before the current setting period" },
         { "label": "Motto", "value": "Through wisdom, we endure." },
-        { "label": "Visual direction", "value": "Warm stone, greenery, lantern gold" },
+        { "label": "National colours", "value": "Midnight blue, antique gold, ivory, and olive green" },
+        { "label": "Cultural strengths", "value": "Scholarship, diplomacy, alchemy, maritime trade, and the arts" },
         { "label": "Royal character", "value": "Prince Clover Ardessa" }
+      ],
+      "galleryTitle": "Kingdom compendium",
+      "galleryLayout": "single",
+      "gallery": [
+        { "title": "The Kingdom of Ardessa", "src": "assets/lore/realms/ardessa-world-compendium.webp", "full": "assets/lore/realms/ardessa-world-compendium.png", "layout": "portrait", "alt": "Illustrated world compendium for Ardessa showing its profile, geography, capital, history, culture, and royal heraldry" }
       ],
       "sections": [
         {
@@ -384,7 +443,21 @@
             "The kingdom's motto is ‘Through wisdom, we endure.’ The exact administrative status, borders, and internal governance of the Forest Court remain open beyond its confirmed place within Ardessa."
           ]
         }
+        ,
+        {
+          "title": "Compendium history",
+          "paragraphs": [
+            "The approved world compendium places the Unification at year 0, the Maritime Expansion at 86, the Hollow Winter at 174, the Age of Discovery at 231, the Border Accords at 346, and the present era at 412. These are internal timeline markers; the plate does not establish a conversion to an outside calendar.",
+            "Its royal heraldry centres a crowned golden sun, while the listed national colours are midnight blue, antique gold, ivory, and olive green. Scholarship, diplomacy, alchemy, maritime trade, and the arts are named among the kingdom's cultural strengths."
+          ]
+        }
       ],
+      "source": {
+        "provider": "google-drive",
+        "fileId": "1Gu1xEL5Cka1076mlGAMcCouYiItPAgcJ",
+        "title": "The Kingdom of Ardessa Atlas.png",
+        "md5": "61bc5e593aeb094d547f509a8fc50b2d"
+      },
       "related": ["vessara", "forest-court", "clover", "maksym", "bestiary", "reference-gallery"]
     },
     {
@@ -591,19 +664,35 @@
           "value": "Prince Briar Ternov"
         },
         {
+          "label": "Government",
+          "value": "Semi-constitutional hereditary monarchy"
+        },
+        {
           "label": "Known focus",
           "value": "Magitek, engineering, magical and technological innovation"
         },
         {
-          "label": "Visual direction",
-          "value": "Glacial blue, steel, warm metal"
+          "label": "Imperial colours",
+          "value": "Imperial navy, burgundy, antique gold, ivory, pine green, and winter silver"
         },
         {
           "label": "Known peoples",
           "value": "Humans, elves, dwarves, snow-leopardkin, and other Ternovyans"
         }
       ],
+      "galleryTitle": "Imperial compendium",
+      "galleryLayout": "single",
+      "gallery": [
+        { "title": "The Empire of Ternovya", "src": "assets/lore/realms/ternovya-imperial-compendium.webp", "full": "assets/lore/realms/ternovya-imperial-compendium.png", "layout": "portrait", "alt": "Illustrated imperial compendium for Ternovya showing its profile, geography, capital, history, culture, and House Ternov heraldry" }
+      ],
       "sections": [
+        {
+          "title": "Imperial identity",
+          "paragraphs": [
+            "The Empire of Ternovya is a semi-constitutional hereditary monarchy ruled by House Ternov, with Prince Briar Ternov named as imperial heir. Its approved compendium carries the maxim ‘Endurance through Winter, Strength through Unity.’",
+            "The House Ternov heraldic plate uses a crowned imperial eagle around a blackthorn shield. Imperial navy, burgundy, antique gold, ivory, pine green, and winter silver are the official colours shown on the plate."
+          ]
+        },
         {
           "title": "People and belonging",
           "paragraphs": [
@@ -632,12 +721,19 @@
           ]
         },
         {
-          "title": "Open questions",
+          "title": "History and open chronology",
           "paragraphs": [
-            "The empire is ruled by House Ternov and Prince Briar Ternov is its imperial heir. Detailed formal government, heraldry, and national colours remain open beyond the confirmed material."
+            "The imperial compendium names the Foundation, Unification, Expansion, Industrial Age, Accords, and Modern Empire as Ternovya's broad historical sequence. It also names scholarship, engineering, magitech, the arts, and statecraft among the empire's cultural strengths.",
+            "The plate does not assign dates or detailed events to those eras. Their chronology and the specific terms of the Accords therefore remain open beyond the confirmed sequence."
           ]
         }
       ],
+      "source": {
+        "provider": "google-drive",
+        "fileId": "1cH0odKyAUwlt8ZN3t0R7W61fjlONnX76",
+        "title": "Empire_of_Ternovya.png",
+        "md5": "554bc3951bcc9ef6e7d95d6f92a7dad2"
+      },
       "related": [
         "briar",
         "peoples",
@@ -689,6 +785,11 @@
           "label": "Closest relationships",
           "value": "Prince Briar Ternov; Ryuu"
         }
+      ],
+      "galleryTitle": "Approved character reference",
+      "galleryLayout": "single",
+      "gallery": [
+        { "title": "Prince Clover Ardessa introduction sheet", "src": "assets/wiki/characters/clover.webp", "full": "assets/wiki/characters/originals/clover-introduction.png", "layout": "portrait", "alt": "Approved illustrated introduction sheet for Prince Clover Ardessa" }
       ],
       "sections": [
         {
@@ -766,6 +867,11 @@
           "value": "Prince Clover Ardessa; Claude Sonev; Tolya Nehoda"
         }
       ],
+      "galleryTitle": "Approved character reference",
+      "galleryLayout": "single",
+      "gallery": [
+        { "title": "Prince Briar Ternov introduction sheet", "src": "assets/wiki/characters/briar.webp", "full": "assets/wiki/characters/originals/briar-introduction.png", "layout": "portrait", "alt": "Approved illustrated introduction sheet for Prince Briar Ternov" }
+      ],
       "sections": [
         {
           "title": "Identity and design",
@@ -833,10 +939,12 @@
         }
       ],
       "galleryTitle": "Approved character reference",
+      "galleryLayout": "single",
       "gallery": [
         {
           "title": "Ryuu Kurogane introduction sheet",
           "src": "assets/wiki/characters/ryuu.webp",
+          "full": "assets/wiki/characters/originals/ryuu-introduction.png",
           "layout": "portrait",
           "alt": "Approved illustrated introduction sheet for Ryuu Kurogane"
         }
@@ -887,6 +995,11 @@
         { "label": "Race / kin", "value": "Human" },
         { "label": "Pronouns", "value": "He/him" }
       ],
+      "galleryTitle": "Approved character reference",
+      "galleryLayout": "single",
+      "gallery": [
+        { "title": "Whim introduction sheet", "src": "assets/wiki/characters/whim.webp", "full": "assets/wiki/characters/originals/whim-introduction.png", "layout": "portrait", "alt": "Approved illustrated introduction sheet for Whim" }
+      ],
       "sections": [
         {
           "title": "Confirmed role",
@@ -931,10 +1044,12 @@
         { "label": "Pronouns", "value": "He/they" }
       ],
       "galleryTitle": "Approved character reference",
+      "galleryLayout": "single",
       "gallery": [
         {
           "title": "Envee introduction sheet",
           "src": "assets/wiki/characters/envee.webp",
+          "full": "assets/wiki/characters/originals/envee-introduction.png",
           "layout": "portrait",
           "alt": "Approved illustrated introduction sheet for Envee"
         }
@@ -981,6 +1096,11 @@
         { "label": "Race / kin", "value": "Sugar glider kin" },
         { "label": "Pronouns", "value": "He/him" }
       ],
+      "galleryTitle": "Approved character reference",
+      "galleryLayout": "single",
+      "gallery": [
+        { "title": "Maksym introduction sheet", "src": "assets/wiki/characters/maksym.webp", "full": "assets/wiki/characters/originals/maksym-introduction.png", "layout": "portrait", "alt": "Approved illustrated introduction sheet for Maksym" }
+      ],
       "sections": [
         {
           "title": "Confirmed place in the world",
@@ -1023,6 +1143,11 @@
           "label": "Full biography",
           "value": "Awaiting an approved profile"
         }
+      ],
+      "galleryTitle": "Approved character reference",
+      "galleryLayout": "single",
+      "gallery": [
+        { "title": "Claude Sonev reference sheet", "src": "assets/wiki/characters/claude.webp", "full": "assets/wiki/characters/originals/claude-reference.png", "layout": "wide", "alt": "Approved illustrated design and turnaround sheet for Claude Sonev" }
       ],
       "sections": [
         {
