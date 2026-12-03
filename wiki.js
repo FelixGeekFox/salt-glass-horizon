@@ -75,6 +75,10 @@ function renderCategories() {
 }
 
 function navigateTo(id, { push = true, focus = true } = {}) {
+  if (id === "flora") {
+    location.href = "flora.html";
+    return;
+  }
   const entry = wikiState.entries.find(item => item.id === id);
   if (!entry) return;
   wikiState.currentId = id;

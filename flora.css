@@ -1,0 +1,17 @@
+.flora-hero::after{content:"❧";right:7vw;top:86px;color:rgba(229,197,138,.1);font-size:min(30vw,330px)}
+.flora-directory{display:grid;gap:46px}
+.flora-realm-group{min-width:0}
+.flora-realm-heading{display:flex;gap:24px;align-items:end;justify-content:space-between;margin:0 0 16px;padding-bottom:13px;border-bottom:1px solid var(--line)}
+.flora-realm-heading h3{margin:0;color:var(--ivory);font-family:var(--display);font-size:clamp(27px,3vw,39px);font-weight:400;line-height:1}
+.flora-realm-heading p{margin:0;color:var(--gold);font-size:8px;font-weight:900;letter-spacing:.13em;text-transform:uppercase}
+.flora-directory .creature-directory-copy em{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-height:1.25}
+.flora-directory-placeholder{display:grid;place-content:center;width:100%;aspect-ratio:3/4;padding:18px;color:var(--gold);background:radial-gradient(circle at 50% 34%,rgba(229,197,138,.13),transparent 38%),#0a0e27;text-align:center}
+.flora-directory-placeholder span{font-family:var(--serif);font-size:42px;line-height:1}
+.flora-directory-placeholder small{margin-top:10px;font-size:7px;font-weight:900;letter-spacing:.11em;text-transform:uppercase}
+.flora-profile-placeholder{display:grid;place-content:center;min-height:540px;padding:35px;color:var(--gold);background:radial-gradient(circle at 50% 35%,rgba(229,197,138,.14),transparent 38%),#070a1d;text-align:center}
+.flora-profile-placeholder span{font-family:var(--serif);font-size:92px;line-height:1}
+.flora-profile-placeholder strong{margin-top:17px;color:var(--ivory);font-family:var(--serif);font-size:28px;font-weight:500}
+.flora-profile-placeholder small{margin-top:8px;font-size:8px;font-weight:900;letter-spacing:.13em;text-transform:uppercase}
+.flora-source-links{display:flex;gap:13px;flex-wrap:wrap;justify-content:flex-end}
+.flora-source-links a{white-space:nowrap}
+@media(max-width:760px){.flora-directory{gap:38px}.flora-realm-heading{align-items:flex-start;flex-direction:column;gap:8px}.flora-profile-placeholder{min-height:430px}.flora-source-links{justify-content:flex-start}}
