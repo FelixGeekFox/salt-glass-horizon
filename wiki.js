@@ -182,9 +182,9 @@ function renderEntry(entry) {
   if (entry.gallery?.length) {
     const gallery = el("section", "reader-gallery");
     gallery.append(el("h2", "", entry.galleryTitle || "Visual references"));
-    const grid = el("div", "reader-gallery-grid");
+    const grid = el("div", `reader-gallery-grid${entry.galleryLayout ? ` is-${entry.galleryLayout}` : ""}`);
     entry.gallery.forEach(item => {
-      const figure = el("figure", item.layout === "portrait" ? "is-portrait" : "");
+      const figure = el("figure", item.layout ? `is-${item.layout}` : "");
       const link = el("a");
       link.href = item.full || item.src;
       link.target = "_blank";
@@ -259,11 +259,16 @@ function resetWiki() {
 
 async function loadWiki() {
   try {
-    const response = await fetch("wiki/entries.json?v=14");
-    if (!response.ok) throw new Error(`Archive returned ${response.status}`);
-    const data = await response.json();
-    wikiState.entries = data.entries;
-    wikiEls.count.textContent = String(data.entries.length);
+    const [archiveResponse, additionsResponse] = await Promise.all([
+      fetch("wiki/entries.json?v=15"),
+      fetch("wiki/maps-flora.json?v=1"),
+    ]);
+    if (!archiveResponse.ok) throw new Error(`Archive returned ${archiveResponse.status}`);
+    if (!additionsResponse.ok) throw new Error(`Maps and flora archive returned ${additionsResponse.status}`);
+    const [data, additions] = await Promise.all([archiveResponse.json(), additionsResponse.json()]);
+    const entries = [...data.entries, ...additions.entries];
+    wikiState.entries = entries;
+    wikiEls.count.textContent = String(entries.length);
     if (wikiEls.updated && data.updated) {
       const date = new Date(`${data.updated}T00:00:00`);
       wikiEls.updated.dateTime = data.updated;
@@ -271,10 +276,10 @@ async function loadWiki() {
     }
     renderCategories();
     const requested = decodeURIComponent(location.hash.slice(1));
-    const initial = data.entries.some(entry => entry.id === requested) ? requested : "world-overview";
+    const initial = entries.some(entry => entry.id === requested) ? requested : "world-overview";
     wikiState.currentId = initial;
     renderList();
-    renderEntry(data.entries.find(entry => entry.id === initial));
+    renderEntry(entries.find(entry => entry.id === initial));
   } catch (error) {
     console.error(error);
     const box = el("div", "reader-loading");

@@ -1,3 +1,4 @@
 @media (min-width: 961px) {
   .home-realm-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .home-resource-grid.has-six { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }

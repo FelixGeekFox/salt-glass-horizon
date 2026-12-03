@@ -1,0 +1,1012 @@
+{
+  "sourceCollections": {
+    "maps": "Approved local WIKI/Maps library",
+    "floraData": {
+      "provider": "google-drive",
+      "fileId": "1GU0-qzUaWNOVXoEVOPjif-bu3jU1shbx",
+      "sourceName": "SGH_Flora_of_the_Four_Realms.docx",
+      "modifiedTime": "2026-12-03T10:00:30.295Z",
+      "sha256": "228fd71d303ef2433e25dac48cda53b171cf5bb828b847cfd2d13d9ed79d6036"
+    },
+    "floraImageRoot": {
+      "provider": "google-drive",
+      "fileId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY"
+    }
+  },
+  "entries": [
+    {
+      "id": "maps-geography",
+      "title": "Maps & Geography",
+      "category": "World Guide",
+      "status": "Confirmed",
+      "kicker": "Cartographic archive",
+      "summary": "Seven approved visual maps and orientation guides spanning the three sovereign realms, Vessara, the Forest Court, and the shores and depths between them.",
+      "image": "assets/maps/three-realms-map.webp",
+      "imageAlt": "Map of Ardessa, Ternovya, and submerged Irdain",
+      "imageNote": "The Three Realms overview map.",
+      "facts": [
+        {
+          "label": "Maps",
+          "value": "7 approved plates"
+        },
+        {
+          "label": "Sovereign realms",
+          "value": "Ardessa, Ternovya, and Irdain"
+        },
+        {
+          "label": "Local maps",
+          "value": "Vessara and the Forest Court"
+        },
+        {
+          "label": "Orientation views",
+          "value": "Three Realms Map, Three Realms Guide, and Shores and Depths"
+        },
+        {
+          "label": "Measurement boundary",
+          "value": "No surveyed scale, exact distance, border, or travel time is established"
+        }
+      ],
+      "galleryTitle": "Cartographic plates",
+      "galleryLayout": "maps",
+      "gallery": [
+        {
+          "title": "Three Realms Map",
+          "src": "assets/maps/three-realms-map.webp",
+          "full": "assets/maps/three-realms-map.png",
+          "layout": "wide",
+          "alt": "A broad map placing Ardessa to the west, Ternovya to the east, and submerged Irdain between them.",
+          "source": {
+            "provider": "approved-local-library",
+            "collection": "WIKI/Maps",
+            "sourceName": "Salt Glass Horizon_ Three Realms.png",
+            "sha256": "79575e238bf28bb6905c134db244992ffd074e1972acd1cac90f229ca42776d4"
+          }
+        },
+        {
+          "title": "Shores and Depths",
+          "src": "assets/maps/shores-and-depths.webp",
+          "full": "assets/maps/shores-and-depths.png",
+          "layout": "wide",
+          "alt": "A cutaway orientation view of Ardessa, Ternovya, and Irdain across shore, sea, and submerged ravines.",
+          "source": {
+            "provider": "approved-local-library",
+            "collection": "WIKI/Maps",
+            "sourceName": "Shores and Depths.png",
+            "sha256": "2978d7546171ba6886a343bd5a97d381c20a4c78895982988179beb01920ea2d"
+          }
+        },
+        {
+          "title": "Three Realms Guide",
+          "src": "assets/maps/three-realms-guide.webp",
+          "full": "assets/maps/three-realms-guide.png",
+          "layout": "landscape",
+          "alt": "An illustrated overview of Ardessa, Ternovya, Irdain, and salt glass.",
+          "source": {
+            "provider": "approved-local-library",
+            "collection": "WIKI/Maps",
+            "sourceName": "Salt Glass Horizon_ Three Realms Guide.png",
+            "sha256": "bdaa1088bd38e19f77f1d280077d3a11162bb7018de4365e9ac7a668e0eedb62"
+          }
+        },
+        {
+          "title": "Vessara · Palace City by the Estuary",
+          "src": "assets/maps/vessara-palace-city-map.webp",
+          "full": "assets/maps/vessara-palace-city-map.png",
+          "layout": "landscape",
+          "alt": "A local map labelling Vessara’s Royal Palace, Palace Gardens, Market Square, Working Harbour, Tidal Beach, and Forest Court.",
+          "source": {
+            "provider": "approved-local-library",
+            "collection": "WIKI/Maps",
+            "sourceName": "Vessara_ Palace City by the Estuary.png",
+            "sha256": "442492a628ad5377538eef6c823e1b0c1f9c3426a63f56777eb204dcdb54fead"
+          }
+        },
+        {
+          "title": "The Forest Court of Ardessa",
+          "src": "assets/maps/forest-court-map.webp",
+          "full": "assets/maps/forest-court-map.png",
+          "layout": "landscape",
+          "alt": "A local map labelling Court Hall, the Old Oak, Village Well, Stone Footbridge, Outer Forest, and the route to Vessara.",
+          "source": {
+            "provider": "approved-local-library",
+            "collection": "WIKI/Maps",
+            "sourceName": "The Forest Court of Ardessa.png",
+            "sha256": "e648d76d340e78f05ae8be00dfb721e1652522649833231f73bc21447b072cef"
+          }
+        },
+        {
+          "title": "Ternovya · The Mountain Empire",
+          "src": "assets/maps/ternovya-mountain-empire.webp",
+          "full": "assets/maps/ternovya-mountain-empire.png",
+          "layout": "landscape",
+          "alt": "A regional map labelling Derzhovar, forge settlements, a coastal harbour, and mountain passes.",
+          "source": {
+            "provider": "approved-local-library",
+            "collection": "WIKI/Maps",
+            "sourceName": "Ternovya_ The Mountain Empire.png",
+            "sha256": "9680c2a67b180aa44b85f255419df774539c93552c3d54a358e3556998298020"
+          }
+        },
+        {
+          "title": "Irdain · The Submerged Realm",
+          "src": "assets/maps/irdain-submerged-realm.webp",
+          "full": "assets/maps/irdain-submerged-realm.png",
+          "layout": "landscape",
+          "alt": "A submerged map labelling Stillwater Quarter, Ravine Settlement, Double Arch, Sea-Kin Homes, Salt Glass Repository, Salt Glass Deposits, and routes toward Ardessa and Ternovya.",
+          "source": {
+            "provider": "approved-local-library",
+            "collection": "WIKI/Maps",
+            "sourceName": "Irdain_ The Submerged Realm.png",
+            "sha256": "dad873370630c5a07cfe66f48a17991798f107a85237686f29b88d001ac6883c"
+          }
+        }
+      ],
+      "sections": [
+        {
+          "title": "The three realms",
+          "paragraphs": [
+            "The broad maps place Ardessa on the greener western shore, Ternovya on the snowy eastern shore, and Irdain beneath the sea between them. Vessara is labelled in Ardessa and Derzhovar in Ternovya. The Three Realms Guide identifies Vessara and Derzhovar as capitals and describes Irdain as a submerged civilisation."
+          ]
+        },
+        {
+          "title": "Vessara and the Forest Court",
+          "paragraphs": [
+            "The Vessara local map labels the Royal Palace, Palace Gardens, Market Square, Working Harbour, Tidal Beach, and the Forest Court. The Forest Court map labels Court Hall, the Old Oak, Village Well, Stone Footbridge, Outer Forest, and the route to Vessara. Together they reinforce the established relationship between Ardessa’s capital and the woodland community across the river."
+          ]
+        },
+        {
+          "title": "Ternovya",
+          "paragraphs": [
+            "The Ternovya map labels Derzhovar, forge settlements, a coastal harbour, and mountain passes across a landscape of forests, rivers, coast, and snowy peaks."
+          ]
+        },
+        {
+          "title": "Irdain",
+          "paragraphs": [
+            "The Irdain map labels Stillwater Quarter, Ravine Settlement, Double Arch, Sea-Kin Homes, Salt Glass Repository, Salt Glass Deposits, and routes toward Ardessa and Ternovya through the submerged ravines."
+          ]
+        },
+        {
+          "title": "Cartographic boundary",
+          "paragraphs": [
+            "These maps are approved visual orientation references. They do not establish a surveyed scale, political borders, exact distances, travel times, or a complete inventory of every settlement and route. Unlabelled visual detail should not be promoted into prose canon without an additional approved source."
+          ]
+        }
+      ],
+      "related": [
+        "world-overview",
+        "ardessa",
+        "vessara",
+        "forest-court",
+        "ternovya",
+        "irdain",
+        "flora"
+      ]
+    },
+    {
+      "id": "flora",
+      "title": "Flora of Salt Glass Horizon",
+      "category": "World Guide",
+      "status": "Confirmed",
+      "kicker": "Botanical field-guide index",
+      "summary": "Twenty-four distinct specimens documented across four regional field guides, including woodland fungi, marine algae, meadow flowers, coastal plants, mountain flora, ferns, moss, and seagrass.",
+      "image": "assets/flora/ardessa/rooftop-wisteria.webp",
+      "imageAlt": "Rooftop Wisteria cascading over a sunlit Vessaran terrace",
+      "imageNote": "Field-guide plate 001 from Ardessan Flora.",
+      "facts": [
+        {
+          "label": "Distinct specimens",
+          "value": "24"
+        },
+        {
+          "label": "Regional guides",
+          "value": "Ardessa, the Forest Court, Irdain, and Ternovya"
+        },
+        {
+          "label": "Supplied illustrations",
+          "value": "24 plates"
+        },
+        {
+          "label": "Shared plate",
+          "value": "Rainbell Fern appears in both Ardessa and Forest Court guides"
+        },
+        {
+          "label": "Text-only record",
+          "value": "Blackthorn; no matching illustration was present in the supplied folder"
+        }
+      ],
+      "source": {
+        "dataDocument": {
+          "provider": "google-drive",
+          "fileId": "1GU0-qzUaWNOVXoEVOPjif-bu3jU1shbx",
+          "sourceName": "SGH_Flora_of_the_Four_Realms.docx",
+          "modifiedTime": "2026-12-03T10:00:30.295Z",
+          "sha256": "228fd71d303ef2433e25dac48cda53b171cf5bb828b847cfd2d13d9ed79d6036"
+        },
+        "imageFolder": {
+          "provider": "google-drive",
+          "fileId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY"
+        }
+      },
+      "sections": [
+        {
+          "title": "Four regional field guides",
+          "paragraphs": [
+            "Ardessan Flora follows plants from Vessara’s roofs and stone walls to coastal limestone, river terraces, sunny meadows, and the shaded streambanks and canopy of the Forest Court. The Forest Court guide looks below the canopy for fungi, ferns, and moss. Irdain Marine Flora ranges from sandy shallows and reef shelves to harbour arches, sheltered coves, cavern mouths, and deep ravine walls. Ternovyan Flora spans sheltered valleys, lower forests, snowmelt marshes, high scree, windward moors, and shaded slate cliffs.",
+            "The source document uses the title Flora of the Four Realms. The archive retains the established geography: the Forest Court is a woodland community within Ardessa, presented here as its own regional field guide rather than a separate sovereign realm."
+          ]
+        },
+        {
+          "title": "How the records overlap",
+          "paragraphs": [
+            "Rainbell Fern is plate 005 in Ardessan Flora and plate 004 in the Forest Court guide, with a separate supplied illustration in each folder. Silverthread Ivy is documented in Ardessan Flora plate 006 and is also found in the Forest Court canopy. These cross-references are preserved rather than counted as new species."
+          ]
+        },
+        {
+          "title": "Source-set boundary",
+          "paragraphs": [
+            "The prose source documents Blackthorn as Ternovya’s national flower, but the supplied Ternovya Flora folder contains five illustrated plates and no matching Blackthorn plate. The Blackthorn record is included from the approved data document without inventing or substituting an image."
+          ]
+        }
+      ],
+      "related": [
+        "flora-ardessa",
+        "flora-forest-court",
+        "flora-irdain",
+        "flora-ternovya",
+        "maps-geography",
+        "bestiary"
+      ]
+    },
+    {
+      "id": "flora-ardessa",
+      "title": "Ardessan Flora",
+      "category": "World Guide",
+      "status": "Confirmed",
+      "kicker": "Ardessa field guide",
+      "summary": "From Vessara’s warm limestone and terracotta roofs to Ardessa’s tidal rocks, river terraces and meadows.",
+      "image": "assets/flora/ardessa/rooftop-wisteria.webp",
+      "imageAlt": "Illustrated flora field-guide plate from Ardessa",
+      "imageNote": "One plate from the approved regional flora guide.",
+      "facts": [
+        {
+          "label": "Regional guide",
+          "value": "Ardessa"
+        },
+        {
+          "label": "Coverage",
+          "value": "7 records · 7 illustrated plates"
+        },
+        {
+          "label": "Source status",
+          "value": "Confirmed field-guide reference"
+        }
+      ],
+      "source": {
+        "dataDocument": {
+          "provider": "google-drive",
+          "fileId": "1GU0-qzUaWNOVXoEVOPjif-bu3jU1shbx",
+          "sourceName": "SGH_Flora_of_the_Four_Realms.docx",
+          "modifiedTime": "2026-12-03T10:00:30.295Z",
+          "sha256": "228fd71d303ef2433e25dac48cda53b171cf5bb828b847cfd2d13d9ed79d6036"
+        },
+        "imageFolder": {
+          "provider": "google-drive",
+          "fileId": "13hIg6MQtk7kVVg92sxxttpjVOk_-WujD"
+        }
+      },
+      "galleryTitle": "Ardessa field-guide plates",
+      "gallery": [
+        {
+          "title": "001 · Rooftop Wisteria",
+          "src": "assets/flora/ardessa/rooftop-wisteria.webp",
+          "full": "assets/flora/ardessa/rooftop-wisteria.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Rooftop Wisteria in Ardessa",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "13hIg6MQtk7kVVg92sxxttpjVOk_-WujD",
+            "fileId": "1hq_DA9XyFqFwn65ZzBE-tqHaiefh8CEx",
+            "sourceName": "file_000000004cdc81fa99457ca19e496bc0.png",
+            "modifiedTime": "2026-12-03T09:53:29.459Z",
+            "sha256": "096187cefa3e3dd5157bb4ce368d3541e0332ff9f189deb718dccaa6e93ae247"
+          }
+        },
+        {
+          "title": "002 · Tideglass Succulent",
+          "src": "assets/flora/ardessa/tideglass-succulent.webp",
+          "full": "assets/flora/ardessa/tideglass-succulent.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Tideglass Succulent in Ardessa",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "13hIg6MQtk7kVVg92sxxttpjVOk_-WujD",
+            "fileId": "1TDqXkNaI5GuQMVc5-BqXsEvrXupjUNww",
+            "sourceName": "file_00000000fff481fabd33e0c2e4fed3f2.png",
+            "modifiedTime": "2026-12-03T09:53:29.351Z",
+            "sha256": "dadff2e79def2a812d7eb9c0c2fa9abd31f467fd0e1e35035aade12c8da374b3"
+          }
+        },
+        {
+          "title": "003 · Lantern Myrtle",
+          "src": "assets/flora/ardessa/lantern-myrtle.webp",
+          "full": "assets/flora/ardessa/lantern-myrtle.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Lantern Myrtle in Ardessa",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "13hIg6MQtk7kVVg92sxxttpjVOk_-WujD",
+            "fileId": "1diMlwfobunNMu2vSbvWwUjNtSPmiSo4u",
+            "sourceName": "file_00000000d0208210bfc40bc3f2c8fa2f.png",
+            "modifiedTime": "2026-12-03T09:53:29.185Z",
+            "sha256": "0df4dac7c067f3d80d47131b4e00eeff60608816958fffa3922d151d8b0034c1"
+          }
+        },
+        {
+          "title": "004 · Ardessan Clover",
+          "src": "assets/flora/ardessa/ardessan-clover.webp",
+          "full": "assets/flora/ardessa/ardessan-clover.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Ardessan Clover in Ardessa",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "13hIg6MQtk7kVVg92sxxttpjVOk_-WujD",
+            "fileId": "1GbX3Jw6VEX2al1_f1NYcr8Xxtgpu5zni",
+            "sourceName": "file_00000000f25c8211a9a3a922df044ffb.png",
+            "modifiedTime": "2026-12-03T09:53:29.405Z",
+            "sha256": "ad0f6413afa01fcb0f231af8953d023dafa127d20219adf3464672da2242cce3"
+          }
+        },
+        {
+          "title": "005 · Rainbell Fern",
+          "src": "assets/flora/ardessa/rainbell-fern.webp",
+          "full": "assets/flora/ardessa/rainbell-fern.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Rainbell Fern in Ardessa",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "13hIg6MQtk7kVVg92sxxttpjVOk_-WujD",
+            "fileId": "1WWHGgdo2-ptUWZCdeXnIfsdNXc7uAG7C",
+            "sourceName": "file_00000000f99c824696d216140778cc7a.png",
+            "modifiedTime": "2026-12-03T09:53:29.259Z",
+            "sha256": "6446a6fe5932552c74535f99adb4d4473fa1e8427c492e77b990da810f518502"
+          }
+        },
+        {
+          "title": "006 · Silverthread Ivy",
+          "src": "assets/flora/ardessa/silverthread-ivy.webp",
+          "full": "assets/flora/ardessa/silverthread-ivy.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Silverthread Ivy in Ardessa",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "13hIg6MQtk7kVVg92sxxttpjVOk_-WujD",
+            "fileId": "1V5BRCZbP55wP_nKLm5cY0yK9kBYO9FYE",
+            "sourceName": "file_000000005d7482111a28d8410f76d5b0f.png",
+            "modifiedTime": "2026-12-03T09:53:29.304Z",
+            "sha256": "9d96ef2b3801fbd056168cc4dfa29d6200412dde290d3a27a4d2b9fba51cd519"
+          }
+        },
+        {
+          "title": "007 · Saltstar Blossom",
+          "src": "assets/flora/ardessa/saltstar-blossom.webp",
+          "full": "assets/flora/ardessa/saltstar-blossom.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Saltstar Blossom in Ardessa",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "13hIg6MQtk7kVVg92sxxttpjVOk_-WujD",
+            "fileId": "1xHJ5Ks0NElFArLdJSAHLyKQrPsShfGTJ",
+            "sourceName": "file_00000000cd7c81fab62674aee392ffd7.png",
+            "modifiedTime": "2026-12-03T09:53:29.514Z",
+            "sha256": "d07b60ac2d9a8e85455e7dae4da320ec2b5b60bd3c16d0cb763bb0fd38ed0a80"
+          }
+        }
+      ],
+      "sections": [
+        {
+          "title": "001 · Rooftop Wisteria",
+          "paragraphs": [
+            "Woody vines drape over Vessara’s roof terraces in cascades of lilac and violet flowers. Look for paired olive-green leaflets and closed buds on the flower clusters.",
+            "Buds open first on the sunward side."
+          ]
+        },
+        {
+          "title": "002 · Tideglass Succulent",
+          "paragraphs": [
+            "Sea-green rosettes grow in cracks along coastal limestone ledges. The thick, triangular leaves taper to translucent tips, and pink stems carry small ivory star flowers.",
+            "Its leaf tips turn clear in salt spray."
+          ]
+        },
+        {
+          "title": "003 · Lantern Myrtle",
+          "paragraphs": [
+            "A river-terrace shrub with narrow glossy leaves, folded ivory bells, golden stamens and russet seed capsules.",
+            "The folded petals catch the light at dusk."
+          ]
+        },
+        {
+          "title": "004 · Ardessan Clover",
+          "paragraphs": [
+            "A spreading meadow clover with pale chevrons on its leaflets and round lavender-pink flower heads. Most sprigs have three leaflets.",
+            "Four leaves are much rarer than the stories suggest."
+          ]
+        },
+        {
+          "title": "005 · Rainbell Fern",
+          "paragraphs": [
+            "A jade-green fern with arching fronds, narrow leaflets and bronze spore dots underneath. Look along mossy, shaded streambanks in the Forest Court.",
+            "Rain collects in the curled tips before dripping free. Also illustrated in Forest Court Field Guide 004."
+          ]
+        },
+        {
+          "title": "006 · Silverthread Ivy",
+          "paragraphs": [
+            "A canopy climber in the Forest Court with heart-shaped leaves, silver-white veins, clinging rootlets and rolled purple new growth.",
+            "Look for silver veins on the leaves facing the light."
+          ]
+        },
+        {
+          "title": "007 · Saltstar Blossom",
+          "paragraphs": [
+            "A low woody plant that roots in Vessara’s sun-warmed stone walls. Its waxy blue-green leaves frame five-pointed ivory flowers with pale lilac edges and gold centres.",
+            "It flowers in warm weather around Saltstar."
+          ]
+        }
+      ],
+      "related": [
+        "flora",
+        "maps-geography",
+        "ardessa",
+        "vessara",
+        "forest-court"
+      ]
+    },
+    {
+      "id": "flora-forest-court",
+      "title": "Flora of the Forest Court",
+      "category": "World Guide",
+      "status": "Confirmed",
+      "kicker": "The Forest Court field guide",
+      "summary": "Look below the canopy for fungi on bark and leaf litter, ferns along streams and roots, and moss in sheltered hollows.",
+      "image": "assets/flora/forest-court/wickcap-mushroom.webp",
+      "imageAlt": "Illustrated flora field-guide plate from The Forest Court",
+      "imageNote": "One plate from the approved regional flora guide.",
+      "facts": [
+        {
+          "label": "Regional guide",
+          "value": "The Forest Court"
+        },
+        {
+          "label": "Coverage",
+          "value": "6 numbered plates · 5 distinct local specimens plus shared Rainbell Fern"
+        },
+        {
+          "label": "Source status",
+          "value": "Confirmed field-guide reference"
+        },
+        {
+          "label": "Cross-references",
+          "value": "Rainbell Fern and Silverthread Ivy connect to Ardessan Flora"
+        }
+      ],
+      "source": {
+        "dataDocument": {
+          "provider": "google-drive",
+          "fileId": "1GU0-qzUaWNOVXoEVOPjif-bu3jU1shbx",
+          "sourceName": "SGH_Flora_of_the_Four_Realms.docx",
+          "modifiedTime": "2026-12-03T10:00:30.295Z",
+          "sha256": "228fd71d303ef2433e25dac48cda53b171cf5bb828b847cfd2d13d9ed79d6036"
+        },
+        "imageFolder": {
+          "provider": "google-drive",
+          "fileId": "1HhIXiX468EDbaiJBg6W4lJAIQa_r3iP7"
+        }
+      },
+      "galleryTitle": "The Forest Court field-guide plates",
+      "gallery": [
+        {
+          "title": "001 · Wickcap Mushroom",
+          "src": "assets/flora/forest-court/wickcap-mushroom.webp",
+          "full": "assets/flora/forest-court/wickcap-mushroom.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Wickcap Mushroom in The Forest Court",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "1HhIXiX468EDbaiJBg6W4lJAIQa_r3iP7",
+            "fileId": "1aYRMUZdfC4WEY_5knHifTGnPQCYIgj4d",
+            "sourceName": "file_00000000853c81f8ba440d17a0b81bdc.png",
+            "modifiedTime": "2026-12-03T09:50:57.457Z",
+            "sha256": "179f82763db3b1cff3081ac2e3cddb57d80333fe03424cc65277d428cd885c6c"
+          }
+        },
+        {
+          "title": "002 · Bramblecup Fungus",
+          "src": "assets/flora/forest-court/bramblecup-fungus.webp",
+          "full": "assets/flora/forest-court/bramblecup-fungus.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Bramblecup Fungus in The Forest Court",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "1HhIXiX468EDbaiJBg6W4lJAIQa_r3iP7",
+            "fileId": "1OfnUdVfNKxgy9u148JNxzucLsr4A9asd",
+            "sourceName": "file_00000000b20481fab078c05dfdbd7212.png",
+            "modifiedTime": "2026-12-03T09:50:57.537Z",
+            "sha256": "06a9935535d29bfd14bf534ce4f46bddb7740b8edcad887731b84992c5322883"
+          }
+        },
+        {
+          "title": "003 · Moonstep Bracket",
+          "src": "assets/flora/forest-court/moonstep-bracket.webp",
+          "full": "assets/flora/forest-court/moonstep-bracket.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Moonstep Bracket in The Forest Court",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "1HhIXiX468EDbaiJBg6W4lJAIQa_r3iP7",
+            "fileId": "1FiQdY7mlFmMhcXUDJ5zfWPyY7BYCqgIM",
+            "sourceName": "file_00000000d1e881fa98403f4d41b595e3.png",
+            "modifiedTime": "2026-12-03T09:50:57.570Z",
+            "sha256": "8b05ca0c4e76e708c953ea5ec74d45ebe2c9965dc119661b22384a3c6c361320"
+          }
+        },
+        {
+          "title": "004 · Rainbell Fern",
+          "src": "assets/flora/forest-court/rainbell-fern.webp",
+          "full": "assets/flora/forest-court/rainbell-fern.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Rainbell Fern in The Forest Court",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "1HhIXiX468EDbaiJBg6W4lJAIQa_r3iP7",
+            "fileId": "1BmpifMhFpif_05rsGTj3dnfLNZE4DMMt",
+            "sourceName": "file_00000000108481f5b5c0490e67c10def.png",
+            "modifiedTime": "2026-12-03T09:50:57.495Z",
+            "sha256": "4bfd1a282d5ec49d1f33c8403742321dca3e9e5fb0cc7f9ab649ed3cadc10a86"
+          }
+        },
+        {
+          "title": "005 · Foxtail Fern",
+          "src": "assets/flora/forest-court/foxtail-fern.webp",
+          "full": "assets/flora/forest-court/foxtail-fern.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Foxtail Fern in The Forest Court",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "1HhIXiX468EDbaiJBg6W4lJAIQa_r3iP7",
+            "fileId": "10_ytWL2MvHO8dF2Yq0yLYZhRV_c0oZ4J",
+            "sourceName": "file_00000000913c8210866f865586b92ba6.png",
+            "modifiedTime": "2026-12-03T09:50:57.354Z",
+            "sha256": "003791562e4eac6de688b7f9446e25c54ff69056a33bf1de0441b1e17aafa0fb"
+          }
+        },
+        {
+          "title": "006 · Hollowstar Moss",
+          "src": "assets/flora/forest-court/hollowstar-moss.webp",
+          "full": "assets/flora/forest-court/hollowstar-moss.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Hollowstar Moss in The Forest Court",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "1HhIXiX468EDbaiJBg6W4lJAIQa_r3iP7",
+            "fileId": "1Jqewf792g_nxIO9y9wCgAYy8jCRYQDw8",
+            "sourceName": "file_000000005c9081fa976d84918c6a881e.png",
+            "modifiedTime": "2026-12-03T09:50:57.617Z",
+            "sha256": "d0da71512e1dba0fe50724c4f0443eb8abf3f11cf3cfe97aa7248ed50512bbbc"
+          }
+        }
+      ],
+      "sections": [
+        {
+          "title": "001 · Wickcap Mushroom",
+          "paragraphs": [
+            "Honey-brown caps cluster on fallen logs, each borne on a pale cream stalk. The colour comes from beneath the cap at twilight.",
+            "The gills give off a faint amber glow after dusk."
+          ]
+        },
+        {
+          "title": "002 · Bramblecup Fungus",
+          "paragraphs": [
+            "Small cups with dark burgundy exteriors and rust-pink interiors nestle in damp leaf litter beneath thorny thickets.",
+            "The smallest cups are often hidden beneath the brambles."
+          ]
+        },
+        {
+          "title": "003 · Moonstep Bracket",
+          "paragraphs": [
+            "Shelf fungi on old trunks have scalloped cream edges, concentric lilac and slate bands, and pale, finely pored undersides.",
+            "New shelves grow above the old ones."
+          ]
+        },
+        {
+          "title": "004 · Rainbell Fern",
+          "paragraphs": [
+            "Rainbell Fern is shared with the Ardessa guide. See the full entry under Ardessa, plate 005.",
+            "Rain collects in the curled tips before dripping free."
+          ]
+        },
+        {
+          "title": "005 · Foxtail Fern",
+          "paragraphs": [
+            "Dense, tapered fronds grow beneath exposed roots. Copper-coloured fiddleheads stand out against the older green fronds.",
+            "New fronds unfurl copper beneath the old roots."
+          ]
+        },
+        {
+          "title": "006 · Hollowstar Moss",
+          "paragraphs": [
+            "Tiny, pointed leaves form star-shaped rosettes in emerald cushions over sheltered roots and stones.",
+            "The little copper capsules rise after a soaking rain."
+          ]
+        },
+        {
+          "title": "Related canopy record · Silverthread Ivy",
+          "paragraphs": [
+            "Silverthread Ivy is documented in Ardessan Flora plate 006 and found in the Forest Court canopy. Its full record and illustration remain in the Ardessa guide."
+          ]
+        }
+      ],
+      "related": [
+        "flora",
+        "maps-geography",
+        "forest-court",
+        "ardessa"
+      ]
+    },
+    {
+      "id": "flora-irdain",
+      "title": "Irdain Marine Flora",
+      "category": "World Guide",
+      "status": "Confirmed",
+      "kicker": "Irdain field guide",
+      "summary": "From the sunlit shallows to the deepest ravines. This guide includes both rooted seagrass and marine algae.",
+      "image": "assets/flora/irdain/sunribbon-grass.webp",
+      "imageAlt": "Illustrated flora field-guide plate from Irdain",
+      "imageNote": "One plate from the approved regional flora guide.",
+      "facts": [
+        {
+          "label": "Regional guide",
+          "value": "Irdain"
+        },
+        {
+          "label": "Coverage",
+          "value": "6 records · 6 illustrated plates"
+        },
+        {
+          "label": "Source status",
+          "value": "Confirmed field-guide reference"
+        },
+        {
+          "label": "Includes",
+          "value": "Rooted seagrass and marine algae"
+        }
+      ],
+      "source": {
+        "dataDocument": {
+          "provider": "google-drive",
+          "fileId": "1GU0-qzUaWNOVXoEVOPjif-bu3jU1shbx",
+          "sourceName": "SGH_Flora_of_the_Four_Realms.docx",
+          "modifiedTime": "2026-12-03T10:00:30.295Z",
+          "sha256": "228fd71d303ef2433e25dac48cda53b171cf5bb828b847cfd2d13d9ed79d6036"
+        },
+        "imageFolder": {
+          "provider": "google-drive",
+          "fileId": "1wugVCl7aEOqN0p-FA_7WkSem2RvYarfO"
+        }
+      },
+      "galleryTitle": "Irdain field-guide plates",
+      "gallery": [
+        {
+          "title": "001 · Sunribbon Grass",
+          "src": "assets/flora/irdain/sunribbon-grass.webp",
+          "full": "assets/flora/irdain/sunribbon-grass.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Sunribbon Grass in Irdain",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "1wugVCl7aEOqN0p-FA_7WkSem2RvYarfO",
+            "fileId": "1TKS9yKgJiCFczPp7H2hDi_q-EXcQ9T66",
+            "sourceName": "file_0000000079b882108952cada2b0ada8e.png",
+            "modifiedTime": "2026-12-03T09:52:53.996Z",
+            "sha256": "583ba7cb9c83b65f0a2edd7c71e0fbc69fb2e1d9d1bbf3840fd5886797346b92"
+          }
+        },
+        {
+          "title": "002 · Pearlfan Kelp",
+          "src": "assets/flora/irdain/pearlfan-kelp.webp",
+          "full": "assets/flora/irdain/pearlfan-kelp.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Pearlfan Kelp in Irdain",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "1wugVCl7aEOqN0p-FA_7WkSem2RvYarfO",
+            "fileId": "1ifHYfu6ilfT1elrjuiWK-TTVcngH-lt-",
+            "sourceName": "file_00000000cc4481fa96a63e04a71d653d.png",
+            "modifiedTime": "2026-12-03T09:52:54.158Z",
+            "sha256": "02f03968cc1a4f840f5659fcfead27ba5f4c4b57fe6bfd680bdfc19e918b96ad"
+          }
+        },
+        {
+          "title": "003 · Lantern Lace",
+          "src": "assets/flora/irdain/lantern-lace.webp",
+          "full": "assets/flora/irdain/lantern-lace.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Lantern Lace in Irdain",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "1wugVCl7aEOqN0p-FA_7WkSem2RvYarfO",
+            "fileId": "1o6O4_jOvv33JWXvv2FMwzzwHiYCWykJa",
+            "sourceName": "file_000000003d2c8210ab9adad9069a8e43.png",
+            "modifiedTime": "2026-12-03T09:52:54.094Z",
+            "sha256": "060bafdb1f3de8b3e4ade65aa64b069fe59758da5b46707bb619cd6129ccd47c"
+          }
+        },
+        {
+          "title": "004 · Velvet Nestweed",
+          "src": "assets/flora/irdain/velvet-nestweed.webp",
+          "full": "assets/flora/irdain/velvet-nestweed.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Velvet Nestweed in Irdain",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "1wugVCl7aEOqN0p-FA_7WkSem2RvYarfO",
+            "fileId": "1IYNIkMTEZI5iRYZgVj7NGtv1v-HwYAk4",
+            "sourceName": "file_00000000773c8211962ff3367fbc6731.png",
+            "modifiedTime": "2026-12-03T09:52:54.390Z",
+            "sha256": "0dd7e6aa3804add89cd904c33342b459f24675f4cc20ce499327d613891ca7f7"
+          }
+        },
+        {
+          "title": "005 · Moonveil Algae",
+          "src": "assets/flora/irdain/moonveil-algae.webp",
+          "full": "assets/flora/irdain/moonveil-algae.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Moonveil Algae in Irdain",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "1wugVCl7aEOqN0p-FA_7WkSem2RvYarfO",
+            "fileId": "1BNogQGy0Gyd5uTXANy51sE6eee8T7whD",
+            "sourceName": "file_00000000c8ac82108e113188f37189f1.png",
+            "modifiedTime": "2026-12-03T09:52:54.469Z",
+            "sha256": "189322b3516c0dea0837a8480b107e91b1e90d312bc7ae46a9f27fc62a73d010"
+          }
+        },
+        {
+          "title": "006 · Ravine Threadweed",
+          "src": "assets/flora/irdain/ravine-threadweed.webp",
+          "full": "assets/flora/irdain/ravine-threadweed.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Ravine Threadweed in Irdain",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "1wugVCl7aEOqN0p-FA_7WkSem2RvYarfO",
+            "fileId": "1O3cNGpVZKrSj4OdOaW7KJUtBDEOiHCjx",
+            "sourceName": "file_000000005bd081faa82260b0754a02e4.png",
+            "modifiedTime": "2026-12-03T09:52:54.260Z",
+            "sha256": "0b67355aba98a9bae2ebae775d2c576583723525fc8842c064b794f536edb448"
+          }
+        }
+      ],
+      "sections": [
+        {
+          "title": "001 · Sunribbon Grass",
+          "paragraphs": [
+            "Golden-green seagrass grows in sandy shallows. The ribbon blades rise from branching underground stems beside slender flower spikes.",
+            "Look for pale bands on the youngest blades."
+          ]
+        },
+        {
+          "title": "002 · Pearlfan Kelp",
+          "paragraphs": [
+            "Broad, pleated olive-gold fronds rise from rocky reef shelves. Ivory air floats sit at their bases, and a fibrous holdfast anchors the kelp to the rock.",
+            "Pearl-like floats hold the fronds above the reef."
+          ]
+        },
+        {
+          "title": "003 · Lantern Lace",
+          "paragraphs": [
+            "Finely branched green seaweed drapes over the submerged stone arches of Irdain’s harbour.",
+            "At night, the growing tips glow blue."
+          ]
+        },
+        {
+          "title": "004 · Velvet Nestweed",
+          "paragraphs": [
+            "Soft-looking, russet-red algae grow in low rings with hollow centres in sheltered coves.",
+            "Young fish hide in the hollow centres."
+          ]
+        },
+        {
+          "title": "005 · Moonveil Algae",
+          "paragraphs": [
+            "Thin, translucent blades with pearly lilac edges cling to rocks at underwater cavern mouths.",
+            "Its thin blades fold with the current."
+          ]
+        },
+        {
+          "title": "006 · Ravine Threadweed",
+          "paragraphs": [
+            "Fine burgundy filaments with tiny pink tips grow in tufts on deep ravine walls.",
+            "It grows in cracks on the sheltered side of the ravine."
+          ]
+        }
+      ],
+      "related": [
+        "flora",
+        "maps-geography",
+        "irdain"
+      ]
+    },
+    {
+      "id": "flora-ternovya",
+      "title": "Ternovyan Flora",
+      "category": "World Guide",
+      "status": "Confirmed",
+      "kicker": "Ternovya field guide",
+      "summary": "From sheltered mountain valleys through lower forests and snowmelt marshes to the scree, moors and cliffs above.",
+      "image": "assets/flora/ternovya/rimecap-saxifrage.webp",
+      "imageAlt": "Illustrated flora field-guide plate from Ternovya",
+      "imageNote": "One plate from the approved regional flora guide.",
+      "facts": [
+        {
+          "label": "Regional guide",
+          "value": "Ternovya"
+        },
+        {
+          "label": "Coverage",
+          "value": "6 records · 5 supplied illustrated plates"
+        },
+        {
+          "label": "Source status",
+          "value": "Confirmed field-guide reference"
+        }
+      ],
+      "source": {
+        "dataDocument": {
+          "provider": "google-drive",
+          "fileId": "1GU0-qzUaWNOVXoEVOPjif-bu3jU1shbx",
+          "sourceName": "SGH_Flora_of_the_Four_Realms.docx",
+          "modifiedTime": "2026-12-03T10:00:30.295Z",
+          "sha256": "228fd71d303ef2433e25dac48cda53b171cf5bb828b847cfd2d13d9ed79d6036"
+        },
+        "imageFolder": {
+          "provider": "google-drive",
+          "fileId": "1MrOmSZd_lXH6wV27cX1zpGSU_ASkgzD9"
+        }
+      },
+      "galleryTitle": "Ternovya field-guide plates",
+      "gallery": [
+        {
+          "title": "002 · Rimecap Saxifrage",
+          "src": "assets/flora/ternovya/rimecap-saxifrage.webp",
+          "full": "assets/flora/ternovya/rimecap-saxifrage.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Rimecap Saxifrage in Ternovya",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "1MrOmSZd_lXH6wV27cX1zpGSU_ASkgzD9",
+            "fileId": "106NEGMFCqLUZT43yZXu00u2ZOBs33NWh",
+            "sourceName": "file_00000000a7988211ab2879aeb17409af.png",
+            "modifiedTime": "2026-12-03T09:52:24.399Z",
+            "sha256": "07e41fedb78b86bdefc2fff8bbccaea0fe0cf0060ddbd5940c60882d0c163e23"
+          }
+        },
+        {
+          "title": "003 · Copperneedle Fir",
+          "src": "assets/flora/ternovya/copperneedle-fir.webp",
+          "full": "assets/flora/ternovya/copperneedle-fir.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Copperneedle Fir in Ternovya",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "1MrOmSZd_lXH6wV27cX1zpGSU_ASkgzD9",
+            "fileId": "1b0Z6VOi5uquy74V6wkMWM4AOG50xTAXP",
+            "sourceName": "file_00000000ddbc8211a66628a35ca5aab5.png",
+            "modifiedTime": "2026-12-03T09:52:24.344Z",
+            "sha256": "ab476fcec0b707a9e46853d85defa8e2bf9ffe4819d32175ba8a98b1e68516ac"
+          }
+        },
+        {
+          "title": "004 · Greywatch Heather",
+          "src": "assets/flora/ternovya/greywatch-heather.webp",
+          "full": "assets/flora/ternovya/greywatch-heather.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Greywatch Heather in Ternovya",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "1MrOmSZd_lXH6wV27cX1zpGSU_ASkgzD9",
+            "fileId": "1GZbrT1uS_pdER5HDcRNW3AAb2gFPHWJQ",
+            "sourceName": "file_0000000046a882108ba96c15960c3324.png",
+            "modifiedTime": "2026-12-03T09:52:24.077Z",
+            "sha256": "33903f30b14cd9079044895c496f71ec7989064816f1e848a17a17477c46f53d"
+          }
+        },
+        {
+          "title": "005 · Frostsilk Sedge",
+          "src": "assets/flora/ternovya/frostsilk-sedge.webp",
+          "full": "assets/flora/ternovya/frostsilk-sedge.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Frostsilk Sedge in Ternovya",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "1MrOmSZd_lXH6wV27cX1zpGSU_ASkgzD9",
+            "fileId": "1mSEy6cKJQGdVCmGM3t-DtnmOMwqE0o-Q",
+            "sourceName": "file_00000000445481f8b104d6ccf52bbb93.png",
+            "modifiedTime": "2026-12-03T09:52:24.270Z",
+            "sha256": "b792f8ebe5ef0dc22e0a0638dd8623ea675bdc901759969b4858a76876311831"
+          }
+        },
+        {
+          "title": "006 · Slatefern",
+          "src": "assets/flora/ternovya/slatefern.webp",
+          "full": "assets/flora/ternovya/slatefern.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Slatefern in Ternovya",
+          "source": {
+            "provider": "google-drive",
+            "folderId": "1MrOmSZd_lXH6wV27cX1zpGSU_ASkgzD9",
+            "fileId": "19LZVBuatpiAlieVcPscVWbJbA_WtizGz",
+            "sourceName": "file_000000009c3882309d68e8d953447e76.png",
+            "modifiedTime": "2026-12-03T09:52:24.200Z",
+            "sha256": "93cfbb0bf15f2f53a67ddbcdafc00dfe3bc14259978b27d120b08cdf7e74ebab"
+          }
+        }
+      ],
+      "sections": [
+        {
+          "title": "001 · Blackthorn",
+          "paragraphs": [
+            "Ternovya’s national flower. White, five-petalled flowers cover the shrub’s dark thorny branches in sheltered mountain valleys. A late-season sprig bears oval, serrated leaves and dusty blue-black sloes.",
+            "White blossoms open on bare branches before the leaves."
+          ]
+        },
+        {
+          "title": "Illustration availability",
+          "paragraphs": [
+            "Five Ternovyan flora plates were supplied. Blackthorn is fully documented in the approved prose source but has no matching image in the supplied folder, so its record is presented without a fabricated plate."
+          ]
+        },
+        {
+          "title": "002 · Rimecap Saxifrage",
+          "paragraphs": [
+            "Compact blue-green rosettes grow among high scree, with lavender flowers, dark violet centres and yellow stamens.",
+            "It blooms in pockets of meltwater between the stones."
+          ]
+        },
+        {
+          "title": "003 · Copperneedle Fir",
+          "paragraphs": [
+            "An evergreen of the lower mountain forests with flat green needles and upright reddish-purple cones.",
+            "New needles emerge copper before turning green."
+          ]
+        },
+        {
+          "title": "004 · Greywatch Heather",
+          "paragraphs": [
+            "Small dusty-pink bells and scale-like leaves cover the low woody mats of the windward moors above Greywatch.",
+            "Its low stems hug the ground above the treeline."
+          ]
+        },
+        {
+          "title": "005 · Frostsilk Sedge",
+          "paragraphs": [
+            "Blue-green blades and triangular stems rise beside cold snowmelt pools. The bowed stalks bear silky white seed heads.",
+            "Silvery seed tufts linger after the first frost."
+          ]
+        },
+        {
+          "title": "006 · Slatefern",
+          "paragraphs": [
+            "Dusky blue-green fronds with rounded leaflets arch from shaded fissures in dark slate cliffs.",
+            "The underside is marked with rows of rust-coloured spores."
+          ]
+        }
+      ],
+      "related": [
+        "flora",
+        "maps-geography",
+        "ternovya"
+      ]
+    }
+  ]
+}
