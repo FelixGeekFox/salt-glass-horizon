@@ -67,6 +67,19 @@
 .saltstar-guide-copy aside strong { color:var(--event-gold); font-size:9px; letter-spacing:.17em; text-transform:uppercase; }
 .saltstar-guide-copy aside p { margin:10px 0 17px; font-size:12px; line-height:1.75; }
 .saltstar-guide-copy aside a { color:var(--event-gold); font-size:9px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; }
+.official-event-art { margin:0 0 55px; padding:34px; color:var(--event-cream); background:var(--event-green-dark); }
+.official-event-art-heading { display:flex; align-items:end; justify-content:space-between; gap:30px; margin-bottom:26px; padding-bottom:22px; border-bottom:1px solid rgba(255,241,201,.18); }
+.official-event-art-heading h3 { margin:10px 0 0; color:var(--event-gold); font-family:var(--serif); font-size:34px; font-weight:500; }
+.official-event-art-heading > p { max-width:430px; margin:0; color:rgba(255,241,201,.68); font-size:12px; line-height:1.7; }
+.official-event-art-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+.official-event-art-grid article { overflow:hidden; background:rgba(255,241,201,.07); border:1px solid rgba(255,241,201,.14); }
+.official-event-art-image { display:grid; aspect-ratio:4/5; place-items:center; overflow:hidden; background:#061f3d; }
+.official-event-art-image img { display:block; width:100%; height:100%; object-fit:contain; transition:transform .4s ease,opacity .4s ease; }
+.official-event-art-image:hover img { opacity:.9; transform:scale(1.012); }
+.official-event-art-grid article > div { padding:18px; }
+.official-event-art-grid h4 { margin:0 0 6px; color:var(--event-cream); font-family:var(--serif); font-size:22px; font-weight:500; line-height:1.1; }
+.official-event-art-grid p { margin:0 0 13px; color:rgba(255,241,201,.58); font-size:10px; letter-spacing:.08em; text-transform:uppercase; }
+.official-event-art-grid article > div a { color:var(--event-gold); font-size:8px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
 .saltstar-traditions { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); margin-bottom:55px; border-top:1px solid rgba(3,47,35,.2); border-left:1px solid rgba(3,47,35,.2); }
 .saltstar-traditions article { min-height:230px; padding:25px 23px; border-right:1px solid rgba(3,47,35,.2); border-bottom:1px solid rgba(3,47,35,.2); }
 .saltstar-traditions span { color:#997221; font-family:var(--serif); font-size:21px; }
@@ -121,6 +134,7 @@
   .event-details { padding-top:22px; }
   .saltstar-guide { padding:80px 20px 90px; }
   .saltstar-guide-heading,.saltstar-guide-copy { grid-template-columns:1fr; gap:30px; }
+  .official-event-art-heading { align-items:start; flex-direction:column; }
   .saltstar-gallery { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .next-event { grid-template-columns:1fr; padding:80px 20px 90px; }
   .glassmask-art { min-height:480px; }
@@ -134,10 +148,14 @@
   .archive-event-card > a { grid-column:2; }
   .event-poster-wrap::before { inset:12px -10px -10px 12px; }
   .saltstar-guide-heading h2 { font-size:62px; }
+  .official-event-art { padding:24px 18px; }
+  .official-event-art-grid { grid-template-columns:1fr; }
+  .official-event-art-image { aspect-ratio:auto; }
+  .official-event-art-image img { height:auto; max-height:900px; }
   .saltstar-traditions,.saltstar-gallery { grid-template-columns:1fr; }
   .saltstar-traditions article { min-height:0; }
   .saltstar-gallery a { min-height:240px; }
   .glassmask-art { min-height:390px; }
   .next-event h2 { font-size:46px; }
 }
-@media (prefers-reduced-motion:reduce) { .event-poster img,.saltstar-gallery img { transition:none; } }
+@media (prefers-reduced-motion:reduce) { .event-poster img,.saltstar-gallery img,.official-event-art-image img { transition:none; } }

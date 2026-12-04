@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "description": "Source tracking for approved event artwork published in the Events archive.",
+  "items": [
+    {
+      "id": "20-days-of-saltstar",
+      "title": "20 Days of Saltstar",
+      "original": "assets/events/saltstar/official-artwork/20-days-of-saltstar.png",
+      "thumbnail": "assets/events/saltstar/official-artwork/20-days-of-saltstar.webp",
+      "width": 1122,
+      "height": 1402,
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY",
+        "relativePath": "WIKI/Events/file_0000000096ac81fa8016c080cf743b3b.png",
+        "fileId": "1_2sMGevZr8YDqP3w80wpthY23rPg1Juu",
+        "sourceName": "file_0000000096ac81fa8016c080cf743b3b.png",
+        "modifiedTime": "2026-12-03T19:23:55.440Z",
+        "md5Checksum": "0fd42c3c0aa872e42774f17c0c344616",
+        "sha256": "9ca36663b4103d962ef7627d5dcd6014964fb33bbd45b6df236aa7fcb5b39d5f"
+      }
+    },
+    {
+      "id": "market-of-small-wonders-prompt",
+      "title": "The Market of Small Wonders",
+      "original": "assets/events/saltstar/official-artwork/market-of-small-wonders-prompt.png",
+      "thumbnail": "assets/events/saltstar/official-artwork/market-of-small-wonders-prompt.webp",
+      "width": 1086,
+      "height": 1448,
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY",
+        "relativePath": "WIKI/Events/file_00000000d41c81faa41118cada48676d.png",
+        "fileId": "1bbssFtJSenZ1nL_30M4Z7R9eG8_URi6S",
+        "sourceName": "file_00000000d41c81faa41118cada48676d.png",
+        "modifiedTime": "2026-12-03T19:23:55.347Z",
+        "md5Checksum": "28bb7bf49cf8d1b55913a34e8bcd276d",
+        "sha256": "2bfae9298003157c425a1f1959ca6841c945be491ef3ecbeb62ff0bcb79e2345"
+      }
+    },
+    {
+      "id": "saltstar-community-invitation",
+      "title": "Saltstar Community Invitation",
+      "original": "assets/events/saltstar/official-artwork/saltstar-community-invitation.png",
+      "thumbnail": "assets/events/saltstar/official-artwork/saltstar-community-invitation.webp",
+      "width": 1199,
+      "height": 1312,
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY",
+        "relativePath": "WIKI/Events/file_00000000205481faa235908c5a24cfbf.png",
+        "fileId": "1mEyV_dECf3FZ7F7sc9Zl8Nbto_eBzzb3",
+        "sourceName": "file_00000000205481faa235908c5a24cfbf.png",
+        "modifiedTime": "2026-12-03T19:23:55.297Z",
+        "md5Checksum": "0e5703ec39351b3204fd7e6c489f43f9",
+        "sha256": "2b78351d6c8593963a268e4c7b44eb99b8d99f7651bc3f1bc0e1d87c9d856c0b"
+      }
+    }
+  ]
+}
