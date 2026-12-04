@@ -204,15 +204,15 @@
         },
         {
           "label": "Supplied illustrations",
-          "value": "24 plates"
+          "value": "25 plates"
         },
         {
           "label": "Shared plate",
           "value": "Rainbell Fern appears in both Ardessa and Forest Court guides"
         },
         {
-          "label": "Text-only record",
-          "value": "Blackthorn; no matching illustration was present in the supplied folder"
+          "label": "Completed plate set",
+          "value": "All 25 regional records now have approved illustrations"
         }
       ],
       "source": {
@@ -243,9 +243,9 @@
           ]
         },
         {
-          "title": "Source-set boundary",
+          "title": "Completed source set",
           "paragraphs": [
-            "The prose source documents Blackthorn as Ternovya’s national flower, but the supplied Ternovya Flora folder contains five illustrated plates and no matching Blackthorn plate. The Blackthorn record is included from the approved data document without inventing or substituting an image."
+            "Blackthorn was initially preserved as a text-only record because the original Ternovya Flora folder contained five plates. Its approved plate was supplied separately on 4 December 2026 and now completes the illustrated set without substituting or fabricating an image."
           ]
         }
       ],
@@ -844,9 +844,9 @@
       "status": "Confirmed",
       "kicker": "Ternovya field guide",
       "summary": "From sheltered mountain valleys through lower forests and snowmelt marshes to the scree, moors and cliffs above.",
-      "image": "assets/flora/ternovya/rimecap-saxifrage.webp",
-      "imageAlt": "Illustrated flora field-guide plate from Ternovya",
-      "imageNote": "One plate from the approved regional flora guide.",
+      "image": "assets/flora/ternovya/blackthorn.webp",
+      "imageAlt": "Illustrated Blackthorn field-guide plate from Ternovya",
+      "imageNote": "Plate 001: Blackthorn, the national flower of Ternovya.",
       "facts": [
         {
           "label": "Regional guide",
@@ -854,7 +854,7 @@
         },
         {
           "label": "Coverage",
-          "value": "6 records · 5 supplied illustrated plates"
+          "value": "6 records · 6 supplied illustrated plates"
         },
         {
           "label": "Source status",
@@ -876,6 +876,20 @@
       },
       "galleryTitle": "Ternovya field-guide plates",
       "gallery": [
+        {
+          "title": "001 · Blackthorn",
+          "src": "assets/flora/ternovya/blackthorn.webp",
+          "full": "assets/flora/ternovya/blackthorn.png",
+          "layout": "portrait",
+          "alt": "Illustrated botanical field-guide plate for Blackthorn, the national flower of Ternovya",
+          "source": {
+            "provider": "google-drive",
+            "fileId": "1pkkm3AqjNEURUP64HQpGrHkN_O9tRkW8",
+            "sourceName": "file_000000007f7482118709fe153397a0ed.png",
+            "modifiedTime": "2026-12-04T07:02:11.404Z",
+            "sha256": "65264785af064707760126025b104a73484757472338eca2337d33f768945eff"
+          }
+        },
         {
           "title": "002 · Rimecap Saxifrage",
           "src": "assets/flora/ternovya/rimecap-saxifrage.webp",
@@ -961,9 +975,9 @@
           ]
         },
         {
-          "title": "Illustration availability",
+          "title": "Illustration record",
           "paragraphs": [
-            "Five Ternovyan flora plates were supplied. Blackthorn is fully documented in the approved prose source but has no matching image in the supplied folder, so its record is presented without a fabricated plate."
+            "The approved Blackthorn plate was supplied separately on 4 December 2026, completing all six Ternovyan flora records with a matching illustration."
           ]
         },
         {

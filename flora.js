@@ -208,6 +208,13 @@
     const details = el("a", "", "Open regional record →");
     details.href = `lore.html#${species.realmEntryId}`;
     links.append(details);
+    if (species.source?.fileId) {
+      const sourcePlate = el("a", "", "Source plate ↗");
+      sourcePlate.href = `https://drive.google.com/file/d/${species.source.fileId}/view`;
+      sourcePlate.target = "_blank";
+      sourcePlate.rel = "noreferrer";
+      links.append(sourcePlate);
+    }
     if (species.sourceFolderId) {
       const folder = el("a", "", "Source folder ↗");
       folder.href = `https://drive.google.com/drive/folders/${species.sourceFolderId}`;
@@ -256,7 +263,7 @@
 
   async function loadFlora() {
     try {
-      const response = await fetch("wiki/maps-flora.json?v=1");
+      const response = await fetch("wiki/maps-flora.json?v=2");
       if (!response.ok) throw new Error(`Flora archive returned ${response.status}`);
       const data = await response.json();
       state.species = extractSpecies(data);

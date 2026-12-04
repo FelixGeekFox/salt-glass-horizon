@@ -265,7 +265,7 @@ async function loadWiki() {
   try {
     const [archiveResponse, additionsResponse] = await Promise.all([
       fetch("wiki/entries.json?v=16"),
-      fetch("wiki/maps-flora.json?v=1"),
+      fetch("wiki/maps-flora.json?v=2"),
     ]);
     if (!archiveResponse.ok) throw new Error(`Archive returned ${archiveResponse.status}`);
     if (!additionsResponse.ok) throw new Error(`Maps and flora archive returned ${additionsResponse.status}`);
