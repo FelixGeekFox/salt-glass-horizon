@@ -8,6 +8,7 @@ const readerEls = {
   full: document.querySelector("[data-full-resolution]"),
   fit: document.querySelector("[data-fit-toggle]"),
   fullscreen: document.querySelector("[data-fullscreen-toggle]"),
+  fullscreenExit: document.querySelector("[data-fullscreen-exit]"),
   status: document.querySelector("[data-spread-status]"),
   previous: [...document.querySelectorAll("[data-previous]")],
   next: [...document.querySelectorAll("[data-next]")],
@@ -309,18 +310,22 @@ readerEls.fit.addEventListener("click", () => {
   readerEls.fit.textContent = zoomed ? "Fit book" : "Actual size";
 });
 function updateFullscreenControl() {
-  const active = document.fullscreenElement === readerEls.root;
+  const active = document.fullscreenElement === readerEls.stage;
   readerEls.fullscreen.setAttribute("aria-pressed", String(active));
   readerEls.fullscreen.textContent = active ? "Exit full screen" : "Full screen";
+  readerEls.fullscreenExit.hidden = !active;
 }
-readerEls.fullscreen.hidden = typeof readerEls.root.requestFullscreen !== "function";
+readerEls.fullscreen.hidden = typeof readerEls.stage.requestFullscreen !== "function";
 readerEls.fullscreen.addEventListener("click", async () => {
   try {
-    if (document.fullscreenElement === readerEls.root) await document.exitFullscreen();
-    else await readerEls.root.requestFullscreen({ navigationUI: "hide" });
+    if (document.fullscreenElement === readerEls.stage) await document.exitFullscreen();
+    else await readerEls.stage.requestFullscreen({ navigationUI: "hide" });
   } catch (error) {
     console.warn("Fullscreen could not be changed.", error);
   }
+});
+readerEls.fullscreenExit.addEventListener("click", () => {
+  if (document.fullscreenElement) document.exitFullscreen();
 });
 document.addEventListener("fullscreenchange", updateFullscreenControl);
 updateFullscreenControl();
