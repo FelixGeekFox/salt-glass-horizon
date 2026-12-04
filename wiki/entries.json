@@ -1165,6 +1165,46 @@
       ]
     },
     {
+      "id": "iselyr",
+      "title": "Iselyr",
+      "category": "Characters",
+      "status": "Confirmed",
+      "kicker": "Highpass Elf merchant and Moth Whisperer",
+      "summary": "A Ternovyan-born Highpass Elf merchant now based in Ardessa, where her acute hearing and affinity with nature help her understand her moth companions.",
+      "facts": [
+        { "label": "Name", "value": "Iselyr" },
+        { "label": "Title", "value": "The Moth Whisperer" },
+        { "label": "Kin", "value": "Highpass Elf" },
+        { "label": "Pronouns", "value": "She/her" },
+        { "label": "Born in", "value": "Ternovya" },
+        { "label": "Seen in", "value": "Vessara, Ardessa" },
+        { "label": "Occupation", "value": "Merchant" }
+      ],
+      "sections": [
+        {
+          "title": "From Ternovya to Ardessa",
+          "paragraphs": [
+            "Iselyr was born in Ternovya's icy domain and later travelled to Ardessa, where she established herself as a merchant in Vessara. Her published introduction describes her as energetic and always alert for a good deal.",
+            "Her wider history, route between the realms, merchandise, and reasons for settling in Ardessa remain open beyond these published details."
+          ]
+        },
+        {
+          "title": "The Moth Whisperer",
+          "paragraphs": [
+            "Acute hearing and a connection with nature allow Iselyr to understand her softly spoken moth companions. Her introduction names Chimney Moth, Lamploom, Pageveil, and Shutterleaf among them.",
+            "The moths range around Vessara and return to whisper about interesting goods they have noticed. Iselyr's introduction playfully warns visitors to watch their valuables lest something reappear at her stall at twice the price. These details establish Iselyr's own character story, not a general ability shared by every Highpass Elf or moth."
+          ]
+        }
+      ],
+      "source": {
+        "provider": "reddit",
+        "postId": "1yc7yh4",
+        "title": "Meet Iselyr!",
+        "url": "https://www.reddit.com/r/SaltGlassHorizon/comments/1yc7yh4/meet_iselyr/"
+      },
+      "related": ["ternovya", "ardessa", "vessara", "peoples"]
+    },
+    {
       "id": "bloom-and-thorn",
       "title": "SGH Comic",
       "category": "Stories",
