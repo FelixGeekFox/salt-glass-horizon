@@ -1,26 +1,74 @@
 const readerEls = {
   root: document.querySelector("[data-comic-reader]"),
-  image: document.querySelector("[data-comic-page]"),
   stage: document.querySelector("[data-page-stage]"),
+  book: document.querySelector("[data-comic-book]"),
   volumeNumber: document.querySelector("[data-volume-number]"),
   title: document.querySelector("[data-volume-title]"),
-  label: document.querySelector("[data-page-label]"),
-  count: document.querySelector("[data-page-count]"),
   select: document.querySelector("[data-page-select]"),
   full: document.querySelector("[data-full-resolution]"),
   fit: document.querySelector("[data-fit-toggle]"),
+  status: document.querySelector("[data-spread-status]"),
   previous: [...document.querySelectorAll("[data-previous]")],
   next: [...document.querySelectorAll("[data-next]")],
   end: document.querySelector("[data-reader-end]"),
   endTitle: document.querySelector("[data-end-title]"),
   error: document.querySelector("[data-reader-error]"),
+  frames: [...document.querySelectorAll(".comic-page-frame")].map(figure => ({
+    figure,
+    link: figure.querySelector("[data-page-link]"),
+    image: figure.querySelector("[data-comic-page]"),
+    label: figure.querySelector("[data-page-label]"),
+    count: figure.querySelector("[data-page-count]"),
+  })),
 };
 
-const readerState = { volume: null, page: 0, touchStart: null };
+const spreadMedia = matchMedia("(max-width: 760px)");
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
+const readerState = {
+  volume: null,
+  page: 0,
+  mobile: spreadMedia.matches,
+  touchStart: null,
+  animating: false,
+};
+
+function clampPage(index, total) {
+  return Math.min(Math.max(index, 0), total - 1);
+}
+
+function normalizePage(index, total) {
+  const page = clampPage(index, total);
+  if (readerState.mobile || page === 0) return page;
+  return page % 2 === 0 ? page - 1 : page;
+}
 
 function requestedPage(total) {
   const value = Number.parseInt(new URLSearchParams(location.search).get("page"), 10);
-  return Number.isInteger(value) ? Math.min(Math.max(value, 0), total - 1) : 0;
+  return normalizePage(Number.isInteger(value) ? value : 0, total);
+}
+
+function visibleIndexes(start = readerState.page) {
+  if (readerState.mobile || start === 0) return [start];
+  return [start, start + 1].filter(index => index < readerState.volume.pages.length);
+}
+
+function viewStarts() {
+  const total = readerState.volume.pages.length;
+  if (readerState.mobile) return Array.from({ length: total }, (_, index) => index);
+  const starts = [0];
+  for (let index = 1; index < total; index += 2) starts.push(index);
+  return starts;
+}
+
+function viewLabel(start) {
+  const pages = readerState.volume.pages;
+  const indexes = readerState.mobile || start === 0 ? [start] : [start, start + 1].filter(index => index < pages.length);
+  return indexes.map(index => pages[index].label).join(" + ");
+}
+
+function rebuildSelect() {
+  readerEls.select.replaceChildren(...viewStarts().map(start => new Option(viewLabel(start), String(start))));
+  readerEls.select.value = String(readerState.page);
 }
 
 function updateUrl(push = true) {
@@ -37,31 +85,119 @@ function preload(index) {
   image.src = page.src;
 }
 
-function showPage(index, { push = true, focus = false } = {}) {
-  const pages = readerState.volume.pages;
-  readerState.page = Math.min(Math.max(index, 0), pages.length - 1);
-  const page = pages[readerState.page];
-  readerEls.image.src = page.src;
-  readerEls.image.width = page.width;
-  readerEls.image.height = page.height;
-  readerEls.image.alt = `${readerState.volume.series} Volume ${readerState.volume.number}: ${readerState.volume.title}, ${page.label}`;
-  readerEls.label.textContent = page.label;
-  readerEls.count.textContent = `${readerState.page + 1} / ${pages.length}`;
-  readerEls.select.value = String(readerState.page);
-  readerEls.full.href = page.src;
-  readerEls.previous.forEach(button => { button.disabled = readerState.page === 0; });
-  readerEls.next.forEach(button => { button.disabled = readerState.page === pages.length - 1; });
-  readerEls.end.hidden = readerState.page !== pages.length - 1;
-  updateUrl(push);
-  preload(readerState.page - 1);
-  preload(readerState.page + 1);
-  if (focus) readerEls.image.scrollIntoView({ behavior: "smooth", block: "start" });
+function setFrame(frame, pageIndex) {
+  if (pageIndex === undefined) {
+    frame.figure.hidden = true;
+    frame.figure.removeAttribute("data-page-index");
+    return;
+  }
+  const page = readerState.volume.pages[pageIndex];
+  frame.figure.hidden = false;
+  frame.figure.dataset.pageIndex = String(pageIndex);
+  frame.link.href = page.src;
+  frame.link.setAttribute("aria-label", `Open ${page.label} at full resolution`);
+  frame.image.src = page.src;
+  frame.image.width = page.width;
+  frame.image.height = page.height;
+  frame.image.alt = `${readerState.volume.series} Volume ${readerState.volume.number}: ${readerState.volume.title}, ${page.label}`;
+  frame.label.textContent = page.label;
+  frame.count.textContent = `${pageIndex + 1} / ${readerState.volume.pages.length}`;
 }
 
-function move(amount) {
-  const next = readerState.page + amount;
-  if (next < 0 || next >= readerState.volume.pages.length) return;
-  showPage(next, { focus: true });
+function targetFor(direction) {
+  const total = readerState.volume.pages.length;
+  if (readerState.mobile) {
+    const target = readerState.page + direction;
+    return target >= 0 && target < total ? target : null;
+  }
+  if (direction > 0) {
+    const target = readerState.page === 0 ? 1 : readerState.page + 2;
+    return target < total ? target : null;
+  }
+  if (readerState.page === 0) return null;
+  return readerState.page === 1 ? 0 : Math.max(1, readerState.page - 2);
+}
+
+function updateControls() {
+  const previous = targetFor(-1);
+  const next = targetFor(1);
+  readerEls.previous.forEach(button => { button.disabled = readerState.animating || previous === null; });
+  readerEls.next.forEach(button => { button.disabled = readerState.animating || next === null; });
+  readerEls.select.disabled = readerState.animating;
+}
+
+function renderView(index, { push = true, focus = false } = {}) {
+  const pages = readerState.volume.pages;
+  readerState.page = normalizePage(index, pages.length);
+  const indexes = visibleIndexes();
+  setFrame(readerEls.frames[0], indexes[0]);
+  setFrame(readerEls.frames[1], indexes[1]);
+  readerEls.book.classList.toggle("is-cover", !readerState.mobile && readerState.page === 0);
+  readerEls.book.classList.toggle("is-single-page", indexes.length === 1);
+  readerEls.select.value = String(readerState.page);
+  const firstPage = pages[indexes[0]];
+  readerEls.full.href = firstPage.src;
+  readerEls.full.textContent = `${firstPage.label} full resolution ↗`;
+  readerEls.end.hidden = !indexes.includes(pages.length - 1);
+  readerEls.status.textContent = indexes.length === 1
+    ? `Showing ${firstPage.label}, page ${indexes[0] + 1} of ${pages.length}.`
+    : `Showing ${pages[indexes[0]].label} and ${pages[indexes[1]].label}, pages ${indexes[0] + 1} and ${indexes[1] + 1} of ${pages.length}.`;
+  updateControls();
+  updateUrl(push);
+  const previous = targetFor(-1);
+  const next = targetFor(1);
+  [previous, next].filter(value => value !== null).forEach(start => {
+    const preloadIndexes = readerState.mobile || start === 0 ? [start] : [start, start + 1];
+    preloadIndexes.forEach(preload);
+  });
+  if (focus) readerEls.book.scrollIntoView({ behavior: reduceMotion.matches ? "auto" : "smooth", block: "start" });
+}
+
+function animationFrameFor(direction, incoming = false) {
+  if (readerState.mobile) return readerEls.frames[0].figure;
+  if (incoming) {
+    if (direction > 0) return readerEls.frames[0].figure;
+    return readerState.page === 0 ? readerEls.frames[0].figure : readerEls.frames[1].figure;
+  }
+  if (direction > 0) return readerState.page === 0 ? readerEls.frames[0].figure : readerEls.frames[1].figure;
+  return readerEls.frames[0].figure;
+}
+
+async function animateElement(element, keyframes, options) {
+  if (!element || element.hidden || reduceMotion.matches || typeof element.animate !== "function") return;
+  const animation = element.animate(keyframes, options);
+  try { await animation.finished; } catch {}
+  animation.cancel();
+}
+
+async function turnTo(index, { push = true, focus = true } = {}) {
+  if (!readerState.volume || readerState.animating) return;
+  const target = normalizePage(index, readerState.volume.pages.length);
+  if (target === readerState.page) return;
+  const direction = target > readerState.page ? 1 : -1;
+  readerState.animating = true;
+  readerEls.book.classList.add("is-animating");
+  updateControls();
+  const outgoing = animationFrameFor(direction, false);
+  await animateElement(outgoing, direction > 0
+    ? [{ transform: "rotateY(0deg)", filter: "brightness(1)" }, { transform: "rotateY(-88deg)", filter: "brightness(.62)" }]
+    : [{ transform: "rotateY(0deg)", filter: "brightness(1)" }, { transform: "rotateY(88deg)", filter: "brightness(.62)" }],
+  { duration: 240, easing: "cubic-bezier(.55,.02,.72,.98)", fill: "forwards" });
+  renderView(target, { push, focus: false });
+  const incoming = animationFrameFor(direction, true);
+  await animateElement(incoming, direction > 0
+    ? [{ transform: "rotateY(88deg)", filter: "brightness(.62)" }, { transform: "rotateY(0deg)", filter: "brightness(1)" }]
+    : [{ transform: "rotateY(-88deg)", filter: "brightness(.62)" }, { transform: "rotateY(0deg)", filter: "brightness(1)" }],
+  { duration: 260, easing: "cubic-bezier(.18,.7,.2,1)", fill: "forwards" });
+  readerState.animating = false;
+  readerEls.book.classList.remove("is-animating");
+  updateControls();
+  if (focus) readerEls.book.scrollIntoView({ behavior: reduceMotion.matches ? "auto" : "smooth", block: "start" });
+}
+
+function move(direction) {
+  const target = targetFor(direction);
+  if (target !== null) turnTo(target);
 }
 
 async function openReader() {
@@ -77,8 +213,9 @@ async function openReader() {
     readerEls.title.textContent = volume.title;
     readerEls.endTitle.textContent = `${volume.series}: ${volume.title}`;
     document.title = `Volume ${volume.number}: ${volume.title} | ${volume.series}`;
-    readerEls.select.replaceChildren(...volume.pages.map((page, index) => new Option(page.label, String(index))));
-    showPage(requestedPage(volume.pages.length), { push: false });
+    readerState.page = requestedPage(volume.pages.length);
+    rebuildSelect();
+    renderView(readerState.page, { push: false });
   } catch (error) {
     readerEls.stage.hidden = true;
     document.querySelector(".reader-controls").hidden = true;
@@ -89,18 +226,18 @@ async function openReader() {
 
 readerEls.previous.forEach(button => button.addEventListener("click", () => move(-1)));
 readerEls.next.forEach(button => button.addEventListener("click", () => move(1)));
-readerEls.select.addEventListener("change", event => showPage(Number(event.target.value), { focus: true }));
+readerEls.select.addEventListener("change", event => turnTo(Number(event.target.value)));
 readerEls.fit.addEventListener("click", () => {
   const zoomed = readerEls.stage.classList.toggle("is-actual-size");
   readerEls.fit.setAttribute("aria-pressed", String(zoomed));
-  readerEls.fit.textContent = zoomed ? "Fit page" : "Actual size";
+  readerEls.fit.textContent = zoomed ? "Fit book" : "Actual size";
 });
 document.addEventListener("keydown", event => {
-  if (event.target.matches("input,select,textarea,button")) return;
+  if (event.target.matches("input,select,textarea,button") || !readerState.volume) return;
   if (event.key === "ArrowLeft") move(-1);
   if (event.key === "ArrowRight") move(1);
-  if (event.key === "Home") showPage(0, { focus: true });
-  if (event.key === "End" && readerState.volume) showPage(readerState.volume.pages.length - 1, { focus: true });
+  if (event.key === "Home") turnTo(0);
+  if (event.key === "End") turnTo(readerState.volume.pages.length - 1);
 });
 readerEls.stage.addEventListener("touchstart", event => { readerState.touchStart = event.changedTouches[0].clientX; }, { passive: true });
 readerEls.stage.addEventListener("touchend", event => {
@@ -109,9 +246,16 @@ readerEls.stage.addEventListener("touchend", event => {
   readerState.touchStart = null;
   if (Math.abs(distance) > 55) move(distance > 0 ? -1 : 1);
 }, { passive: true });
+spreadMedia.addEventListener("change", event => {
+  if (!readerState.volume) return;
+  readerState.mobile = event.matches;
+  readerState.page = normalizePage(readerState.page, readerState.volume.pages.length);
+  rebuildSelect();
+  renderView(readerState.page, { push: false });
+});
 window.addEventListener("popstate", () => {
   if (!readerState.volume) return;
-  showPage(requestedPage(readerState.volume.pages.length), { push: false });
+  renderView(requestedPage(readerState.volume.pages.length), { push: false });
 });
 
 openReader();
