@@ -7,6 +7,7 @@ const readerEls = {
   select: document.querySelector("[data-page-select]"),
   full: document.querySelector("[data-full-resolution]"),
   fit: document.querySelector("[data-fit-toggle]"),
+  fullscreen: document.querySelector("[data-fullscreen-toggle]"),
   status: document.querySelector("[data-spread-status]"),
   previous: [...document.querySelectorAll("[data-previous]")],
   next: [...document.querySelectorAll("[data-next]")],
@@ -153,21 +154,102 @@ function renderView(index, { push = true, focus = false } = {}) {
   if (focus) readerEls.book.scrollIntoView({ behavior: reduceMotion.matches ? "auto" : "smooth", block: "start" });
 }
 
-function animationFrameFor(direction, incoming = false) {
-  if (readerState.mobile) return readerEls.frames[0].figure;
-  if (incoming) {
-    if (direction > 0) return readerEls.frames[0].figure;
-    return readerState.page === 0 ? readerEls.frames[0].figure : readerEls.frames[1].figure;
-  }
-  if (direction > 0) return readerState.page === 0 ? readerEls.frames[0].figure : readerEls.frames[1].figure;
-  return readerEls.frames[0].figure;
+function relativeFrameBox(frame) {
+  const bookBox = readerEls.book.getBoundingClientRect();
+  const frameBox = frame.getBoundingClientRect();
+  return {
+    left: frameBox.left - bookBox.left,
+    top: frameBox.top - bookBox.top,
+    width: frameBox.width,
+    height: frameBox.height,
+  };
 }
 
-async function animateElement(element, keyframes, options) {
-  if (!element || element.hidden || reduceMotion.matches || typeof element.animate !== "function") return;
-  const animation = element.animate(keyframes, options);
+function clonePageFrame(frame) {
+  const clone = frame.cloneNode(true);
+  clone.hidden = false;
+  clone.removeAttribute("data-page-index");
+  clone.setAttribute("aria-hidden", "true");
+  clone.querySelectorAll("a,button,select").forEach(control => {
+    control.removeAttribute("href");
+    control.tabIndex = -1;
+  });
+  return clone;
+}
+
+function positionLayer(layer, box) {
+  Object.assign(layer.style, {
+    left: `${box.left}px`,
+    top: `${box.top}px`,
+    width: `${box.width}px`,
+    height: `${box.height}px`,
+  });
+}
+
+function turningFrames(direction) {
+  const indexes = visibleIndexes();
+  if (readerState.mobile || indexes.length === 1) {
+    return { turning: readerEls.frames[0].figure, stationary: null };
+  }
+  return direction > 0
+    ? { turning: readerEls.frames[1].figure, stationary: readerEls.frames[0].figure }
+    : { turning: readerEls.frames[0].figure, stationary: readerEls.frames[1].figure };
+}
+
+function incomingFrame(direction) {
+  const indexes = visibleIndexes();
+  if (readerState.mobile || indexes.length === 1) return readerEls.frames[0].figure;
+  return direction > 0 ? readerEls.frames[0].figure : readerEls.frames[1].figure;
+}
+
+async function animatePageSheet(direction, target, push) {
+  const oldFrames = turningFrames(direction);
+  const turnBox = relativeFrameBox(oldFrames.turning);
+  const frontClone = clonePageFrame(oldFrames.turning);
+  const stationaryBox = oldFrames.stationary ? relativeFrameBox(oldFrames.stationary) : null;
+  const stationaryClone = oldFrames.stationary ? clonePageFrame(oldFrames.stationary) : null;
+
+  renderView(target, { push, focus: false });
+
+  let stationaryLayer = null;
+  if (stationaryClone && stationaryBox) {
+    stationaryLayer = document.createElement("div");
+    stationaryLayer.className = "page-turn-stationary";
+    stationaryLayer.append(stationaryClone);
+    positionLayer(stationaryLayer, stationaryBox);
+    readerEls.book.append(stationaryLayer);
+  }
+
+  const sheet = document.createElement("div");
+  sheet.className = `page-turn-sheet is-${direction > 0 ? "forward" : "backward"}`;
+  positionLayer(sheet, turnBox);
+  const front = document.createElement("div");
+  front.className = "page-turn-face is-front";
+  front.append(frontClone);
+  const back = document.createElement("div");
+  back.className = "page-turn-face is-back";
+  back.append(clonePageFrame(incomingFrame(direction)));
+  sheet.append(front, back);
+  readerEls.book.append(sheet);
+
+  const animation = sheet.animate(direction > 0
+    ? [
+        { transform: "rotateY(0deg) translateZ(0)", offset: 0 },
+        { transform: "rotateY(-48deg) translateZ(12px)", offset: .28 },
+        { transform: "rotateY(-112deg) translateZ(12px)", offset: .66 },
+        { transform: "rotateY(-180deg) translateZ(0)", offset: 1 },
+      ]
+    : [
+        { transform: "rotateY(0deg) translateZ(0)", offset: 0 },
+        { transform: "rotateY(48deg) translateZ(12px)", offset: .28 },
+        { transform: "rotateY(112deg) translateZ(12px)", offset: .66 },
+        { transform: "rotateY(180deg) translateZ(0)", offset: 1 },
+      ],
+  { duration: 680, easing: "cubic-bezier(.42,.02,.14,1)", fill: "forwards" });
   try { await animation.finished; } catch {}
   animation.cancel();
+  sheet.remove();
+  stationaryLayer?.remove();
 }
 
 async function turnTo(index, { push = true, focus = true } = {}) {
@@ -175,20 +257,14 @@ async function turnTo(index, { push = true, focus = true } = {}) {
   const target = normalizePage(index, readerState.volume.pages.length);
   if (target === readerState.page) return;
   const direction = target > readerState.page ? 1 : -1;
+  if (reduceMotion.matches || typeof Element.prototype.animate !== "function") {
+    renderView(target, { push, focus });
+    return;
+  }
   readerState.animating = true;
   readerEls.book.classList.add("is-animating");
   updateControls();
-  const outgoing = animationFrameFor(direction, false);
-  await animateElement(outgoing, direction > 0
-    ? [{ transform: "rotateY(0deg)", filter: "brightness(1)" }, { transform: "rotateY(-88deg)", filter: "brightness(.62)" }]
-    : [{ transform: "rotateY(0deg)", filter: "brightness(1)" }, { transform: "rotateY(88deg)", filter: "brightness(.62)" }],
-  { duration: 240, easing: "cubic-bezier(.55,.02,.72,.98)", fill: "forwards" });
-  renderView(target, { push, focus: false });
-  const incoming = animationFrameFor(direction, true);
-  await animateElement(incoming, direction > 0
-    ? [{ transform: "rotateY(88deg)", filter: "brightness(.62)" }, { transform: "rotateY(0deg)", filter: "brightness(1)" }]
-    : [{ transform: "rotateY(-88deg)", filter: "brightness(.62)" }, { transform: "rotateY(0deg)", filter: "brightness(1)" }],
-  { duration: 260, easing: "cubic-bezier(.18,.7,.2,1)", fill: "forwards" });
+  await animatePageSheet(direction, target, push);
   readerState.animating = false;
   readerEls.book.classList.remove("is-animating");
   updateControls();
@@ -232,6 +308,22 @@ readerEls.fit.addEventListener("click", () => {
   readerEls.fit.setAttribute("aria-pressed", String(zoomed));
   readerEls.fit.textContent = zoomed ? "Fit book" : "Actual size";
 });
+function updateFullscreenControl() {
+  const active = document.fullscreenElement === readerEls.root;
+  readerEls.fullscreen.setAttribute("aria-pressed", String(active));
+  readerEls.fullscreen.textContent = active ? "Exit full screen" : "Full screen";
+}
+readerEls.fullscreen.hidden = typeof readerEls.root.requestFullscreen !== "function";
+readerEls.fullscreen.addEventListener("click", async () => {
+  try {
+    if (document.fullscreenElement === readerEls.root) await document.exitFullscreen();
+    else await readerEls.root.requestFullscreen({ navigationUI: "hide" });
+  } catch (error) {
+    console.warn("Fullscreen could not be changed.", error);
+  }
+});
+document.addEventListener("fullscreenchange", updateFullscreenControl);
+updateFullscreenControl();
 document.addEventListener("keydown", event => {
   if (event.target.matches("input,select,textarea,button") || !readerState.volume) return;
   if (event.key === "ArrowLeft") move(-1);
