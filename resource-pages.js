@@ -134,7 +134,7 @@ async function loadResources() {
         .filter(asset => asset.category === `${realm.manifestName || realm.name} locations`)
         .map(normalizePlace);
     } else {
-      const response = await fetch("assets/realm-guides.json?v=3");
+      const response = await fetch("assets/realm-guides.json?v=4");
       if (!response.ok) throw new Error(`Guide manifest returned ${response.status}`);
       assets = (await response.json())
         .filter(asset => asset.realm === realmId && asset.category === categoryId)

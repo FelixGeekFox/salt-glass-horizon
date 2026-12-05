@@ -42,7 +42,7 @@ function searchText(entry) {
     entry.kicker,
     entry.summary,
     ...entry.facts.flatMap(fact => [fact.label, fact.value]),
-    ...entry.sections.flatMap(section => [section.title, ...section.paragraphs]),
+    ...entry.sections.flatMap(section => [section.title, ...section.paragraphs, ...(section.bullets || [])]),
   ].join(" ").toLocaleLowerCase();
 }
 
@@ -209,6 +209,11 @@ function renderEntry(entry) {
     const sectionEl = el("section", "reader-section");
     sectionEl.append(el("h2", "", section.title));
     section.paragraphs.forEach(paragraph => sectionEl.append(el("p", "", paragraph)));
+    if (section.bullets?.length) {
+      const list = el("ul", "reader-section-list");
+      section.bullets.forEach(item => list.append(el("li", "", item)));
+      sectionEl.append(list);
+    }
     fragment.append(sectionEl);
   });
 
@@ -264,7 +269,7 @@ function resetWiki() {
 async function loadWiki() {
   try {
     const [archiveResponse, additionsResponse] = await Promise.all([
-      fetch("wiki/entries.json?v=16"),
+      fetch("wiki/entries.json?v=17"),
       fetch("wiki/maps-flora.json?v=2"),
     ]);
     if (!archiveResponse.ok) throw new Error(`Archive returned ${archiveResponse.status}`);
