@@ -244,7 +244,7 @@
 
   async function loadBestiary() {
     try {
-      const response = await fetch("assets/bestiary.json?v=3");
+      const response = await fetch("assets/bestiary.json?v=4");
       if (!response.ok) throw new Error(`Bestiary returned ${response.status}`);
       state.data = await response.json();
       renderHeader();
