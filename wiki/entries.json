@@ -366,38 +366,61 @@
         {
           "title": "Peoples of Ardessa",
           "paragraphs": [
-            "Vessara is a crossroads of Ardessa. Along its harbour, across its rooftops and beneath its garden arcades, people of many kinds share the same city. The portraits below show just one example of each people, leaving room for characters to look and live differently."
+            "Vessara is a crossroads of Ardessa. Along its harbour, across its rooftops and beneath its garden arcades, people of many kinds share the same city. The traits below are common recognisable features, not a checklist every character has to match."
           ],
           "bullets": [
-            "Humans live throughout Ardessa, from Vessara’s harbour streets to the inland river valleys.",
-            "Birdfolk have humanlike faces and avian features. These can include feathered crests, plumage or wings, and don’t look the same on everyone.",
-            "Dragonkin have humanlike features alongside draconic traits such as horns, patches of scales or a tail.",
-            "Shapeshifters can take another form. The silver fox in the illustration is one shapeshifter’s alternate form, not a trait shared by all shapeshifters."
+            "Humans — Human features and a wide range of appearances.",
+            "Birdfolk — Humanlike faces with feathered crests, patches of plumage or wings.",
+            "Dragonkin — Humanlike faces with draconic traits such as horns, patches of scales or a scaled tail.",
+            "Shapeshifters — No single set of visible traits. Their appearance depends on the form they’re in."
           ]
         },
         {
-          "title": "Shapeshifting remains open",
+          "title": "Shapeshifters",
           "paragraphs": [
-            "The rules of shapeshifting remain open for now, including what forms are possible and what triggers a change."
+            "Shapeshifters can change form at will. Some have only one alternate form, while others can take several. Some can also change gender at will. There’s no single physical feature that identifies a shapeshifter across all their forms. The silver fox shown in the Ardessan compendium is one individual’s alternate form, not a form all shapeshifters share.",
+            "Research into the history of shapeshifters is ongoing. Their origins and the reasons their abilities vary from person to person remain open questions."
           ]
         },
         {
           "title": "Ardessa and the Forest Court · Greenkin",
           "paragraphs": [
-            "Ardessa's published Greenkin include Briarfox with tall fox ears and sweeping tails; Fernhart with deer-like dappling and optional antlers; Bramblehare with long hare ears and powerful hind legs; Duskwing with wide eyes and feathered arms; Pinebough with golden throats and long marten tails; Roottusk with bristled crests and curved tusks; and Mosswhistle with wide-set eyes and webbed hands.",
-            "The Forest Court is home to Greenkin, including Bramblehares, alongside human neighbours and other residents. Some households have ties to both banks of the river."
+            "The Forest Court’s Greenkin are documented in a separate linked guide so readers can find both Ardessan references without mistaking the two lists for duplicates. Their traits are common recognisable features, not a checklist every character has to match."
+          ],
+          "bullets": [
+            "Briarfox — Tall fox ears and sweeping tails.",
+            "Fernhart — Deer ears, dappled markings and, for some, antlers.",
+            "Bramblehare — Long hare ears, strong legs and sometimes a short tail.",
+            "Duskwing — Wide eyes and owl-like feathers along the arms.",
+            "Pinebough — Rounded marten ears, golden throat markings and long tails.",
+            "Roottusk — Bristled crests and curved boar tusks.",
+            "Mosswhistle — Wide-set eyes and webbed hands."
           ]
         },
         {
           "title": "Irdain · Peoples of the Deep",
           "paragraphs": [
-            "Irdain's published peoples include Finfolk, merfolk with classic scaled tails; Inkkin, colour-shifting octopus folk; Mantlefolk with broad, ray-like fins; Rillfolk with eel-like bodies and luminous markings; and Veilfolk with translucent, jellyfish-like bells and trailing ribbons."
+            "These are common recognisable traits, not a checklist every character has to match."
+          ],
+          "bullets": [
+            "Finfolk — Scaled fish tails with distinct tail fins.",
+            "Inkkin — Octopus-like arms and colour-shifting features.",
+            "Mantlefolk — Broad, ray-like fins.",
+            "Rillfolk — Long, eel-like bodies with luminous markings.",
+            "Veilfolk — Translucent, jellyfish-like bells and trailing ribbons."
           ]
         },
         {
           "title": "Ternovya · Peoples of the Mountains",
           "paragraphs": [
-            "Ternovya's published peoples include Highpass Elves with pointed ears and pale, reflective eyes; Deepforge Dwarves with sturdy builds, braids, and metalwork jewellery; Snowveil with rounded snow-leopard ears and long spotted tails; Rimehorn with curved ibex horns and sure footing on ice; and Stoneborn with human features and mineral seams across the skin."
+            "These are common recognisable traits, not a checklist every character has to match."
+          ],
+          "bullets": [
+            "Highpass Elves — Pointed ears and pale, reflective eyes.",
+            "Deepforge Dwarves — Short, sturdy builds. Braids and metalwork jewellery are common styles, not physical requirements.",
+            "Snowveil — Rounded snow leopard ears and long, thick tails with dark rosettes.",
+            "Rimehorn — Curved, ridged ibex horns.",
+            "Stoneborn — Humanlike features with visible mineral seams across the skin."
           ]
         },
         {

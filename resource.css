@@ -31,6 +31,25 @@ a:focus-visible,button:focus-visible { outline:2px solid var(--archive-gold); ou
 .resource-hero h1 em { display:block; color:var(--archive-gold); font-family:"Cormorant Garamond",Georgia,serif; font-size:.56em; font-weight:400; letter-spacing:0; }
 .resource-hero-copy > p:last-child { max-width:670px; margin:28px 0 0; color:rgba(255,243,220,.72); font-family:"Cormorant Garamond",Georgia,serif; font-size:21px; font-style:italic; }
 
+.peoples-section { padding:78px max(24px,calc((100% - var(--archive-max))/2)) 84px; background:radial-gradient(circle at 0 0,rgba(169,151,218,.17),transparent 30rem),#0b0f29; border-bottom:1px solid var(--archive-line); }
+.peoples-heading { display:grid; grid-template-columns:minmax(0,1fr) minmax(260px,.55fr); gap:60px; align-items:end; margin-bottom:32px; }
+.peoples-heading h2 { margin:8px 0 0; font-family:"Cinzel",Georgia,serif; font-size:clamp(38px,5vw,66px); font-weight:400; line-height:1.03; }
+.peoples-heading > p { margin:0; color:var(--archive-mist); font-size:13px; line-height:1.8; }
+.peoples-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1px; margin:0; padding:1px; background:rgba(229,197,138,.3); }
+.peoples-grid > div { min-height:126px; padding:24px 26px; background:linear-gradient(145deg,rgba(37,43,88,.94),rgba(18,22,51,.98)); }
+.peoples-grid dt { color:var(--archive-gold); font-family:"Cormorant Garamond",Georgia,serif; font-size:27px; font-weight:600; line-height:1.08; }
+.peoples-grid dd { margin:9px 0 0; color:var(--archive-mist); font-size:12px; line-height:1.7; }
+.people-detail { margin-top:28px; padding:30px 32px; background:rgba(37,43,88,.58); border:1px solid var(--archive-line); border-left:4px solid var(--archive-gold); }
+.people-detail h3 { margin:6px 0 14px; font-family:"Cormorant Garamond",Georgia,serif; font-size:36px; font-weight:600; }
+.people-detail > p:not(.archive-eyebrow) { max-width:970px; margin:0 0 13px; color:var(--archive-mist); font-size:13px; line-height:1.85; }
+.people-detail > p:last-child { margin-bottom:0; }
+.people-linked-guide { display:flex; align-items:center; justify-content:space-between; gap:35px; margin-top:18px; padding:25px 28px; background:rgba(9,12,34,.78); border:1px solid rgba(229,197,138,.28); }
+.people-linked-guide .archive-eyebrow { margin-bottom:8px; }
+.people-linked-guide h3 { margin:0; font-family:"Cormorant Garamond",Georgia,serif; font-size:29px; font-weight:600; }
+.people-linked-guide p:not(.archive-eyebrow) { margin:5px 0 0; color:var(--archive-mist); font-size:11px; line-height:1.65; }
+.people-linked-guide > a { flex:none; padding:12px 15px; color:var(--archive-midnight); background:var(--archive-gold); font-size:8px; font-weight:900; letter-spacing:.1em; text-decoration:none; text-transform:uppercase; }
+.people-linked-guide > a span { margin-left:10px; }
+
 .resource-section { padding:88px max(24px,calc((100% - var(--archive-max))/2)) 104px; background:radial-gradient(circle at 100% 0,rgba(169,151,218,.13),transparent 33rem),var(--archive-midnight); }
 .resource-section-heading { display:grid; grid-template-columns:1fr minmax(260px,.55fr); gap:60px; align-items:end; margin-bottom:38px; }
 .resource-section-heading h2 { margin:8px 0 0; font-family:"Cinzel",Georgia,serif; font-size:clamp(42px,5.5vw,74px); font-weight:400; line-height:1; }
@@ -95,6 +114,12 @@ a:focus-visible,button:focus-visible { outline:2px solid var(--archive-gold); ou
 @media (max-width:700px) {
   .resource-hero { min-height:520px; padding:128px 20px 65px; }
   .resource-hero h1 { font-size:58px; }
+  .peoples-section { padding:58px 18px 64px; }
+  .peoples-heading { grid-template-columns:1fr; gap:14px; }
+  .peoples-grid { grid-template-columns:1fr; }
+  .peoples-grid > div { min-height:0; padding:21px; }
+  .people-detail { padding:24px 22px; }
+  .people-linked-guide { align-items:flex-start; flex-direction:column; }
   .resource-section { padding:70px 18px 80px; }
   .resource-section-heading { grid-template-columns:1fr; gap:16px; }
   .realm-category-grid { grid-template-columns:1fr; }

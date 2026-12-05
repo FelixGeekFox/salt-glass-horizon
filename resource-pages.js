@@ -30,7 +30,7 @@ const realmPages = {
 const categoryPages = {
   places: { label: "Places", singular: "place reference", manifestCategory: "locations" },
   clothing: { label: "Clothing and Style", singular: "style guide" },
-  races: { label: "Races", singular: "peoples guide" },
+  races: { label: "Peoples", singular: "peoples guide" },
 };
 
 const realmId = document.body.dataset.realm;
@@ -89,7 +89,7 @@ function createCard(asset) {
   preview.setAttribute("aria-label", `Open full-resolution ${asset.title}`);
   const image = document.createElement("img");
   image.src = asset.preview;
-  image.alt = asset.title;
+  image.alt = asset.alt || asset.title;
   image.loading = "lazy";
   image.width = asset.width;
   image.height = asset.height;
@@ -134,7 +134,7 @@ async function loadResources() {
         .filter(asset => asset.category === `${realm.manifestName || realm.name} locations`)
         .map(normalizePlace);
     } else {
-      const response = await fetch("assets/realm-guides.json?v=4");
+      const response = await fetch("assets/realm-guides.json?v=5");
       if (!response.ok) throw new Error(`Guide manifest returned ${response.status}`);
       assets = (await response.json())
         .filter(asset => asset.realm === realmId && asset.category === categoryId)

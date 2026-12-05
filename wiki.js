@@ -413,7 +413,7 @@ function resetWiki() {
 async function loadWiki() {
   try {
     const [archiveResponse, additionsResponse] = await Promise.all([
-      fetch("wiki/entries.json?v=18"),
+      fetch("wiki/entries.json?v=19"),
       fetch("wiki/maps-flora.json?v=2"),
     ]);
     if (!archiveResponse.ok) throw new Error(`Archive returned ${archiveResponse.status}`);
