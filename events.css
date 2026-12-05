@@ -74,12 +74,31 @@
 .official-event-art-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
 .official-event-art-grid article { overflow:hidden; background:rgba(255,241,201,.07); border:1px solid rgba(255,241,201,.14); }
 .official-event-art-image { display:grid; aspect-ratio:4/5; place-items:center; overflow:hidden; background:#061f3d; }
+.official-event-art-image.is-landscape { aspect-ratio:3/2; }
 .official-event-art-image img { display:block; width:100%; height:100%; object-fit:contain; transition:transform .4s ease,opacity .4s ease; }
 .official-event-art-image:hover img { opacity:.9; transform:scale(1.012); }
 .official-event-art-grid article > div { padding:18px; }
 .official-event-art-grid h4 { margin:0 0 6px; color:var(--event-cream); font-family:var(--serif); font-size:22px; font-weight:500; line-height:1.1; }
 .official-event-art-grid p { margin:0 0 13px; color:rgba(255,241,201,.58); font-size:10px; letter-spacing:.08em; text-transform:uppercase; }
 .official-event-art-grid article > div a { color:var(--event-gold); font-size:8px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+.saltstar-daily-prompts { margin:0 0 55px; padding:34px; background:rgba(255,255,255,.38); border:1px solid rgba(3,47,35,.2); }
+.saltstar-daily-prompts-heading { display:flex; align-items:end; justify-content:space-between; gap:35px; margin-bottom:27px; padding-bottom:22px; border-bottom:1px solid rgba(3,47,35,.18); }
+.saltstar-daily-prompts-heading h3 { margin:9px 0 0; color:var(--event-green); font-family:var(--serif); font-size:38px; font-weight:500; line-height:1.05; }
+.saltstar-invitation-copy { max-width:520px; color:#59665f; font-size:12px; line-height:1.7; }
+.saltstar-invitation-copy p { margin:0 0 9px; }
+.saltstar-invitation-copy p:last-child { margin-bottom:0; }
+.saltstar-invitation-copy a { color:#76591e; font-weight:800; }
+.saltstar-daily-prompt-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1px; margin:0; padding:1px; background:rgba(3,47,35,.16); list-style:none; }
+.saltstar-daily-prompt-grid li { display:grid; align-content:start; min-height:150px; padding:20px; background:#fbf2d8; }
+.saltstar-daily-prompt-grid time { margin-bottom:6px; color:#997221; font-size:8px; font-weight:900; letter-spacing:.13em; text-transform:uppercase; }
+.saltstar-daily-prompt-grid strong { color:var(--event-green-dark); font-family:var(--serif); font-size:21px; font-weight:600; line-height:1.15; }
+.saltstar-daily-prompt-grid p { margin:8px 0 0; color:#637069; font-size:11px; line-height:1.55; }
+.saltstar-prompt-footer { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:9px 35px; align-items:center; margin-top:25px; padding-top:24px; color:#59665f; border-top:1px solid rgba(3,47,35,.18); font-size:12px; line-height:1.7; }
+.saltstar-prompt-footer p { margin:0; }
+.saltstar-prompt-footer ul { grid-column:2; grid-row:1/3; display:grid; gap:5px; margin:0; padding:0; list-style:none; color:var(--event-green); font-weight:700; }
+.saltstar-prompt-footer a { color:#76591e; }
+.saltstar-prompt-footer strong { grid-column:1/-1; margin-top:12px; color:var(--event-green); font-family:var(--serif); font-size:24px; font-weight:600; }
+.saltstar-prompt-footer em { grid-column:1/-1; color:#997221; font-family:var(--serif); font-size:21px; }
 .saltstar-traditions { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); margin-bottom:55px; border-top:1px solid rgba(3,47,35,.2); border-left:1px solid rgba(3,47,35,.2); }
 .saltstar-traditions article { min-height:230px; padding:25px 23px; border-right:1px solid rgba(3,47,35,.2); border-bottom:1px solid rgba(3,47,35,.2); }
 .saltstar-traditions span { color:#997221; font-family:var(--serif); font-size:21px; }
@@ -135,6 +154,10 @@
   .saltstar-guide { padding:80px 20px 90px; }
   .saltstar-guide-heading,.saltstar-guide-copy { grid-template-columns:1fr; gap:30px; }
   .official-event-art-heading { align-items:start; flex-direction:column; }
+  .saltstar-daily-prompts-heading { align-items:start; flex-direction:column; }
+  .saltstar-daily-prompt-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .saltstar-prompt-footer { grid-template-columns:1fr; }
+  .saltstar-prompt-footer ul,.saltstar-prompt-footer strong,.saltstar-prompt-footer em { grid-column:1; grid-row:auto; }
   .saltstar-gallery { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .next-event { grid-template-columns:1fr; padding:80px 20px 90px; }
   .glassmask-art { min-height:480px; }
@@ -152,6 +175,8 @@
   .official-event-art-grid { grid-template-columns:1fr; }
   .official-event-art-image { aspect-ratio:auto; }
   .official-event-art-image img { height:auto; max-height:900px; }
+  .saltstar-daily-prompts { padding:24px 18px; }
+  .saltstar-daily-prompt-grid { grid-template-columns:1fr; }
   .saltstar-traditions,.saltstar-gallery { grid-template-columns:1fr; }
   .saltstar-traditions article { min-height:0; }
   .saltstar-gallery a { min-height:240px; }

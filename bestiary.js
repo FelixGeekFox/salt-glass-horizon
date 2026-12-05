@@ -136,14 +136,19 @@
 
   function renderProfile(creature) {
     const fragment = document.createDocumentFragment();
-    const breadcrumbs = el("div", "bestiary-breadcrumbs");
+    const breadcrumbs = el("nav", "bestiary-breadcrumbs");
+    breadcrumbs.setAttribute("aria-label", "Breadcrumb");
+    const wikiLink = el("a", "", "Wiki");
+    wikiLink.href = "wiki.html";
+    const fieldGuidesLink = el("a", "", "Field Guides");
+    fieldGuidesLink.href = "wiki.html#field-guides";
     const allLink = el("a", "", "Bestiary");
     allLink.href = "bestiary.html";
     const realmCrumb = creature.realm === "urban"
       ? el("span", "", realmNames[creature.realm])
       : el("a", "", realmNames[creature.realm]);
     if (creature.realm !== "urban") realmCrumb.href = `${creature.realm}-bestiary.html`;
-    breadcrumbs.append(allLink, el("span", "", "/"), realmCrumb, el("span", "", "/"), el("span", "", creature.name));
+    breadcrumbs.append(wikiLink, el("span", "", "›"), fieldGuidesLink, el("span", "", "›"), allLink, el("span", "", "›"), realmCrumb, el("span", "", "›"), el("span", "", creature.name));
 
     const layout = el("div", "creature-profile-layout");
     const figure = el("figure", "creature-profile-image");

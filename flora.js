@@ -149,12 +149,17 @@
 
   function renderProfile(species) {
     const fragment = document.createDocumentFragment();
-    const breadcrumbs = el("div", "bestiary-breadcrumbs");
-    const allLink = el("a", "", "Flora Archive");
+    const breadcrumbs = el("nav", "bestiary-breadcrumbs");
+    breadcrumbs.setAttribute("aria-label", "Breadcrumb");
+    const wikiLink = el("a", "", "Wiki");
+    wikiLink.href = "wiki.html";
+    const fieldGuidesLink = el("a", "", "Field Guides");
+    fieldGuidesLink.href = "wiki.html#field-guides";
+    const allLink = el("a", "", "Flora");
     allLink.href = "flora.html";
     const realmLink = el("a", "", realmNames[species.realm]);
     realmLink.href = `lore.html#${species.realmEntryId}`;
-    breadcrumbs.append(allLink, el("span", "", "/"), realmLink, el("span", "", "/"), el("span", "", species.name));
+    breadcrumbs.append(wikiLink, el("span", "", "›"), fieldGuidesLink, el("span", "", "›"), allLink, el("span", "", "›"), realmLink, el("span", "", "›"), el("span", "", species.name));
 
     const layout = el("div", "creature-profile-layout");
     const figure = el("figure", "creature-profile-image");

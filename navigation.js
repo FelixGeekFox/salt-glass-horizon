@@ -1,12 +1,91 @@
 const globalMenuToggle = document.querySelector("[data-global-menu-toggle]");
-const globalMenu = document.querySelector("[data-global-menu]");
+const globalMenu = document.querySelector("[data-global-menu], .global-menu");
 
-if (globalMenu && !globalMenu.querySelector('a[href="comics.html"]')) {
-  const comicsLink = document.createElement("a");
-  comicsLink.href = "comics.html";
-  comicsLink.textContent = "Comics";
-  const templatesLink = globalMenu.querySelector('a[href="templates.html"]');
-  globalMenu.insertBefore(comicsLink, templatesLink);
+const communityLinks = [
+  { href: "events.html", label: "Events" },
+  { href: "roleplay-assets.html", label: "Roleplay Assets" },
+  { href: "templates.html", label: "Templates" },
+  { href: "reference.html", label: "Reference Gallery" },
+  { href: "https://www.reddit.com/r/SaltGlassHorizon/", label: "Join on Reddit ↗", external: true },
+];
+
+const wikiRoutes = new Set([
+  "wiki.html", "lore.html", "bestiary.html", "flora.html",
+  "ardessa-bestiary.html", "ternovya-bestiary.html", "irdain-bestiary.html", "forest-court-bestiary.html",
+]);
+const comicRoutes = new Set(["comics.html", "comic.html"]);
+const currentFile = location.pathname.split("/").pop() || "index.html";
+
+function navLink(href, label, active = false) {
+  const link = document.createElement("a");
+  link.href = href;
+  link.textContent = label;
+  if (active) link.setAttribute("aria-current", "page");
+  return link;
+}
+
+let communityToggle = null;
+let communityMenu = null;
+
+function setCommunityMenu(open, { focusFirst = false } = {}) {
+  if (!communityToggle || !communityMenu) return;
+  communityToggle.setAttribute("aria-expanded", String(open));
+  communityMenu.classList.toggle("is-open", open);
+  if (open && focusFirst) communityMenu.querySelector("a")?.focus();
+}
+
+if (globalMenu) {
+  globalMenu.dataset.globalMenu = "";
+  globalMenu.setAttribute("aria-label", "Primary navigation");
+
+  const wiki = navLink("wiki.html", "Wiki", wikiRoutes.has(currentFile));
+  const comics = navLink("comics.html", "Comics", comicRoutes.has(currentFile));
+  const community = document.createElement("div");
+  community.className = "global-community";
+  communityToggle = document.createElement("button");
+  communityToggle.type = "button";
+  communityToggle.className = "global-community-toggle";
+  communityToggle.setAttribute("aria-expanded", "false");
+  communityToggle.setAttribute("aria-haspopup", "true");
+  communityToggle.setAttribute("aria-controls", "community-menu");
+  communityToggle.append(document.createTextNode("Community"), Object.assign(document.createElement("span"), { textContent: "⌄" }));
+  communityMenu = document.createElement("div");
+  communityMenu.id = "community-menu";
+  communityMenu.className = "global-community-menu";
+  communityMenu.setAttribute("aria-label", "Community links");
+
+  const localCommunityRoutes = new Set(communityLinks.filter(item => !item.external).map(item => item.href));
+  const realmCommunityRoutes = ["ardessa", "ternovya", "irdain", "forest-court"].flatMap(realm => [
+    `${realm}.html`,
+    `${realm}-places.html`,
+    `${realm}-clothing-style.html`,
+    `${realm}-races.html`,
+  ]);
+  const communityIsActive = localCommunityRoutes.has(currentFile) || realmCommunityRoutes.includes(currentFile);
+  community.classList.toggle("is-active", communityIsActive);
+  if (communityIsActive) communityToggle.setAttribute("aria-current", "page");
+
+  communityLinks.forEach(item => {
+    const link = navLink(item.href, item.label, item.href === currentFile);
+    if (item.external) {
+      link.target = "_blank";
+      link.rel = "noreferrer";
+      link.className = "global-menu-cta";
+    }
+    communityMenu.append(link);
+  });
+  community.append(communityToggle, communityMenu);
+  globalMenu.replaceChildren(wiki, comics, community);
+
+  communityToggle.addEventListener("click", () => {
+    setCommunityMenu(communityToggle.getAttribute("aria-expanded") !== "true");
+  });
+  communityToggle.addEventListener("keydown", event => {
+    if (event.key === "ArrowDown") {
+      event.preventDefault();
+      setCommunityMenu(true, { focusFirst: true });
+    }
+  });
 }
 
 if (!document.querySelector(".site-credit")) {
@@ -21,6 +100,7 @@ function setGlobalMenu(open) {
   globalMenuToggle.setAttribute("aria-expanded", String(open));
   globalMenu.classList.toggle("is-open", open);
   document.body.classList.toggle("menu-open", open);
+  if (!open) setCommunityMenu(false);
 }
 
 if (globalMenuToggle && globalMenu) {
@@ -31,10 +111,18 @@ if (globalMenuToggle && globalMenu) {
     if (event.target.closest("a")) setGlobalMenu(false);
   });
   document.addEventListener("click", event => {
+    if (!event.target.closest(".global-community")) setCommunityMenu(false);
     if (globalMenuToggle.getAttribute("aria-expanded") === "true" && !event.target.closest(".global-header")) setGlobalMenu(false);
   });
   document.addEventListener("keydown", event => {
-    if (event.key === "Escape") setGlobalMenu(false);
+    if (event.key !== "Escape") return;
+    if (communityToggle?.getAttribute("aria-expanded") === "true") {
+      setCommunityMenu(false);
+      communityToggle.focus();
+      return;
+    }
+    setGlobalMenu(false);
+    if (globalMenuToggle.getAttribute("aria-expanded") === "false" && window.innerWidth <= 900) globalMenuToggle.focus();
   });
   window.addEventListener("resize", () => {
     if (window.innerWidth > 900) setGlobalMenu(false);

@@ -23,6 +23,13 @@ const statusClass = {
   "Open Canon": "open",
 };
 
+const realmNames = {
+  ardessa: "Ardessa",
+  ternovya: "Ternovya",
+  irdain: "Irdain",
+  "forest-court": "The Forest Court",
+};
+
 function el(tag, className, text) {
   const node = document.createElement(tag);
   if (className) node.className = className;
@@ -60,6 +67,46 @@ function setCategory(category) {
   renderList();
 }
 
+function focusReader() {
+  wikiEls.reader.focus({ preventScroll: true });
+  const top = wikiEls.reader.getBoundingClientRect().top + window.scrollY - 22;
+  window.scrollTo({ top, behavior: "smooth" });
+}
+
+function breadcrumbLink(label, href, entryId = "") {
+  const link = el("a", "", label);
+  link.href = href;
+  if (entryId) link.dataset.wikiEntry = entryId;
+  return link;
+}
+
+function entryBreadcrumb(entry) {
+  const breadcrumb = el("nav", "reader-breadcrumb");
+  breadcrumb.setAttribute("aria-label", "Breadcrumb");
+  const parts = [breadcrumbLink("Wiki", "wiki.html")];
+  const realmId = entry.id in realmNames
+    ? entry.id
+    : entry.related?.find(id => id in realmNames);
+
+  if (entry.category === "Characters") {
+    parts.push(breadcrumbLink("Characters", "#characters", "characters"));
+  } else if (entry.id === "maps-geography" || entry.category === "Places") {
+    parts.push(breadcrumbLink("Realms & Places", "wiki.html#realms-places"));
+    if (realmId && entry.id !== realmId) parts.push(breadcrumbLink(realmNames[realmId], `#${realmId}`, realmId));
+  } else if (entry.id === "peoples" || entry.id === "bestiary" || entry.id.startsWith("flora-")) {
+    parts.push(breadcrumbLink("Field Guides", "wiki.html#field-guides"));
+    if (entry.id.startsWith("flora-")) parts.push(breadcrumbLink("Flora", "flora.html"));
+  } else {
+    parts.push(breadcrumbLink("World Lore", "wiki.html#world-lore"));
+  }
+  parts.push(el("span", "", entry.title));
+  parts.forEach((part, index) => {
+    if (index) breadcrumb.append(el("span", "reader-breadcrumb-separator", "›"));
+    breadcrumb.append(part);
+  });
+  return breadcrumb;
+}
+
 function renderCategories() {
   const categories = ["All", ...new Set(wikiState.entries.map(entry => entry.category))];
   wikiEls.categories.replaceChildren(...categories.map(category => {
@@ -79,6 +126,14 @@ function navigateTo(id, { push = true, focus = true } = {}) {
     location.href = "flora.html";
     return;
   }
+  if (id === "characters") {
+    wikiState.currentId = id;
+    if (push) history.pushState({ id }, "", "#characters");
+    renderList();
+    renderCharacterHome();
+    if (focus) focusReader();
+    return;
+  }
   const entry = wikiState.entries.find(item => item.id === id);
   if (!entry) return;
   wikiState.currentId = id;
@@ -86,9 +141,7 @@ function navigateTo(id, { push = true, focus = true } = {}) {
   renderList();
   renderEntry(entry);
   if (focus) {
-    wikiEls.reader.focus({ preventScroll: true });
-    const top = wikiEls.reader.getBoundingClientRect().top + window.scrollY - 22;
-    window.scrollTo({ top, behavior: "smooth" });
+    focusReader();
   }
 }
 
@@ -114,15 +167,21 @@ function buildCharacterDirectory(currentId) {
   const grid = el("nav", "character-directory-grid");
   grid.setAttribute("aria-label", "Choose a character");
 
-  wikiState.entries.filter(item => item.category === "Characters" && item.image).forEach(item => {
+  wikiState.entries.filter(item => item.category === "Characters").forEach(item => {
     const link = el("a", "character-directory-card");
     link.href = `#${item.id}`;
+    link.dataset.wikiEntry = item.id;
     if (item.id === currentId) link.setAttribute("aria-current", "page");
-    const image = document.createElement("img");
-    image.src = item.image.replace("/headshots/", "/headshots/thumbs/");
-    image.alt = "";
-    image.loading = "lazy";
-    link.append(image, el("span", "", item.title));
+    if (item.image) {
+      const image = document.createElement("img");
+      image.src = item.image.replace("/headshots/", "/headshots/thumbs/");
+      image.alt = "";
+      image.loading = "lazy";
+      link.append(image);
+    } else {
+      link.append(el("span", "character-directory-placeholder", "◇"));
+    }
+    link.append(el("span", "", item.title));
     grid.append(link);
   });
 
@@ -130,11 +189,96 @@ function buildCharacterDirectory(currentId) {
   return section;
 }
 
+function renderCharacterHome() {
+  const characters = wikiState.entries.filter(item => item.category === "Characters");
+  const fragment = document.createDocumentFragment();
+  const breadcrumb = el("nav", "reader-breadcrumb");
+  breadcrumb.setAttribute("aria-label", "Breadcrumb");
+  breadcrumb.append(breadcrumbLink("Wiki", "wiki.html"), el("span", "reader-breadcrumb-separator", "›"), el("span", "", "Characters"));
+  fragment.append(breadcrumb);
+
+  const header = el("header", "reader-header character-home-header");
+  const heading = el("div");
+  heading.append(
+    el("p", "reader-kicker", "Published cast directory"),
+    el("h1", "", "Characters"),
+    el("p", "reader-summary", "Browse every published character by name or narrow the directory by their primary realm connection.")
+  );
+  header.append(heading);
+  fragment.append(header);
+
+  const controls = el("div", "character-home-controls");
+  const searchLabel = el("label", "character-home-search");
+  searchLabel.append(el("span", "sr-only", "Search characters by name"));
+  const search = document.createElement("input");
+  search.type = "search";
+  search.placeholder = "Search characters by name…";
+  search.autocomplete = "off";
+  searchLabel.append(search);
+  const filters = el("div", "character-home-filters");
+  filters.setAttribute("aria-label", "Filter characters by realm");
+  const grid = el("div", "character-home-grid");
+  let activeRealm = "";
+
+  function characterRealm(character) {
+    return character.related?.find(id => id in realmNames) || "";
+  }
+  function renderCards() {
+    const query = search.value.trim().toLocaleLowerCase();
+    const visible = characters.filter(character => (!activeRealm || characterRealm(character) === activeRealm)
+      && (!query || character.title.toLocaleLowerCase().includes(query)));
+    if (!visible.length) {
+      grid.replaceChildren(el("p", "character-home-empty", "No published characters match that name and realm."));
+      return;
+    }
+    grid.replaceChildren(...visible.map(character => {
+      const link = el("a", "character-home-card");
+      link.href = `#${character.id}`;
+      link.dataset.wikiEntry = character.id;
+      let image;
+      if (character.image) {
+        image = document.createElement("img");
+        image.src = character.image.replace("/headshots/", "/headshots/thumbs/");
+        image.alt = "";
+        image.loading = "lazy";
+      } else {
+        image = el("span", "character-home-placeholder", "◇");
+        image.setAttribute("aria-hidden", "true");
+      }
+      const copy = el("span", "");
+      copy.append(el("strong", "", character.title), el("small", "", realmNames[characterRealm(character)] || "Across the setting"));
+      link.append(image, copy);
+      return link;
+    }));
+  }
+  const availableRealms = [...new Set(characters.map(characterRealm).filter(Boolean))];
+  [{ id: "", label: "All characters" }, ...availableRealms.map(id => ({ id, label: realmNames[id] }))].forEach((option, index) => {
+    const button = el("button", "character-home-filter", option.label);
+    button.type = "button";
+    button.setAttribute("aria-pressed", String(index === 0));
+    button.classList.toggle("is-active", index === 0);
+    button.addEventListener("click", () => {
+      filters.querySelectorAll("button").forEach(item => {
+        const active = item === button;
+        item.classList.toggle("is-active", active);
+        item.setAttribute("aria-pressed", String(active));
+      });
+      activeRealm = option.id;
+      renderCards();
+    });
+    filters.append(button);
+  });
+  search.addEventListener("input", renderCards);
+  renderCards();
+  controls.append(searchLabel, filters);
+  fragment.append(controls, grid);
+  wikiEls.reader.replaceChildren(fragment);
+  document.title = "Characters | Salt Glass Horizon Wiki";
+}
+
 function renderEntry(entry) {
   const fragment = document.createDocumentFragment();
-  const breadcrumb = el("div", "reader-breadcrumb");
-  breadcrumb.append(el("span", "", "Wiki"), el("span", "", "/"), el("span", "", entry.category));
-  fragment.append(breadcrumb);
+  fragment.append(entryBreadcrumb(entry));
 
   const header = el("header", "reader-header");
   const heading = el("div");
@@ -269,7 +413,7 @@ function resetWiki() {
 async function loadWiki() {
   try {
     const [archiveResponse, additionsResponse] = await Promise.all([
-      fetch("wiki/entries.json?v=17"),
+      fetch("wiki/entries.json?v=18"),
       fetch("wiki/maps-flora.json?v=2"),
     ]);
     if (!archiveResponse.ok) throw new Error(`Archive returned ${archiveResponse.status}`);
@@ -285,10 +429,17 @@ async function loadWiki() {
     }
     renderCategories();
     const requested = decodeURIComponent(location.hash.slice(1));
-    const initial = entries.some(entry => entry.id === requested) ? requested : "world-overview";
+    const initial = requested === "characters" || entries.some(entry => entry.id === requested) ? requested : "world-overview";
     wikiState.currentId = initial;
     renderList();
-    renderEntry(entries.find(entry => entry.id === initial));
+    if (initial === "characters") renderCharacterHome();
+    else renderEntry(entries.find(entry => entry.id === initial));
+    if (new URLSearchParams(location.search).get("focus") === "search") {
+      requestAnimationFrame(() => {
+        wikiEls.search.scrollIntoView({ behavior: "smooth", block: "center" });
+        wikiEls.search.focus({ preventScroll: true });
+      });
+    }
   } catch (error) {
     console.error(error);
     const box = el("div", "reader-loading");

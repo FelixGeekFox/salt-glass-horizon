@@ -1,10 +1,44 @@
 {
-  "version": 1,
+  "version": 2,
   "description": "Source tracking for approved event artwork published in the Events archive.",
   "items": [
     {
+      "id": "21-days-of-saltstar",
+      "title": "21 Days of Saltstar",
+      "original": "assets/events/saltstar/official-artwork/21-days-of-saltstar.png",
+      "thumbnail": "assets/events/saltstar/official-artwork/21-days-of-saltstar.webp",
+      "width": 1122,
+      "height": 1402,
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1sjK6H6i1UTkgZzmJQ_Ri0o9PrtMxQqDO",
+        "fileId": "1XV9pzBtlRWWsp5K_M3DaAbGiq_OVO1vJ",
+        "sourceName": "prompts.png",
+        "modifiedTime": "2026-12-05T21:11:39.368Z",
+        "md5Checksum": "4e2b747531e222e97cf295a4fdd9a7cb",
+        "sha256": "de2e51a376eb61faf069f023a910ee757c34f006b214f7b66621dd088a2bb9a1"
+      }
+    },
+    {
+      "id": "saltstar-market-reference-sheet",
+      "title": "Saltstar Market Reference Sheet",
+      "original": "assets/events/saltstar/official-artwork/saltstar-market-reference-sheet.png",
+      "thumbnail": "assets/events/saltstar/official-artwork/saltstar-market-reference-sheet.webp",
+      "width": 1536,
+      "height": 1024,
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1sjK6H6i1UTkgZzmJQ_Ri0o9PrtMxQqDO",
+        "fileId": "1JuYbJ1WWjOP_B8-VrY2FoXcr6abxUM9s",
+        "sourceName": "file_00000000ec2481fa85f9670b2709a471.png",
+        "modifiedTime": "2026-12-05T20:43:12.974Z",
+        "md5Checksum": "94246cbad0a45bed8135f6cbef7d3639",
+        "sha256": "f5892568f742f3a78ec13c70731ba024cc05febf8697981a3d0552046d1bad9e"
+      }
+    },
+    {
       "id": "20-days-of-saltstar",
-      "title": "20 Days of Saltstar",
+      "title": "20 Days of Saltstar · earlier draft",
       "original": "assets/events/saltstar/official-artwork/20-days-of-saltstar.png",
       "thumbnail": "assets/events/saltstar/official-artwork/20-days-of-saltstar.webp",
       "width": 1122,

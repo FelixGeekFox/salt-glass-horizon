@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-06",
   "entries": [
     {
       "id": "world-overview",
@@ -471,7 +471,7 @@
         "title": "The Kingdom of Ardessa Atlas.png",
         "md5": "61bc5e593aeb094d547f509a8fc50b2d"
       },
-      "related": ["vessara", "forest-court", "clover", "maksym", "bestiary", "reference-gallery"]
+      "related": ["vessara", "forest-court", "maps-geography", "peoples", "flora-ardessa", "clover", "maksym", "bestiary", "reference-gallery"]
     },
     {
       "id": "vessara",
@@ -526,7 +526,7 @@
           ]
         }
       ],
-      "related": ["ardessa", "forest-court", "peoples", "reference-gallery"]
+      "related": ["ardessa", "forest-court", "maps-geography", "peoples", "reference-gallery"]
     },
     {
       "id": "forest-court",
@@ -594,7 +594,7 @@
           ]
         }
       ],
-      "related": ["ardessa", "vessara", "peoples", "maksym", "bestiary", "reference-gallery"]
+      "related": ["ardessa", "vessara", "maps-geography", "peoples", "flora-forest-court", "maksym", "bestiary", "reference-gallery"]
     },
     {
       "id": "irdain",
@@ -650,7 +650,7 @@
           ]
         }
       ],
-      "related": ["salt-glass", "peoples", "world-overview", "bestiary", "reference-gallery"]
+      "related": ["salt-glass", "peoples", "maps-geography", "flora-irdain", "world-overview", "bestiary", "reference-gallery"]
     },
     {
       "id": "ternovya",
@@ -750,6 +750,8 @@
       "related": [
         "briar",
         "peoples",
+        "maps-geography",
+        "flora-ternovya",
         "bestiary",
         "reference-gallery",
         "shared-canon"
@@ -1089,7 +1091,7 @@
         "title": "Meet Envee",
         "url": "https://www.reddit.com/r/SaltGlassHorizon/comments/1yarudf/meet_envee/"
       },
-      "related": ["ardessa", "maksym"]
+      "related": ["forest-court", "ardessa", "maksym"]
     },
     {
       "id": "maksym",
@@ -1383,6 +1385,10 @@
           "url": "https://www.reddit.com/r/SaltGlassHorizon/comments/1yabee1/vessara_is_getting_ready_for_saltstar/"
         }
       ],
+      "externalLink": {
+        "label": "View Community Events dates and participation →",
+        "href": "events.html"
+      },
       "related": ["market-small-wonders", "glassmask-ball", "ardessa", "vessara", "ternovya", "irdain", "salt-glass"]
     },
     {
