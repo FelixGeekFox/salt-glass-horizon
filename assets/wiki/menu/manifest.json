@@ -1,0 +1,180 @@
+{
+  "updated": "2026-12-06",
+  "sourceFolder": "https://drive.google.com/drive/folders/1_g4TtVESYUgxJ_Cm9CH9Vhn9GxPpDA-t",
+  "files": [
+    {
+      "id": "characters",
+      "label": "Characters",
+      "source": {
+        "provider": "google-drive",
+        "folderId": "1_g4TtVESYUgxJ_Cm9CH9Vhn9GxPpDA-t",
+        "fileId": "1_W_zeEVUC42x37vhLC33ktth7lntEETy",
+        "sourceName": "sgh_wiki_characters.png",
+        "modifiedTime": "2026-12-06T00:32:16.519Z",
+        "sha256": "7b98187b6749d23df9bcb6a2d1c26651903259091dfcab35ea53f6b9e16c1f4c"
+      },
+      "png": "assets/wiki/menu/characters.png",
+      "webp": "assets/wiki/menu/characters.webp",
+      "width": 360,
+      "height": 132
+    },
+    {
+      "id": "realms",
+      "label": "Realms",
+      "source": {
+        "provider": "google-drive",
+        "folderId": "1_g4TtVESYUgxJ_Cm9CH9Vhn9GxPpDA-t",
+        "fileId": "15ti64ggVaa5Q_FWYhzxaUB6HpWOUURdc",
+        "sourceName": "sgh_wiki_realms.png",
+        "modifiedTime": "2026-12-06T00:32:23.220Z",
+        "sha256": "bf22b4df03a580d558373e56dbb48893ce4705c0fc161802ed06f58af7567408"
+      },
+      "png": "assets/wiki/menu/realms.png",
+      "webp": "assets/wiki/menu/realms.webp",
+      "width": 360,
+      "height": 132
+    },
+    {
+      "id": "peoples",
+      "label": "Peoples",
+      "source": {
+        "provider": "google-drive",
+        "folderId": "1_g4TtVESYUgxJ_Cm9CH9Vhn9GxPpDA-t",
+        "fileId": "1tVO7XhPFIsrRqXqhD8W3GUdalQcfoSfU",
+        "sourceName": "sgh_wiki_peoples.png",
+        "modifiedTime": "2026-12-06T00:32:29.261Z",
+        "sha256": "fca7d127562b3350e287d2a1433491f21845366793862eee5f6b0831bb98b03d"
+      },
+      "png": "assets/wiki/menu/peoples.png",
+      "webp": "assets/wiki/menu/peoples.webp",
+      "width": 360,
+      "height": 132
+    },
+    {
+      "id": "bestiary",
+      "label": "Bestiary",
+      "source": {
+        "provider": "google-drive",
+        "folderId": "1_g4TtVESYUgxJ_Cm9CH9Vhn9GxPpDA-t",
+        "fileId": "1SBYhkpC0KUmqfb3yro885ag5M07V8lOO",
+        "sourceName": "sgh_wiki_bestiary.png",
+        "modifiedTime": "2026-12-06T00:32:33.798Z",
+        "sha256": "6b7a4b5532324d52ee6eb1ea0a11ce9e7ee11e1f5fb4d53dbea8eaa43c8944ca"
+      },
+      "png": "assets/wiki/menu/bestiary.png",
+      "webp": "assets/wiki/menu/bestiary.webp",
+      "width": 360,
+      "height": 132
+    },
+    {
+      "id": "flora",
+      "label": "Flora",
+      "source": {
+        "provider": "google-drive",
+        "folderId": "1_g4TtVESYUgxJ_Cm9CH9Vhn9GxPpDA-t",
+        "fileId": "1mWOAZgYPzSI1Qap-vTu6al3fsBz8zvDn",
+        "sourceName": "sgh_wiki_flora.png",
+        "modifiedTime": "2026-12-06T00:32:38.609Z",
+        "sha256": "22df507423da5065b522b4e129d67906d022697a5b723992ba4a06cf082420fa"
+      },
+      "png": "assets/wiki/menu/flora.png",
+      "webp": "assets/wiki/menu/flora.webp",
+      "width": 360,
+      "height": 132
+    },
+    {
+      "id": "events",
+      "label": "Events",
+      "source": {
+        "provider": "google-drive",
+        "folderId": "1_g4TtVESYUgxJ_Cm9CH9Vhn9GxPpDA-t",
+        "fileId": "1VPqMydYXsUKs5GvOEKfF8nhKCClSD0XF",
+        "sourceName": "sgh_wiki_events.png",
+        "modifiedTime": "2026-12-06T00:32:45.999Z",
+        "sha256": "466e75dca86b4baf929645ef65eab3e2ea1d103119083ede43dfbfa9214e2572"
+      },
+      "png": "assets/wiki/menu/events.png",
+      "webp": "assets/wiki/menu/events.webp",
+      "width": 360,
+      "height": 132
+    },
+    {
+      "id": "history",
+      "label": "History",
+      "source": {
+        "provider": "google-drive",
+        "folderId": "1_g4TtVESYUgxJ_Cm9CH9Vhn9GxPpDA-t",
+        "fileId": "17NDcWQeX9c5hG9NwNNVXM1vXaf94vkd5",
+        "sourceName": "sgh_wiki_history.png",
+        "modifiedTime": "2026-12-06T00:32:51.126Z",
+        "sha256": "5f478ffacdc336133eb9daf991e2591eda0a380f63100ca2c541240263e0d34a"
+      },
+      "png": "assets/wiki/menu/history.png",
+      "webp": "assets/wiki/menu/history.webp",
+      "width": 360,
+      "height": 132
+    },
+    {
+      "id": "lore",
+      "label": "Lore",
+      "source": {
+        "provider": "google-drive",
+        "folderId": "1_g4TtVESYUgxJ_Cm9CH9Vhn9GxPpDA-t",
+        "fileId": "1QbZiTWIgGvNiu6q006CfMpLYNNo7JoaI",
+        "sourceName": "sgh_wiki_lore.png",
+        "modifiedTime": "2026-12-06T00:32:56.982Z",
+        "sha256": "9683aad2dc89ace22ce3fe6751825ab5eba98ffc27b03b0e9faa27e47f83e2e0"
+      },
+      "png": "assets/wiki/menu/lore.png",
+      "webp": "assets/wiki/menu/lore.webp",
+      "width": 360,
+      "height": 132
+    },
+    {
+      "id": "magic",
+      "label": "Magic",
+      "source": {
+        "provider": "google-drive",
+        "folderId": "1_g4TtVESYUgxJ_Cm9CH9Vhn9GxPpDA-t",
+        "fileId": "1tGzG4YME4gsYT_wsrO2gH51Ps7vmot_0",
+        "sourceName": "sgh_wiki_magic.png",
+        "modifiedTime": "2026-12-06T00:33:02.018Z",
+        "sha256": "483f8370d09241c4505ce7a61edaadc59ed99b686ee026ecc295811c7f88d118"
+      },
+      "png": "assets/wiki/menu/magic.png",
+      "webp": "assets/wiki/menu/magic.webp",
+      "width": 360,
+      "height": 132
+    },
+    {
+      "id": "comics",
+      "label": "Comics",
+      "source": {
+        "provider": "google-drive",
+        "fileId": "1tNOZ7RpwTPj2elShGhHvg6Oy_gYUtBGT",
+        "sourceName": "Salt Glass Comics.png",
+        "modifiedTime": "2026-12-06T00:37:00.847Z",
+        "sha256": "ca04028c1179fc91f101a67ca5c94fffe7e59546693a3d03fcb129c40f1c2f19"
+      },
+      "png": "assets/wiki/menu/comics.png",
+      "webp": "assets/wiki/menu/comics.webp",
+      "width": 720,
+      "height": 720
+    },
+    {
+      "id": "community",
+      "label": "Community",
+      "source": {
+        "provider": "google-drive",
+        "fileId": "1CMiuxbK6VYJaZbUxOB_NVc7TYbBjtKGj",
+        "sourceName": "Lantern Gathering at Ardessan Harbor.png",
+        "modifiedTime": "2026-12-06T00:38:45.256Z",
+        "sha256": "ab79a494a071bd2a084023864c1c136fbf18a1f0bb9f4c55d1dabff76a9ec7b8"
+      },
+      "png": "assets/wiki/menu/community.png",
+      "webp": "assets/wiki/menu/community.webp",
+      "width": 720,
+      "height": 720
+    }
+  ]
+}

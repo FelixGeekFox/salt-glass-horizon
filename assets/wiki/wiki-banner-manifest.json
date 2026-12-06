@@ -1,0 +1,16 @@
+{
+  "updated": "2026-12-06",
+  "id": "wiki-banner",
+  "label": "Salt Glass Horizon Official Wiki",
+  "source": {
+    "provider": "google-drive",
+    "fileId": "1M8L59s7qOpxDvBVpPHVczfyRxdaCVia5",
+    "sourceName": "Salt Glass Horizon Official Wiki.png",
+    "modifiedTime": "2026-12-06T00:51:45.912Z",
+    "sha256": "5861050392f2835bee00b0c069dbc340fc73beca8e1b3d9230b026b2a095f50f"
+  },
+  "png": "assets/wiki/wiki-banner.png",
+  "webp": "assets/wiki/wiki-banner.webp",
+  "width": 1620,
+  "height": 540
+}

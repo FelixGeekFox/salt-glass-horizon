@@ -91,13 +91,13 @@ function entryBreadcrumb(entry) {
   if (entry.category === "Characters") {
     parts.push(breadcrumbLink("Characters", "#characters", "characters"));
   } else if (entry.id === "maps-geography" || entry.category === "Places") {
-    parts.push(breadcrumbLink("Realms & Places", "wiki.html#realms-places"));
+    parts.push(breadcrumbLink("Realms & Places", "realms.html#realms-places"));
     if (realmId && entry.id !== realmId) parts.push(breadcrumbLink(realmNames[realmId], `#${realmId}`, realmId));
   } else if (entry.id === "peoples" || entry.id === "bestiary" || entry.id.startsWith("flora-")) {
-    parts.push(breadcrumbLink("Field Guides", "wiki.html#field-guides"));
+    parts.push(breadcrumbLink("Field Guides", "realms.html#field-guides"));
     if (entry.id.startsWith("flora-")) parts.push(breadcrumbLink("Flora", "flora.html"));
   } else {
-    parts.push(breadcrumbLink("World Lore", "wiki.html#world-lore"));
+    parts.push(breadcrumbLink("World Lore", "realms.html#world-lore"));
   }
   parts.push(el("span", "", entry.title));
   parts.forEach((part, index) => {

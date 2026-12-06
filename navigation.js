@@ -10,7 +10,7 @@ const communityLinks = [
 ];
 
 const wikiRoutes = new Set([
-  "wiki.html", "lore.html", "bestiary.html", "flora.html",
+  "wiki.html", "realms.html", "lore.html", "bestiary.html", "flora.html",
   "ardessa-bestiary.html", "ternovya-bestiary.html", "irdain-bestiary.html", "forest-court-bestiary.html",
 ]);
 const comicRoutes = new Set(["comics.html", "comic.html"]);
