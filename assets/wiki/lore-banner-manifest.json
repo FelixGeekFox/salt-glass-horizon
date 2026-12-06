@@ -1,0 +1,16 @@
+{
+  "updated": "2026-12-06",
+  "id": "lore-banner",
+  "label": "Explore the Lore",
+  "png": "assets/wiki/lore-banner.png",
+  "webp": "assets/wiki/lore-banner.webp",
+  "width": 1620,
+  "height": 540,
+  "source": {
+    "provider": "google-drive",
+    "fileId": "1Hdj-37KxVHuaS4arQ9xUjcaXH-k3ESk7",
+    "sourceName": "Salt Glass Atlas of Lore-4.png",
+    "modifiedTime": "2026-11-30T00:01:25.469Z",
+    "sha256": "aca04e48395d95f3fa2e0b2f2bfb9a5eb36886e43822ad0b213af554a43d50f5"
+  }
+}

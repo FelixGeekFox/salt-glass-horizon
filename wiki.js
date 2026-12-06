@@ -294,7 +294,7 @@ function renderEntry(entry) {
   if (entry.image) {
     imageFigure = el("figure", "reader-hero-image");
     const imageLink = el("a", "reader-image-link");
-    imageLink.href = entry.image;
+    imageLink.href = entry.imageFull || entry.image;
     imageLink.target = "_blank";
     imageLink.rel = "noreferrer";
     imageLink.setAttribute("aria-label", `Open ${entry.title} image at full resolution`);
@@ -413,7 +413,7 @@ function resetWiki() {
 async function loadWiki() {
   try {
     const [archiveResponse, additionsResponse] = await Promise.all([
-      fetch("wiki/entries.json?v=19"),
+      fetch("wiki/entries.json?v=20"),
       fetch("wiki/maps-flora.json?v=2"),
     ]);
     if (!archiveResponse.ok) throw new Error(`Archive returned ${archiveResponse.status}`);

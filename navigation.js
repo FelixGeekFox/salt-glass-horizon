@@ -2,11 +2,12 @@ const globalMenuToggle = document.querySelector("[data-global-menu-toggle]");
 const globalMenu = document.querySelector("[data-global-menu], .global-menu");
 
 const communityLinks = [
+  { href: "community.html", label: "Community Home" },
   { href: "events.html", label: "Events" },
   { href: "roleplay-assets.html", label: "Roleplay Assets" },
   { href: "templates.html", label: "Templates" },
   { href: "reference.html", label: "Reference Gallery" },
-  { href: "https://www.reddit.com/r/SaltGlassHorizon/", label: "Join on Reddit ↗", external: true },
+  { href: "https://www.reddit.com/r/SaltGlassHorizon/", label: "Subreddit ↗", external: true },
 ];
 
 const wikiRoutes = new Set([
@@ -14,6 +15,7 @@ const wikiRoutes = new Set([
   "ardessa-bestiary.html", "ternovya-bestiary.html", "irdain-bestiary.html", "forest-court-bestiary.html",
 ]);
 const comicRoutes = new Set(["comics.html", "comic.html"]);
+const homeRoutes = new Set(["index.html", "explore.html"]);
 const currentFile = location.pathname.split("/").pop() || "index.html";
 
 function navLink(href, label, active = false) {
@@ -38,6 +40,7 @@ if (globalMenu) {
   globalMenu.dataset.globalMenu = "";
   globalMenu.setAttribute("aria-label", "Primary navigation");
 
+  const home = navLink("index.html", "Home", homeRoutes.has(currentFile));
   const wiki = navLink("wiki.html", "Wiki", wikiRoutes.has(currentFile));
   const comics = navLink("comics.html", "Comics", comicRoutes.has(currentFile));
   const community = document.createElement("div");
@@ -75,7 +78,7 @@ if (globalMenu) {
     communityMenu.append(link);
   });
   community.append(communityToggle, communityMenu);
-  globalMenu.replaceChildren(wiki, comics, community);
+  globalMenu.replaceChildren(home, wiki, comics, community);
 
   communityToggle.addEventListener("click", () => {
     setCommunityMenu(communityToggle.getAttribute("aria-expanded") !== "true");

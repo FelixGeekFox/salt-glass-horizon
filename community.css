@@ -1,0 +1,28 @@
+:root{--midnight:#10142f;--deep:#080b1d;--ivory:#fff3dc;--gold:#e5c58a;--mist:#c7c4dc;--display:"Cinzel",Georgia,serif;--serif:"Cormorant Garamond",Georgia,serif;--body:"Inter",Arial,sans-serif;--max:1280px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{min-width:320px;margin:0;overflow-x:hidden;color:var(--ivory);background:var(--deep);font-family:var(--body);line-height:1.55}
+body::before{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitchTiles'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+img{display:block;max-width:100%}
+a{color:inherit}
+.sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.skip-link{position:fixed;z-index:120;top:10px;left:10px;padding:10px 14px;color:var(--deep);background:var(--gold);transform:translateY(-160%)}
+.skip-link:focus{transform:none}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.community-hero{min-height:560px;display:grid;align-items:end;padding:145px max(24px,calc((100% - var(--max))/2)) 82px;background:linear-gradient(90deg,rgba(8,11,29,.97),rgba(8,11,29,.72) 48%,rgba(8,11,29,.26)),url("assets/wiki/wiki-hero.webp") center/cover no-repeat;border-bottom:1px solid rgba(229,197,138,.42)}
+.community-hero>div{max-width:800px}
+.community-hero p,.community-directory header p{margin:0 0 14px;color:var(--gold);font-size:9px;font-weight:900;letter-spacing:.22em;text-transform:uppercase}
+.community-hero h1{margin:0;font-family:var(--display);font-size:clamp(70px,9vw,124px);font-weight:400;letter-spacing:-.055em;line-height:.88;text-shadow:0 5px 28px rgba(4,7,22,.9)}
+.community-hero span{display:block;max-width:620px;margin-top:25px;color:rgba(255,243,220,.82);font-family:var(--serif);font-size:25px;font-style:italic;line-height:1.35}
+.community-directory{padding:80px max(24px,calc((100% - var(--max))/2)) 105px;background:radial-gradient(circle at 50% 0,rgba(39,202,212,.12),transparent 35rem),linear-gradient(180deg,#10142f,#090d25)}
+.community-directory header{text-align:center}
+.community-directory h2{margin:0 0 44px;font-family:var(--display);font-size:clamp(40px,5vw,64px);font-weight:400;line-height:1}
+.community-link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,360px));justify-content:center;gap:24px 30px}
+.community-link-grid a{filter:drop-shadow(0 15px 22px rgba(0,0,0,.42));transition:filter .22s ease,transform .22s ease}
+.community-link-grid a:last-child{grid-column:1/-1;width:min(100%,360px);justify-self:center}
+.community-link-grid img{width:100%;height:auto}
+.community-link-grid a:hover,.community-link-grid a:focus-visible{filter:drop-shadow(0 18px 27px rgba(39,202,212,.28));transform:translateY(-4px)}
+.community-footer{display:flex;justify-content:space-between;gap:24px;padding:29px max(24px,calc((100% - var(--max))/2));color:rgba(255,243,220,.44);background:#06091c;border-top:1px solid rgba(229,197,138,.22);font-size:10px}
+.community-footer p{margin:0}.community-footer strong{color:var(--ivory);font-family:var(--serif);font-size:16px;font-weight:500}.community-footer nav{display:flex;flex-wrap:wrap;gap:20px}.community-footer a{color:var(--gold);text-decoration:none}
+@media(max-width:760px){.community-hero{min-height:480px;padding:125px 20px 64px;background-position:62% center}.community-hero h1{font-size:62px}.community-hero span{font-size:21px}.community-directory{padding:58px 18px 78px}.community-link-grid{grid-template-columns:minmax(0,360px);gap:16px}.community-link-grid a:last-child{grid-column:auto;width:auto}.community-footer{align-items:flex-start;flex-direction:column;padding-inline:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.community-link-grid a{transition:none}}

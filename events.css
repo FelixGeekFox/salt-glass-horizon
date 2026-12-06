@@ -33,7 +33,7 @@
 .event-hero-flourish { position:absolute; z-index:1; top:150px; right:6vw; color:rgba(242,196,86,.14); font-size:180px; line-height:1; transform:rotate(12deg); }
 
 .current-event { display:grid; grid-template-columns:minmax(360px,.78fr) minmax(0,1.22fr); gap:clamp(55px,8vw,115px); padding:110px max(24px,calc((100% - var(--max))/2)); background:linear-gradient(145deg,#fff9e9,#eef5f1); }
-.event-poster-wrap { position:relative; }
+.event-poster-wrap { position:relative; align-self:start; }
 .event-poster-wrap::before { content:""; position:absolute; inset:24px -22px -22px 24px; border:1px solid rgba(3,47,35,.26); }
 .event-poster { position:relative; display:block; overflow:hidden; background:var(--event-green); box-shadow:0 35px 80px rgba(1,27,24,.25); }
 .event-poster img { display:block; width:100%; height:auto; transition:transform .45s ease; }
@@ -55,6 +55,19 @@
 .event-prompt p { margin:9px 0 0; font-family:var(--serif); font-size:25px; font-style:italic; line-height:1.35; }
 .event-actions { display:flex; flex-wrap:wrap; gap:12px; }
 .event-download { color:var(--event-green); border:1px solid rgba(3,47,35,.38); background:transparent; }
+.event-details.is-saltstar-open { align-self:start; }
+.event-details.is-saltstar-open h2 { font-size:clamp(43px,5.1vw,70px); line-height:.94; }
+.event-details.is-saltstar-open h2 > span { color:#997221; font-family:var(--serif); font-size:.48em; vertical-align:middle; }
+.saltstar-opening-announcement { color:#4d5a56; font-size:14px; line-height:1.82; }
+.saltstar-opening-announcement > p { margin:0 0 16px; }
+.saltstar-opening-lede { color:#76591e; font-family:var(--serif); font-size:25px; font-style:italic; line-height:1.42; }
+.saltstar-opening-announcement h3 { margin:32px 0 15px; color:var(--event-green); font-family:var(--serif); font-size:29px; font-weight:600; line-height:1.15; }
+.saltstar-opening-announcement .event-prompt { margin:0 0 22px; }
+.saltstar-opening-details { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1px; margin:30px 0; padding:1px; background:rgba(3,47,35,.18); list-style:none; }
+.saltstar-opening-details li { padding:14px 16px; color:var(--event-green); background:#fff9e9; font-size:11px; font-weight:800; line-height:1.5; }
+.saltstar-opening-details span { margin-right:7px; }
+.saltstar-opening-signoff { margin:0; color:#4d5a56; font-family:var(--serif); font-size:21px; font-style:italic; line-height:1.5; }
+.saltstar-opening-joy { margin:10px 0 27px; color:#876516; font-family:var(--serif); font-size:26px; font-weight:600; }
 
 .saltstar-guide { padding:105px max(24px,calc((100% - var(--max))/2)) 115px; color:var(--deep); background:#f7edcf; }
 .saltstar-guide-heading { display:grid; grid-template-columns:1fr minmax(280px,.65fr); align-items:end; gap:45px; padding-bottom:40px; border-bottom:1px solid rgba(3,47,35,.2); }
@@ -109,6 +122,13 @@
 .saltstar-gallery img { display:block; width:100%; height:100%; aspect-ratio:4/3; object-fit:cover; transition:transform .4s ease,opacity .4s ease; }
 .saltstar-gallery span { position:absolute; right:10px; bottom:10px; left:10px; padding:10px 11px; color:var(--event-cream); background:rgba(1,27,24,.84); font-size:8px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; }
 .saltstar-gallery a:hover img { opacity:.82; transform:scale(1.025); }
+.saltstar-closing-art { display:grid; grid-template-columns:minmax(280px,650px) minmax(240px,1fr); align-items:center; gap:45px; margin:70px 0 0; padding:34px; color:var(--event-cream); background:var(--event-green-dark); }
+.saltstar-closing-art > a { display:block; max-width:650px; overflow:hidden; background:#061f3d; }
+.saltstar-closing-art img { display:block; width:100%; height:auto; transition:transform .4s ease,opacity .4s ease; }
+.saltstar-closing-art a:hover img { opacity:.92; transform:scale(1.01); }
+.saltstar-closing-art figcaption { display:grid; gap:13px; }
+.saltstar-closing-art strong { color:var(--event-gold); font-family:var(--serif); font-size:clamp(30px,4vw,52px); font-weight:500; line-height:1; }
+.saltstar-closing-art span { max-width:430px; color:rgba(255,241,201,.68); font-size:13px; line-height:1.75; }
 
 .next-event { display:grid; grid-template-columns:minmax(340px,.8fr) minmax(0,1.2fr); gap:clamp(50px,8vw,110px); align-items:center; padding:105px max(24px,calc((100% - var(--max))/2)); color:var(--event-cream); background:radial-gradient(circle at 20% 40%,rgba(128,99,165,.3),transparent 32%),linear-gradient(135deg,#08173c,var(--event-green-dark)); }
 .glassmask-art { display:grid; min-height:600px; place-items:center; overflow:hidden; background:radial-gradient(circle,rgba(217,183,109,.12),transparent 58%); border:1px solid rgba(217,183,109,.28); }
@@ -159,6 +179,8 @@
   .saltstar-prompt-footer { grid-template-columns:1fr; }
   .saltstar-prompt-footer ul,.saltstar-prompt-footer strong,.saltstar-prompt-footer em { grid-column:1; grid-row:auto; }
   .saltstar-gallery { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .saltstar-closing-art { grid-template-columns:1fr; }
+  .saltstar-closing-art > a { margin:0 auto; }
   .next-event { grid-template-columns:1fr; padding:80px 20px 90px; }
   .glassmask-art { min-height:480px; }
 }
@@ -167,6 +189,7 @@
   .event-meta { grid-template-columns:1fr; }
   .event-details h2 { font-size:50px; }
   .event-prompt p { font-size:21px; }
+  .saltstar-opening-details { grid-template-columns:1fr; }
   .archive-event-card { grid-template-columns:55px 1fr; }
   .archive-event-card > a { grid-column:2; }
   .event-poster-wrap::before { inset:12px -10px -10px 12px; }
@@ -180,7 +203,8 @@
   .saltstar-traditions,.saltstar-gallery { grid-template-columns:1fr; }
   .saltstar-traditions article { min-height:0; }
   .saltstar-gallery a { min-height:240px; }
+  .saltstar-closing-art { margin-top:50px; padding:22px 18px; }
   .glassmask-art { min-height:390px; }
   .next-event h2 { font-size:46px; }
 }
-@media (prefers-reduced-motion:reduce) { .event-poster img,.saltstar-gallery img,.official-event-art-image img { transition:none; } }
+@media (prefers-reduced-motion:reduce) { .event-poster img,.saltstar-gallery img,.official-event-art-image img,.saltstar-closing-art img { transition:none; } }

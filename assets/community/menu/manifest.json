@@ -1,0 +1,78 @@
+{
+  "updated": "2026-12-06",
+  "items": [
+    {
+      "id": "reddit",
+      "label": "Reddit",
+      "png": "assets/community/menu/reddit.png",
+      "webp": "assets/community/menu/reddit.webp",
+      "width": 360,
+      "height": 132,
+      "source": {
+        "provider": "google-drive",
+        "folderId": "1tulc5Fv7-k5n4womcndG6Ui7XDg09d_5",
+        "fileId": "17s5NtrnnBlFYc_QfoN6xsu8tKRGY9URm",
+        "sourceName": "sgh_wiki_reddit_chibi.png",
+        "modifiedTime": "2026-12-06T01:28:29.002Z",
+        "sha256": "191e8cf5493bf4e2e0a48858af53bc2465af6bb0cfb3543090afca5b2ea2c172"
+      }
+    },
+    {
+      "id": "events",
+      "label": "Events",
+      "png": "assets/wiki/menu/events.png",
+      "webp": "assets/wiki/menu/events.webp",
+      "width": 360,
+      "height": 132,
+      "sourceFileId": "1VPqMydYXsUKs5GvOEKfF8nhKCClSD0XF"
+    },
+    {
+      "id": "roleplay-assets",
+      "label": "Roleplay Assets",
+      "png": "assets/community/menu/roleplay-assets.png",
+      "webp": "assets/community/menu/roleplay-assets.webp",
+      "width": 360,
+      "height": 132,
+      "source": {
+        "provider": "google-drive",
+        "folderId": "1tulc5Fv7-k5n4womcndG6Ui7XDg09d_5",
+        "fileId": "1xyeseEwSwWrbAmwVBdykTbQlvBchZeqZ",
+        "sourceName": "sgh_wiki_roleplay_assets.png",
+        "modifiedTime": "2026-12-06T01:31:00.416Z",
+        "sha256": "b0a4ef2fed303bdcfa7d03d54b7aa8b11866587bd2ccc48c879c8ac3447a2b48"
+      }
+    },
+    {
+      "id": "templates",
+      "label": "Templates",
+      "png": "assets/community/menu/templates.png",
+      "webp": "assets/community/menu/templates.webp",
+      "width": 360,
+      "height": 132,
+      "source": {
+        "provider": "google-drive",
+        "folderId": "1tulc5Fv7-k5n4womcndG6Ui7XDg09d_5",
+        "fileId": "1ZpaeNTW-KGrZqtQI1Ln_hHlm3m3F6N5C",
+        "sourceName": "sgh_wiki_templates.png",
+        "modifiedTime": "2026-12-06T01:31:05.695Z",
+        "sha256": "913bad91b7fd720d4449de2f95a487f7f1d24b68c83900f32cbd3a8acaadd931"
+      }
+    },
+    {
+      "id": "references",
+      "label": "References",
+      "png": "assets/community/menu/references.png",
+      "webp": "assets/community/menu/references.webp",
+      "width": 360,
+      "height": 132,
+      "source": {
+        "provider": "google-drive",
+        "folderId": "1tulc5Fv7-k5n4womcndG6Ui7XDg09d_5",
+        "fileId": "1EAK039CO6FCVNtwSNoYXcl6p8Agd3GC3",
+        "sourceName": "sgh_wiki_references.png",
+        "modifiedTime": "2026-12-06T01:31:11.340Z",
+        "sha256": "7ee48c6362726934c7b3c59235538b9c324535d91bbe54c641b5bb07caf9d82b"
+      }
+    }
+  ]
+}

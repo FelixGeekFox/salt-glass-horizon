@@ -1203,46 +1203,6 @@
       ]
     },
     {
-      "id": "iselyr",
-      "title": "Iselyr",
-      "category": "Characters",
-      "status": "Confirmed",
-      "kicker": "Highpass Elf merchant and Moth Whisperer",
-      "summary": "A Ternovyan-born Highpass Elf merchant now based in Ardessa, where her acute hearing and affinity with nature help her understand her moth companions.",
-      "facts": [
-        { "label": "Name", "value": "Iselyr" },
-        { "label": "Title", "value": "The Moth Whisperer" },
-        { "label": "Kin", "value": "Highpass Elf" },
-        { "label": "Pronouns", "value": "She/her" },
-        { "label": "Born in", "value": "Ternovya" },
-        { "label": "Seen in", "value": "Vessara, Ardessa" },
-        { "label": "Occupation", "value": "Merchant" }
-      ],
-      "sections": [
-        {
-          "title": "From Ternovya to Ardessa",
-          "paragraphs": [
-            "Iselyr was born in Ternovya's icy domain and later travelled to Ardessa, where she established herself as a merchant in Vessara. Her published introduction describes her as energetic and always alert for a good deal.",
-            "Her wider history, route between the realms, merchandise, and reasons for settling in Ardessa remain open beyond these published details."
-          ]
-        },
-        {
-          "title": "The Moth Whisperer",
-          "paragraphs": [
-            "Acute hearing and a connection with nature allow Iselyr to understand her softly spoken moth companions. Her introduction names Chimney Moth, Lamploom, Pageveil, and Shutterleaf among them.",
-            "The moths range around Vessara and return to whisper about interesting goods they have noticed. Iselyr's introduction playfully warns visitors to watch their valuables lest something reappear at her stall at twice the price. These details establish Iselyr's own character story, not a general ability shared by every Highpass Elf or moth."
-          ]
-        }
-      ],
-      "source": {
-        "provider": "reddit",
-        "postId": "1yc7yh4",
-        "title": "Meet Iselyr!",
-        "url": "https://www.reddit.com/r/SaltGlassHorizon/comments/1yc7yh4/meet_iselyr/"
-      },
-      "related": ["ternovya", "ardessa", "vessara", "peoples"]
-    },
-    {
       "id": "bloom-and-thorn",
       "title": "SGH Comic",
       "category": "Stories",
@@ -1419,22 +1379,37 @@
       "title": "The Market of Small Wonders",
       "category": "Culture & Events",
       "status": "Official Event",
-      "kicker": "Saltstar season event",
-      "summary": "An Ardessa-based open roleplay and character-building event where personal gifts matter more than expensive ones.",
+      "kicker": "Day 1 of the Festival of Returning Light",
+      "summary": "The Saltstar Markets are officially open in Vessara, beginning twenty-one days of creative prompts, artwork, stories, gifts, friendship, and shared adventures.",
+      "image": "assets/events/saltstar/official-artwork/market-of-small-wonders-prompt.webp",
+      "imageAlt": "Official Saltstar poster for Day 1, The Market of Small Wonders, on 6 December in Vessara, Ardessa",
+      "imageFull": "assets/events/saltstar/official-artwork/market-of-small-wonders-prompt.png",
       "facts": [
-        { "label": "Community event date", "value": "6 December 2026 · 7:00 PM AEDT" },
-        { "label": "Intended location", "value": "Ardessa" },
-        { "label": "Measure of worth", "value": "How well a gift knows its recipient" }
+        { "label": "Prompt programme", "value": "6–26 December 2026" },
+        { "label": "Day 1", "value": "6 December · The Market of Small Wonders" },
+        { "label": "Location", "value": "Vessara, Kingdom of Ardessa" },
+        { "label": "Saltstar celebrations", "value": "20 December" }
       ],
       "sections": [
         {
-          "title": "Event premise",
+          "title": "The markets are open",
           "paragraphs": [
-            "At the start of Saltstar season, Ardessa hosts an open roleplay and character-building market for small, personal things. Approved examples include handmade charms, remembered recipes, repaired gloves, and pressed flowers.",
-            "A gift's worth is measured not by size or price, but by how well it knows the person receiving it."
+            "Welcome, travellers, to Vessara and the opening of Saltstar, the Festival of Returning Light. The streets are alive with music, shimmering sea-glass ornaments, colourful ribbons, seasonal treats, artisans from across the realms, and the Starbloom Tree standing in the town square.",
+            "Prince Clover and his companions welcome visitors to the festivities, while Whim has already disappeared into a stall of curious clockwork creations. New visitors and characters are welcome to take part through artwork, stories, roleplay, gifts, and any number of the daily prompts."
+          ]
+        },
+        {
+          "title": "Day 1 prompt",
+          "paragraphs": [
+            "Your character steps into the market. What catches their eye, and who do they meet along the way? They might discover an unusual trinket, befriend a fellow traveller, sample a pastry, or find the perfect gift for someone special.",
+            "Participants may join as many or as few of the twenty-one daily prompts as they like and may use the published reference images and assets to bring their stories to life."
           ]
         }
       ],
+      "externalLink": {
+        "label": "Open the Saltstar Markets announcement →",
+        "href": "events.html#current-event"
+      },
       "related": ["saltstar-feast", "ardessa", "glassmask-ball"]
     },
     {
