@@ -1,0 +1,35 @@
+{
+  "updated": "2026-12-06",
+  "cards": [
+    {
+      "id": "comics",
+      "label": "Comics",
+      "png": "assets/wiki/menu/comics.png",
+      "webp": "assets/wiki/menu/comics.webp",
+      "sourceFileId": "1tNOZ7RpwTPj2elShGhHvg6Oy_gYUtBGT"
+    },
+    {
+      "id": "wiki",
+      "label": "Wiki",
+      "png": "assets/site/home-gateway/wiki.png",
+      "webp": "assets/site/home-gateway/wiki.webp",
+      "source": {
+        "provider": "google-drive",
+        "folderId": "1tulc5Fv7-k5n4womcndG6Ui7XDg09d_5",
+        "fileId": "1SjJmCmX0G9aQc9ADI9aNTGR5hz8DP5Kr",
+        "sourceName": "Wiki.png",
+        "modifiedTime": "2026-12-06T01:00:38.376Z",
+        "sha256": "b85dc904370dc03536bf7c9f9d62823f7adfa9f0414e9c6d9842445e16b3fdfe"
+      },
+      "width": 720,
+      "height": 720
+    },
+    {
+      "id": "community",
+      "label": "Community",
+      "png": "assets/wiki/menu/community.png",
+      "webp": "assets/wiki/menu/community.webp",
+      "sourceFileId": "1CMiuxbK6VYJaZbUxOB_NVc7TYbBjtKGj"
+    }
+  ]
+}
