@@ -1139,7 +1139,7 @@
       "category": "Characters",
       "status": "Confirmed",
       "kicker": "Canopy Courier",
-      "summary": "Known as Maks, a sugar glider kin and canopy courier from the Forest Court, a woodland community within Ardessa.",
+      "summary": "Known as Maks, a sugar glider kin and royal messenger who carries sealed letters between Vessara's palace and the Forest Court.",
       "image": "assets/wiki/characters/headshots/maksym.webp",
       "imageAlt": "Approved headshot of Maksym",
       "imageNote": "Approved character headshot. Select the image to open it at full resolution.",
@@ -1147,7 +1147,8 @@
         { "label": "Name", "value": "Maksym" },
         { "label": "Also known as", "value": "Maks" },
         { "label": "Origin", "value": "The Forest Court, Ardessa" },
-        { "label": "Occupation / role", "value": "Canopy courier" },
+        { "label": "Occupation / role", "value": "Messenger for the Ardessan royal court" },
+        { "label": "Route", "value": "Vessara's palace and the Forest Court" },
         { "label": "Race / kin", "value": "Sugar glider kin" },
         { "label": "Pronouns", "value": "He/him" }
       ],
@@ -1158,13 +1159,26 @@
       ],
       "sections": [
         {
-          "title": "Confirmed place in the world",
+          "title": "The Canopy Courier",
           "paragraphs": [
-            "Maksym, often called Maks, is a canopy courier and sugar glider kin from the Forest Court, a woodland community across the river from Vessara within Ardessa.",
-            "His approved introduction sheet establishes his visual reference and he/him pronouns. Maksym's wider history, personality, abilities, and relationships remain open until supported by approved prose sources."
+            "Maksym, usually called Maks, is a sugar glider kin from the Forest Court and a messenger for the Ardessan royal court. He carries sealed letters between Vessara's palace and the Forest Court, taking to rooftops and the canopy whenever the streets become crowded.",
+            "He has a habit of reaching a royal balcony before anyone thinks to check the door. He is quick with both deliveries and comebacks, but can keep a secret when it matters."
+          ]
+        },
+        {
+          "title": "Among the branches",
+          "paragraphs": [
+            "Off duty, Maks likes to sit on a branch overlooking the Forest Court's town square and watch people go about their day. When he calls down to ask how someone is doing, friendliness and curiosity are often both involved.",
+            "His approved introduction sheet establishes his visual reference and he/him pronouns. His earlier history, abilities, and wider relationships remain open beyond the details he has publicly introduced."
           ]
         }
       ],
+      "source": {
+        "provider": "reddit",
+        "postId": "1yehi20",
+        "title": "Meet Maks, the Canopy Courier 🍃",
+        "url": "https://www.reddit.com/r/SaltGlassHorizon/comments/1yehi20/meet_maks_the_canopy_courier/"
+      },
       "related": ["forest-court", "ardessa", "vessara"]
     },
     {
