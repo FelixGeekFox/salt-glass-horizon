@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "description": "Source tracking for approved event artwork published in the Events archive.",
   "items": [
     {
@@ -88,6 +88,272 @@
         "modifiedTime": "2026-12-03T19:23:55.297Z",
         "md5Checksum": "0e5703ec39351b3204fd7e6c489f43f9",
         "sha256": "2b78351d6c8593963a268e4c7b44eb99b8d99f7651bc3f1bc0e1d87c9d856c0b"
+      }
+    },
+    {
+      "id": "saltstar-2026-12-08-written-in-the-stars",
+      "title": "Written in the Stars",
+      "date": "2026-12-08",
+      "original": "assets/events/saltstar/daily-prompts/saltstar-2026-12-08-written-in-the-stars.png",
+      "thumbnail": "assets/events/saltstar/daily-prompts/saltstar-2026-12-08-written-in-the-stars.webp",
+      "width": 1448,
+      "height": 1086,
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY",
+        "relativePath": "WIKI/Events/Saltstar/saltstar-2026-12-08-written-in-the-stars.png",
+        "fileId": "1Hy17Dj8aZInfXjbFzfrJIQxHuXZZC2rr",
+        "sourceName": "saltstar-2026-12-08-written-in-the-stars.png",
+        "modifiedTime": "2026-12-07T03:23:08.525Z",
+        "md5Checksum": "f90bde1cf5c04cb47d197fe0ade52a12",
+        "sha256": "d7d754a4bac15b156bb6ef7b97fc573c26aaa950c9d83b7afe4a71b07fa82edd"
+      }
+    },
+    {
+      "id": "saltstar-2026-12-09-winter-blooms",
+      "title": "Winter Blooms",
+      "date": "2026-12-09",
+      "original": "assets/events/saltstar/daily-prompts/saltstar-2026-12-09-winter-blooms.png",
+      "thumbnail": "assets/events/saltstar/daily-prompts/saltstar-2026-12-09-winter-blooms.webp",
+      "width": 1448,
+      "height": 1086,
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY",
+        "relativePath": "WIKI/Events/Saltstar/saltstar-2026-12-09-winter-blooms.png",
+        "fileId": "1ZER19ALpfWX1cfqsDPlsjNDorGznTa21",
+        "sourceName": "saltstar-2026-12-09-winter-blooms.png",
+        "modifiedTime": "2026-12-07T03:26:16.488Z",
+        "md5Checksum": "ca2f88df58d492603df778093c6c36af",
+        "sha256": "0715d6a96c3cd4bdc11c686afbe38046b2a445e66193f91196206771b9be758a"
+      }
+    },
+    {
+      "id": "saltstar-2026-12-10-the-artisan-s-hands",
+      "title": "The Artisan's Hands",
+      "date": "2026-12-10",
+      "original": "assets/events/saltstar/daily-prompts/saltstar-2026-12-10-the-artisan-s-hands.png",
+      "thumbnail": "assets/events/saltstar/daily-prompts/saltstar-2026-12-10-the-artisan-s-hands.webp",
+      "width": 1448,
+      "height": 1086,
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY",
+        "relativePath": "WIKI/Events/Saltstar/saltstar-2026-12-10-the-artisan-s-hands.png",
+        "fileId": "1juuTqpflqWP3J1PLmfnWO47wHCJ0IcXx",
+        "sourceName": "saltstar-2026-12-10-the-artisan-s-hands.png",
+        "modifiedTime": "2026-12-07T03:27:24.459Z",
+        "md5Checksum": "21d2de0b972d9e4dec15201a9431b0de",
+        "sha256": "8e416ccef40f1ed52e7ec48bae5ab4b2246a235a439d4f6e6ba2f6437f09a913"
+      }
+    },
+    {
+      "id": "saltstar-2026-12-11-an-unexpected-encounter",
+      "title": "An Unexpected Encounter",
+      "date": "2026-12-11",
+      "original": "assets/events/saltstar/daily-prompts/saltstar-2026-12-11-an-unexpected-encounter.png",
+      "thumbnail": "assets/events/saltstar/daily-prompts/saltstar-2026-12-11-an-unexpected-encounter.webp",
+      "width": 1448,
+      "height": 1086,
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY",
+        "relativePath": "WIKI/Events/Saltstar/saltstar-2026-12-11-an-unexpected-encounter.png",
+        "fileId": "1MOqFAUDZ-jE1vgfuPQo7Guf-ZvGsBpWm",
+        "sourceName": "saltstar-2026-12-11-an-unexpected-encounter.png",
+        "modifiedTime": "2026-12-07T03:28:46.098Z",
+        "md5Checksum": "573d705c98a748c08c40df6842d31d7c",
+        "sha256": "4feac8a292dda308a06e21bf5133db2b774727cde9d625a3b2641cf6fdd362b3"
+      }
+    },
+    {
+      "id": "saltstar-2026-12-12-songs-of-the-festival",
+      "title": "Songs of the Festival",
+      "date": "2026-12-12",
+      "original": "assets/events/saltstar/daily-prompts/saltstar-2026-12-12-songs-of-the-festival.png",
+      "thumbnail": "assets/events/saltstar/daily-prompts/saltstar-2026-12-12-songs-of-the-festival.webp",
+      "width": 1448,
+      "height": 1086,
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY",
+        "relativePath": "WIKI/Events/Saltstar/saltstar-2026-12-12-songs-of-the-festival.png",
+        "fileId": "1uQWiOX9OH6qHKOLUalcRKuG38dwqWuDw",
+        "sourceName": "saltstar-2026-12-12-songs-of-the-festival.png",
+        "modifiedTime": "2026-12-07T03:29:58.416Z",
+        "md5Checksum": "4aa40359927950d4cc1aefca8c921024",
+        "sha256": "cb556d46f8a9f40f86f0094df81defc9c799073d72d9bc5cd67abe26b7bd1743"
+      }
+    },
+    {
+      "id": "saltstar-2026-12-13-starbinding",
+      "title": "Starbinding",
+      "date": "2026-12-13",
+      "original": "assets/events/saltstar/daily-prompts/saltstar-2026-12-13-starbinding.png",
+      "thumbnail": "assets/events/saltstar/daily-prompts/saltstar-2026-12-13-starbinding.webp",
+      "width": 1448,
+      "height": 1086,
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY",
+        "relativePath": "WIKI/Events/Saltstar/saltstar-2026-12-13-starbinding.png",
+        "fileId": "1PbzV38cWug6qrra7DuwyocH0nmDKNGQo",
+        "sourceName": "saltstar-2026-12-13-starbinding.png",
+        "modifiedTime": "2026-12-07T03:30:53.743Z",
+        "md5Checksum": "7066702f3d697c2826cc97d2be8908f7",
+        "sha256": "e38b6f13901ebc0ed1999f2870fb99c82e476ba062c0548dcb6b92df89edfb29"
+      }
+    },
+    {
+      "id": "saltstar-2026-12-14-echoes-of-saltstar-past",
+      "title": "Echoes of Saltstar Past",
+      "date": "2026-12-14",
+      "original": "assets/events/saltstar/daily-prompts/saltstar-2026-12-14-echoes-of-saltstar-past.png",
+      "thumbnail": "assets/events/saltstar/daily-prompts/saltstar-2026-12-14-echoes-of-saltstar-past.webp",
+      "width": 1448,
+      "height": 1086,
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY",
+        "relativePath": "WIKI/Events/Saltstar/saltstar-2026-12-14-echoes-of-saltstar-past.png",
+        "fileId": "1_CJ0Ir1SwF4Kyfed6YzXGW1G-c7Bm-ru",
+        "sourceName": "saltstar-2026-12-14-echoes-of-saltstar-past.png",
+        "modifiedTime": "2026-12-07T06:16:40.614Z",
+        "md5Checksum": "ceb22dd5c4c0bb496e401a069c145e53",
+        "sha256": "755985bee18e25ee7f84b4e89a4099d88c2d860cbf3c9fb5f0d905888d3574b5"
+      }
+    },
+    {
+      "id": "saltstar-2026-12-15-festive-finery",
+      "title": "Festive Finery",
+      "date": "2026-12-15",
+      "original": "assets/events/saltstar/daily-prompts/saltstar-2026-12-15-festive-finery.png",
+      "thumbnail": "assets/events/saltstar/daily-prompts/saltstar-2026-12-15-festive-finery.webp",
+      "width": 1448,
+      "height": 1086,
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY",
+        "relativePath": "WIKI/Events/Saltstar/saltstar-2026-12-15-festive-finery.png",
+        "fileId": "1PN2-Z3juTDruAWeGClXsUcMmzzIma3Il",
+        "sourceName": "saltstar-2026-12-15-festive-finery.png",
+        "modifiedTime": "2026-12-07T06:16:51.662Z",
+        "md5Checksum": "9db9d7c16341ef1309c58e217b44d241",
+        "sha256": "ee1e8eeec2612c5d22e0453a63f8e58da76420a79814c50e761a2dcbcdd76a0c"
+      }
+    },
+    {
+      "id": "saltstar-2026-12-16-clover-briar-waterfront",
+      "title": "Beneath the Lanterns",
+      "date": "2026-12-16",
+      "original": "assets/events/saltstar/daily-prompts/saltstar-2026-12-16-clover-briar-waterfront.png",
+      "thumbnail": "assets/events/saltstar/daily-prompts/saltstar-2026-12-16-clover-briar-waterfront.webp",
+      "width": 1448,
+      "height": 1086,
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY",
+        "relativePath": "WIKI/Events/Saltstar/saltstar-2026-12-16-clover-briar-waterfront.png",
+        "fileId": "1Cn916Eoc1UBBCKdgI0QtTURvSbobbYAU",
+        "sourceName": "saltstar-2026-12-16-clover-briar-waterfront.png",
+        "modifiedTime": "2026-12-07T06:05:53.329Z",
+        "md5Checksum": "945dd1a6ff62ec7a5a9a4e2e26f4b918",
+        "sha256": "6beea986127703ead9523ff6e691779ece8237cf2623a1249fd5a3232e2778c3"
+      }
+    },
+    {
+      "id": "saltstar-2026-12-17-across-the-realms",
+      "title": "Across the Realms",
+      "date": "2026-12-17",
+      "original": "assets/events/saltstar/daily-prompts/saltstar-2026-12-17-across-the-realms.png",
+      "thumbnail": "assets/events/saltstar/daily-prompts/saltstar-2026-12-17-across-the-realms.webp",
+      "width": 1448,
+      "height": 1086,
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY",
+        "relativePath": "WIKI/Events/Saltstar/saltstar-2026-12-17-across-the-realms.png.png",
+        "fileId": "1XRUiGPEOWWszfu8PFsmBHkT3zY3KGUy7",
+        "sourceName": "saltstar-2026-12-17-across-the-realms.png.png",
+        "modifiedTime": "2026-12-07T06:09:27.122Z",
+        "md5Checksum": "d921e75351f9558cbf0b3f8c94ad8fdc",
+        "sha256": "508f9e6b910839e113a51c78d11820b796eed17bd9b814e51b9f9819c648aecc"
+      }
+    },
+    {
+      "id": "saltstar-2026-12-18-a-moment-of-rest",
+      "title": "A Moment of Rest",
+      "date": "2026-12-18",
+      "original": "assets/events/saltstar/daily-prompts/saltstar-2026-12-18-a-moment-of-rest.png",
+      "thumbnail": "assets/events/saltstar/daily-prompts/saltstar-2026-12-18-a-moment-of-rest.webp",
+      "width": 1448,
+      "height": 1086,
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY",
+        "relativePath": "WIKI/Events/Saltstar/saltstar-2026-12-18-a-moment-of-rest.png",
+        "fileId": "1Kd7Cp4due7pLY91fJuIIC8tom7GfiBOK",
+        "sourceName": "saltstar-2026-12-18-a-moment-of-rest.png",
+        "modifiedTime": "2026-12-07T06:10:00.142Z",
+        "md5Checksum": "9487e4773862eae1392e5dc56a61c9de",
+        "sha256": "a1fc19cbcb6065523708bee0147147f79f2028985c5bd5599f8ca712b4dc1b8b"
+      }
+    },
+    {
+      "id": "saltstar-2026-12-19-a-light-for-someone-lost",
+      "title": "A Light for Someone Lost",
+      "date": "2026-12-19",
+      "original": "assets/events/saltstar/daily-prompts/saltstar-2026-12-19-a-light-for-someone-lost.png",
+      "thumbnail": "assets/events/saltstar/daily-prompts/saltstar-2026-12-19-a-light-for-someone-lost.webp",
+      "width": 1448,
+      "height": 1086,
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY",
+        "relativePath": "WIKI/Events/Saltstar/saltstar-2026-12-19-a-light-for-someone-lost.png",
+        "fileId": "12kwesY5rtv2rAJV5yoBb209eYIPNCLhG",
+        "sourceName": "saltstar-2026-12-19-a-light-for-someone-lost.png",
+        "modifiedTime": "2026-12-07T06:11:02.859Z",
+        "md5Checksum": "777344a517a89197220a09e0ace39666",
+        "sha256": "c043659886a0018323fa2cce6d512d4b0746562083a955cfb3c4c98e55b1d2af"
+      }
+    },
+    {
+      "id": "saltstar-2026-12-20-saltstar-the-longest-night",
+      "title": "Saltstar: The Longest Night",
+      "date": "2026-12-20",
+      "original": "assets/events/saltstar/daily-prompts/saltstar-2026-12-20-saltstar-the-longest-night.png",
+      "thumbnail": "assets/events/saltstar/daily-prompts/saltstar-2026-12-20-saltstar-the-longest-night.webp",
+      "width": 1448,
+      "height": 1086,
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY",
+        "relativePath": "WIKI/Events/Saltstar/saltstar-2026-12-20-saltstar-the-longest-night.png",
+        "fileId": "1G0woOBr1wEMZlAQbkIs0RfKxq0x3lD0J",
+        "sourceName": "saltstar-2026-12-20-saltstar-the-longest-night.png",
+        "modifiedTime": "2026-12-07T06:21:17.330Z",
+        "md5Checksum": "e9545b42a497a0ad5218ec44a149c0ac",
+        "sha256": "edb56628df266cda06849c5d26c1161b288e49f7c58a84f90ffad87503a90008"
+      }
+    },
+    {
+      "id": "saltstar-2026-12-21-the-first-light",
+      "title": "The First Light",
+      "date": "2026-12-21",
+      "original": "assets/events/saltstar/daily-prompts/saltstar-2026-12-21-the-first-light.png",
+      "thumbnail": "assets/events/saltstar/daily-prompts/saltstar-2026-12-21-the-first-light.webp",
+      "width": 1448,
+      "height": 1086,
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY",
+        "relativePath": "WIKI/Events/Saltstar/saltstar-2026-12-21-the-first-light.png",
+        "fileId": "1qj8lZZkzLVcsJHRRwAtk5FK1i4fFeae4",
+        "sourceName": "saltstar-2026-12-21-the-first-light.png",
+        "modifiedTime": "2026-12-07T06:28:26.852Z",
+        "md5Checksum": "aa8239c24f503a62a54ada5c0ec4f916",
+        "sha256": "71dd3dd738065907844766e3445d44e0cdabb4ebc77cd2f7e9e03cdaa21bde24"
       }
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "entries": [
     {
       "id": "world-overview",
@@ -985,7 +985,24 @@
           "full": "assets/wiki/characters/originals/ryuu-introduction.png",
           "layout": "portrait",
           "alt": "Approved illustrated introduction sheet for Ryuu Kurogane"
-        }
+          },
+          {
+            "title": "Ryuu Kurogane visual reference",
+            "src": "assets/wiki/characters/ryuu-visual-reference.webp",
+            "full": "assets/wiki/characters/originals/ryuu-visual-reference.png",
+            "layout": "portrait",
+            "alt": "Approved illustrated visual reference sheet for Ryuu Kurogane",
+            "source": {
+              "provider": "google-drive",
+              "rootFolderId": "1iRKGt0HNAkUL0ErrguYJ-6YgoGRRdWz-",
+              "relativePath": "3. Ryuu/file_0000000087f4821296d58c31ddcfd129.png",
+              "fileId": "1cr84CI0JgOYGDpHhRvwjrh3DAvjfn4e1",
+              "sourceName": "file_0000000087f4821296d58c31ddcfd129.png",
+              "modifiedTime": "2026-12-07T03:35:16.214Z",
+              "md5Checksum": "439773b2264492d35b71ff0052743fb2",
+              "sha256": "7edb8dc9781af4260d29339e6161ece45b08f8aea59fca5d399b9a14b63438cf"
+            }
+          }
       ],
       "sections": [
         {
