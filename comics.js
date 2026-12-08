@@ -19,7 +19,7 @@ function volumeCard(volume) {
 
 async function loadComics() {
   try {
-    const response = await fetch("assets/comics/manifest.json?v=3");
+    const response = await fetch("assets/comics/manifest.json?v=4");
     if (!response.ok) throw new Error(`Comic library returned ${response.status}`);
     const data = await response.json();
     const volumes = [...data.volumes].sort((a, b) => a.number - b.number);
