@@ -101,7 +101,7 @@
         { "label": "Page 16", "src": "assets/comics/volume-2/pages/017-page-16.webp", "width": 1086, "height": 1448 },
         { "label": "Page 17", "src": "assets/comics/volume-2/pages/018-page-17.webp", "width": 1086, "height": 1448 },
         { "label": "Page 18", "src": "assets/comics/volume-2/pages/019-page-18.webp", "width": 1086, "height": 1448 },
-        { "label": "Page 19", "src": "assets/comics/volume-2/pages/020-page-19.webp", "width": 1024, "height": 1536 },
+        { "label": "Page 19", "src": "assets/comics/volume-2/pages/020-page-19.webp?v=2", "width": 1086, "height": 1448 },
         { "label": "Back cover", "src": "assets/comics/volume-2/pages/021-back-cover.webp", "width": 1086, "height": 1448 }
       ]
     }
