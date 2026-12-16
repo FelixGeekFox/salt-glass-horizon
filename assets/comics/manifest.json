@@ -79,7 +79,7 @@
       "description": "The deeper they look, the more the world begins to change.",
       "cover": "assets/comics/volume-2/cover.webp",
       "readerUrl": "comic.html?volume=volume-2",
-      "storyPageCount": 20,
+      "storyPageCount": 19,
       "pages": [
         { "label": "Cover", "src": "assets/comics/volume-2/pages/000-cover.webp", "width": 1086, "height": 1448 },
         { "label": "Page 1", "src": "assets/comics/volume-2/pages/001-page-1.webp", "width": 1086, "height": 1448 },
@@ -101,8 +101,7 @@
         { "label": "Page 16", "src": "assets/comics/volume-2/pages/017-page-16.webp", "width": 1086, "height": 1448 },
         { "label": "Page 17", "src": "assets/comics/volume-2/pages/018-page-17.webp", "width": 1086, "height": 1448 },
         { "label": "Page 18", "src": "assets/comics/volume-2/pages/019-page-18.webp", "width": 1086, "height": 1448 },
-        { "label": "Page 19", "src": "assets/comics/volume-2/pages/020-page-19.webp?v=2", "width": 1086, "height": 1448 },
-        { "label": "Back cover", "src": "assets/comics/volume-2/pages/021-back-cover.webp", "width": 1086, "height": 1448 }
+        { "label": "Back cover", "src": "assets/comics/volume-2/pages/020-back-cover.webp", "width": 1086, "height": 1448 }
       ]
     }
   ]
