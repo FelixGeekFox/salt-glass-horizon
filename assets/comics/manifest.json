@@ -112,7 +112,7 @@
       "description": "What has Neris seen before?",
       "cover": "assets/comics/volume-3/cover.webp",
       "readerUrl": "comic.html?volume=volume-3",
-      "storyPageCount": 20,
+      "storyPageCount": 21,
       "pages": [
         { "label": "Cover", "src": "assets/comics/volume-3/pages/000-cover.webp", "width": 1086, "height": 1448 },
         { "label": "Page 0.1", "src": "assets/comics/volume-3/pages/001-page-0-1.webp", "width": 1086, "height": 1448 },
@@ -134,8 +134,9 @@
         { "label": "Page 15", "src": "assets/comics/volume-3/pages/017-page-15.webp", "width": 1086, "height": 1448 },
         { "label": "Page 16", "src": "assets/comics/volume-3/pages/018-page-16.webp", "width": 1086, "height": 1448 },
         { "label": "Page 17", "src": "assets/comics/volume-3/pages/019-page-17.webp", "width": 1086, "height": 1448 },
-        { "label": "Page 18", "src": "assets/comics/volume-3/pages/020-page-18.webp", "width": 1086, "height": 1448 },
-        { "label": "Back cover", "src": "assets/comics/volume-3/pages/021-back-cover.webp", "width": 1086, "height": 1448 }
+        { "label": "Page 18", "src": "assets/comics/volume-3/pages/020-page-18.webp?v=2", "width": 1086, "height": 1448 },
+        { "label": "Page 19", "src": "assets/comics/volume-3/pages/021-page-19.webp", "width": 1086, "height": 1448 },
+        { "label": "Back cover", "src": "assets/comics/volume-3/pages/022-back-cover.webp", "width": 1086, "height": 1448 }
       ]
     }
   ]
