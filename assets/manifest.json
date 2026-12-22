@@ -116,7 +116,7 @@
     "tags": ["forest court", "ardessa", "forest", "well", "clearing", "oaks", "nature"],
     "usage": "Use as an establishing image for Forest Court village scenes, private meetings, local rituals, or woodland travel.",
     "credit": "Felix Greyson · Salt Glass Horizon",
-    "source": {"provider": "google-drive", "folderId": "14_6dd1Hx4T4CEnFgc4EiQGBLY6_vya7Z", "fileId": "1743ZSqGrfSd8-bEUtwAaiMk7O1AKarIv", "sourceName": "Ardessa's Oak Well Clearing.png", "modifiedTime": "2026-11-29T02:49:30.025Z", "sha256": "5ce18b10f61b787df6d06fefa83086207f039809508b53eaeab71b1f96954c62"}
+    "source": {"provider": "google-drive", "folderId": "14_6dd1Hx4T4CEnFgc4EiQGBLY6_vya7Z", "fileId": "1743ZSqGrfSd8-bEUtwAaiMk7O1AKarIv", "sourceName": "Ardessa's Oak Well Clearing.png", "modifiedTime": "2026-11-30T23:12:58.446Z", "sha256": "5ce18b10f61b787df6d06fefa83086207f039809508b53eaeab71b1f96954c62"}
   },
   {
     "id": "ardessa-palace-confluence",
@@ -159,7 +159,7 @@
     "tags": ["forest court", "ardessa", "forest", "footbridge", "travel", "moss", "stream"],
     "usage": "Use for journeys, chance encounters, patrols, or a threshold between the settled Court and the deep forest.",
     "credit": "Felix Greyson · Salt Glass Horizon",
-    "source": {"provider": "google-drive", "folderId": "14_6dd1Hx4T4CEnFgc4EiQGBLY6_vya7Z", "fileId": "1WdijObYTOG3q5Vd9oLBu2ZpdxHcOkfTj", "sourceName": "Mossy Footbridge in Ardessa’s Outer Forest.png", "modifiedTime": "2026-11-29T02:49:21.013Z", "sha256": "92c693057b68c113cf479a5279931a8a77a4063086edf0d4d797edc33177144c"}
+    "source": {"provider": "google-drive", "folderId": "14_6dd1Hx4T4CEnFgc4EiQGBLY6_vya7Z", "fileId": "1WdijObYTOG3q5Vd9oLBu2ZpdxHcOkfTj", "sourceName": "Mossy Footbridge in Ardessa’s Outer Forest.png", "modifiedTime": "2026-11-30T23:13:15.036Z", "sha256": "92c693057b68c113cf479a5279931a8a77a4063086edf0d4d797edc33177144c"}
   },
   {
     "id": "vessara-market-square",
@@ -616,5 +616,20 @@
     "tags": ["template", "character", "introduction", "profile", "portrait", "3:4"],
     "usage": "Add a character portrait and replace the sample text in an image editor, then post the finished card with Character Introduction flair.",
     "credit": "Felix Greyson · Salt Glass Horizon"
+  },
+  {
+    "id": "art-nouveau-salt-glass-portrait-frame",
+    "title": "Art Nouveau Salt Glass Portrait Frame",
+    "category": "Templates",
+    "description": "A transparent portrait frame with midnight-blue and gold Art Nouveau detailing.",
+    "src": "assets/templates/art-nouveau-salt-glass-portrait-frame.png",
+    "preview": "assets/templates/art-nouveau-salt-glass-portrait-frame.webp",
+    "width": 1254,
+    "height": 1254,
+    "format": "PNG",
+    "tags": ["template", "portrait frame", "art nouveau", "salt glass", "transparent"],
+    "usage": "Layer over square character portraits or profile artwork.",
+    "credit": "Felix Greyson · Salt Glass Horizon",
+    "source": {"provider": "google-drive", "rootFolderId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY", "relativePath": "Templates/Art Nouveau Salt Glass Portrait Frame.png", "fileId": "1Qif8rkHDmG1AWMDsm2qya1g_1tWMQxAS", "sourceName": "Art Nouveau Salt Glass Portrait Frame.png", "modifiedTime": "2026-12-21T23:32:32.455Z", "md5Checksum": "c4cb2a4d1d6bdd2f1055ae5559e4b8bf", "sha256": "6760be900f7ede534451869132b3d728ca0431eab74f59acfe6198c57ff851d7"}
   }
 ]

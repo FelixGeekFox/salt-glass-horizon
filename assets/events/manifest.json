@@ -355,6 +355,25 @@
         "md5Checksum": "aa8239c24f503a62a54ada5c0ec4f916",
         "sha256": "71dd3dd738065907844766e3445d44e0cdabb4ebc77cd2f7e9e03cdaa21bde24"
       }
+    },
+    {
+      "id": "saltstar-2026-12-22-travellers-and-tales",
+      "title": "Travellers and Tales",
+      "date": "2026-12-22",
+      "original": "assets/events/saltstar/daily-prompts/saltstar-2026-12-22-travellers-and-tales.png",
+      "thumbnail": "assets/events/saltstar/daily-prompts/saltstar-2026-12-22-travellers-and-tales.webp",
+      "width": 1448,
+      "height": 1086,
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1oFJb0MkE2AlkxolHkWZB79ElT4Yoj2wY",
+        "relativePath": "WIKI/Events/Saltstar/saltstar-2026-12-22-travellers-and-tales.png",
+        "fileId": "1zYJaRc6MtvN62I60Nm_JzzjU72UyV_kf",
+        "sourceName": "saltstar-2026-12-22-travellers-and-tales.png",
+        "modifiedTime": "2026-12-21T22:41:22.363Z",
+        "md5Checksum": "7a005286f67d941256545c6f3bfe0678",
+        "sha256": "6f9c7e1c8c685660f8f8e2ef3fd5638c641aa709af34444d0d211787a41af537"
+      }
     }
   ]
 }

@@ -330,9 +330,12 @@ els.modal?.querySelector("[data-copy-markdown]")?.addEventListener("click", () =
 els.form?.addEventListener("input", updateThreadPreview);
 els.form?.addEventListener("change", updateThreadPreview);
 document.querySelector("[data-copy-thread]")?.addEventListener("click", () => copyText(threadMarkdown(), "Thread Markdown copied"));
-const templatePath = "assets/templates/character-introduction-template.png";
-document.querySelector("[data-copy-template-link]")?.addEventListener("click", () => copyText(absoluteUrl(templatePath), "Template link copied"));
-document.querySelector("[data-copy-template-markdown]")?.addEventListener("click", () => copyText(`![Salt Glass Horizon Character Introduction Template](${absoluteUrl(templatePath)})`, "Template Markdown copied"));
+document.querySelectorAll("[data-copy-template-link]").forEach((button) => {
+  button.addEventListener("click", () => copyText(absoluteUrl(button.dataset.templatePath), "Template link copied"));
+});
+document.querySelectorAll("[data-copy-template-markdown]").forEach((button) => {
+  button.addEventListener("click", () => copyText(`![${button.dataset.templateAlt}](${absoluteUrl(button.dataset.templatePath)})`, "Template Markdown copied"));
+});
 
 setupNavigation();
 renderPrompts();
