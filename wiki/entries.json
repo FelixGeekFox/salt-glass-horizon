@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-22",
   "entries": [
     {
       "id": "world-overview",
@@ -936,6 +936,7 @@
       "related": [
         "ternovya",
         "clover",
+        "tolya",
         "bloom-and-thorn",
         "present-crisis"
       ]
@@ -1087,9 +1088,18 @@
       "status": "Confirmed",
       "kicker": "Forest Court emissary",
       "summary": "A Bramblehare Greenkin and former woodland guide who now carries the Forest Court's letters as its emissary to Vessara.",
-      "image": "assets/wiki/characters/headshots/envee.webp",
-      "imageAlt": "Approved headshot of Envee",
-      "imageNote": "Approved character headshot. Select the image to open it at full resolution.",
+      "image": "assets/wiki/characters/headshots/envee.webp?v=2",
+      "imageFull": "assets/wiki/characters/originals/envee-portrait.png",
+      "imageAlt": "Updated approved portrait of Envee",
+      "imageNote": "Updated approved character portrait. Select the image to open it at full resolution.",
+      "portraitSource": {
+        "provider": "google-drive",
+        "fileId": "18zU-WWAXDYdgSAN-blr5IDnEU7w3iVPI",
+        "sourceName": "Envee _Portrait.png",
+        "modifiedTime": "2026-12-22T00:05:02.217Z",
+        "md5Checksum": "0a7b9222cbf2eff6dc1c4733f471d146",
+        "sha256": "8bc1a4e59964ea2cd07d7ed1405bdc5d20a0658e7f357345c9ab72237677b814"
+      },
       "facts": [
         { "label": "Name", "value": "Envee" },
         { "label": "Origin", "value": "The Forest Court, Ardessa" },
@@ -1180,6 +1190,294 @@
         "url": "https://www.reddit.com/r/SaltGlassHorizon/comments/1yehi20/meet_maks_the_canopy_courier/"
       },
       "related": ["forest-court", "ardessa", "vessara"]
+    },
+    {
+      "id": "neris",
+      "title": "Prince Neris Irdain",
+      "category": "Characters",
+      "status": "Confirmed",
+      "kicker": "Prince of Irdain",
+      "summary": "A Finfolk prince of Irdain whose approved references establish both his human and undersea forms.",
+      "image": "assets/wiki/characters/headshots/neris.webp",
+      "imageFull": "assets/wiki/characters/originals/neris-portrait.png",
+      "imageAlt": "Approved portrait of Prince Neris Irdain",
+      "imageNote": "Approved character portrait. Select the image to open it at full resolution.",
+      "portraitSource": {
+        "provider": "google-drive",
+        "fileId": "1Eq2-anoO-JBaALKyWdApxnVIPMyjtGNA",
+        "sourceName": "Prince Neris Irdain in Oceanic Gold.png",
+        "modifiedTime": "2026-12-21T23:42:49.041Z",
+        "md5Checksum": "93d6dfd82254d0db45b8981c1c90e576",
+        "sha256": "2bc5ab9a5dc356f55b60f327ce9e5aae3f231c51eeae1dfd933d7249fec08448"
+      },
+      "facts": [
+        { "label": "Canonical full name", "value": "Prince Neris Irdain" },
+        { "label": "Origin", "value": "Irdain" },
+        { "label": "Occupation / role", "value": "Prince of Irdain" },
+        { "label": "Race / kin", "value": "Finfolk" },
+        { "label": "Pronouns", "value": "He/him" },
+        { "label": "Known forms", "value": "Finfolk form and human form" }
+      ],
+      "galleryTitle": "Approved character references",
+      "gallery": [
+        {
+          "title": "Prince Neris Irdain: Finfolk and human forms",
+          "src": "assets/wiki/characters/neris.webp",
+          "full": "assets/wiki/characters/originals/neris-forms.png",
+          "layout": "portrait",
+          "alt": "Approved illustrated introduction sheet showing Prince Neris Irdain in Finfolk and human forms"
+        },
+        {
+          "title": "Prince Neris Irdain reference sheet",
+          "src": "assets/wiki/characters/neris-reference.webp",
+          "full": "assets/wiki/characters/originals/neris-reference.png",
+          "layout": "wide",
+          "alt": "Approved turnaround and design reference sheet for Prince Neris Irdain"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Prince of Irdain",
+          "paragraphs": [
+            "Prince Neris Irdain is a Finfolk prince from the submerged realm of Irdain. His approved introduction identifies he/him pronouns and establishes that he can appear in both Finfolk and human forms.",
+            "The introduction carries the line, “The sea keeps what the surface forgets.” His wider history, abilities, responsibilities, and relationships remain open beyond what the published references confirm."
+          ]
+        },
+        {
+          "title": "Approved design",
+          "paragraphs": [
+            "Neris's human reference uses deep navy and teal hair, blue-green eyes, dark formal clothing with gold embroidery, pearls, and opalescent oceanic jewellery.",
+            "His Finfolk form adds long flowing hair, finned ears, visible scales and fins, and an aquatic tail while preserving the same blue, teal, pearl, silver, and iridescent visual language."
+          ]
+        }
+      ],
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1iRKGt0HNAkUL0ErrguYJ-6YgoGRRdWz-",
+        "folderId": "1MkXO8ZEuzkn4YDAMNp74Ah809LGGXCMC",
+        "title": "9. Neris approved character folder"
+      },
+      "related": ["irdain", "salt-glass", "present-crisis", "bloom-and-thorn"]
+    },
+    {
+      "id": "astraea",
+      "title": "Astraea Marlowe",
+      "category": "Characters",
+      "status": "Confirmed",
+      "kicker": "Harbour Pilot of Vessara",
+      "summary": "Known as Rae, a Dragonkin harbour pilot and navigator from Vessara whose approved references follow her from the waterfront to the Forest Court.",
+      "image": "assets/wiki/characters/headshots/astraea.webp",
+      "imageFull": "assets/wiki/characters/originals/astraea-portrait.png",
+      "imageAlt": "Approved portrait of Astraea Marlowe",
+      "imageNote": "Approved character portrait. Select the image to open it at full resolution.",
+      "portraitSource": {
+        "provider": "google-drive",
+        "fileId": "1PlA7qBeD-8yuMgjUWvc-v4oiSHGPX3wY",
+        "sourceName": "Astraea_portrait.png",
+        "modifiedTime": "2026-12-21T23:36:41.090Z",
+        "md5Checksum": "422cf069e20689bafd155296b88a6802",
+        "sha256": "1e05adb510293b3d256bc604930dc3f54cc66475a844fb51786516588c4a6f8e"
+      },
+      "facts": [
+        { "label": "Canonical full name", "value": "Astraea Marlowe" },
+        { "label": "Also known as", "value": "Rae" },
+        { "label": "Origin", "value": "Vessara, Ardessa" },
+        { "label": "Occupation / role", "value": "Harbour pilot and navigator" },
+        { "label": "Race / kin", "value": "Dragonkin" },
+        { "label": "Pronouns", "value": "She/her" }
+      ],
+      "galleryTitle": "Approved character references",
+      "gallery": [
+        {
+          "title": "Astraea Marlowe, Harbour Pilot of Vessara",
+          "src": "assets/wiki/characters/astraea.webp",
+          "full": "assets/wiki/characters/originals/astraea-introduction.png",
+          "layout": "portrait",
+          "alt": "Approved illustrated introduction sheet for Astraea Marlowe"
+        },
+        {
+          "title": "Astraea Marlowe reference sheet",
+          "src": "assets/wiki/characters/astraea-reference.webp",
+          "full": "assets/wiki/characters/originals/astraea-reference.png",
+          "layout": "portrait",
+          "alt": "Approved turnaround and design reference sheet for Astraea Marlowe"
+        },
+        {
+          "title": "Rae at the Vessara waterfront",
+          "src": "assets/wiki/characters/astraea-waterfront.webp",
+          "full": "assets/wiki/characters/originals/astraea-waterfront.png",
+          "layout": "portrait",
+          "alt": "Approved illustration of Astraea Marlowe at the Vessara waterfront"
+        },
+        {
+          "title": "Rae in the Forest Court",
+          "src": "assets/wiki/characters/astraea-forest-court.webp",
+          "full": "assets/wiki/characters/originals/astraea-forest-court.png",
+          "layout": "portrait",
+          "alt": "Approved illustration of Astraea Marlowe travelling through the Forest Court"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Harbour pilot and navigator",
+          "paragraphs": [
+            "Astraea Marlowe, often called Rae, is a Dragonkin harbour pilot and navigator from Vessara in Ardessa. Her approved introduction gives her the confident assurance, “Trust me, Your Highness. I know a shortcut.”",
+            "The published artwork places her around Vessara's waterfront and travelling through the Forest Court. Her wider history, abilities, and relationships remain open beyond these approved visual references."
+          ]
+        },
+        {
+          "title": "Approved design",
+          "paragraphs": [
+            "Astraea has purple hair with a blue underlayer, dark curved horns, golden eyes, freckles, pointed ears, teal wave tattoos, and a long purple-scaled tail with a finned tip.",
+            "Her practical harbour clothing combines dark travel gear, belts and pouches with a deep teal cloak, gold wave embroidery, a compass-star clasp, and pale blue crystal jewellery."
+          ]
+        }
+      ],
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1iRKGt0HNAkUL0ErrguYJ-6YgoGRRdWz-",
+        "folderId": "1p3RwV3oCX-YI9Fhcvh1BjWaia9KQ3upf",
+        "title": "10. Astraea approved character folder"
+      },
+      "related": ["ardessa", "vessara", "forest-court"]
+    },
+    {
+      "id": "iskra",
+      "title": "Iskra Nehoda",
+      "category": "Characters",
+      "status": "Confirmed",
+      "kicker": "Imperial Vivarium Botanist",
+      "summary": "A human researcher and horticultural specialist from Derzhovar who cultivates citrus in Ternovya's salt-glass-powered vivariums.",
+      "image": "assets/wiki/characters/headshots/iskra.webp",
+      "imageFull": "assets/wiki/characters/originals/iskra-portrait.png",
+      "imageAlt": "Approved portrait of Iskra Nehoda",
+      "imageNote": "Approved character portrait. Select the image to open it at full resolution.",
+      "portraitSource": {
+        "provider": "google-drive",
+        "fileId": "10M5GTKMC7u6kurK9dWDTPHaeKm5mPshO",
+        "sourceName": "Iskra’s Softer Portrait.png",
+        "modifiedTime": "2026-12-22T00:01:32.935Z",
+        "md5Checksum": "1ebc7d27f15215e13573ae7023c7bf43",
+        "sha256": "a8a9b4c28d0a313690768f346484f258ad7f8ad8510035a01e9e8730682d97e6"
+      },
+      "facts": [
+        { "label": "Canonical full name", "value": "Iskra Nehoda" },
+        { "label": "Origin", "value": "Derzhovar, Ternovya" },
+        { "label": "Occupation / role", "value": "Imperial Vivarium Botanist" },
+        { "label": "Specialisation", "value": "Citrus cultivation in northern climates" },
+        { "label": "Race / kin", "value": "Human" },
+        { "label": "Pronouns", "value": "She/they" }
+      ],
+      "galleryTitle": "Approved character references",
+      "gallery": [
+        {
+          "title": "Iskra Nehoda introduction sheet",
+          "src": "assets/wiki/characters/iskra.webp",
+          "full": "assets/wiki/characters/originals/iskra-introduction.png",
+          "layout": "portrait",
+          "alt": "Approved illustrated introduction sheet for Iskra Nehoda"
+        },
+        {
+          "title": "Iskra Nehoda reference sheet",
+          "src": "assets/wiki/characters/iskra-reference.webp",
+          "full": "assets/wiki/characters/originals/iskra-reference.webp",
+          "layout": "wide",
+          "alt": "Approved design reference sheet for Iskra Nehoda"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Imperial Vivarium Botanist",
+          "paragraphs": [
+            "Iskra Nehoda is a human researcher and horticultural specialist working as Ternovya's Imperial Vivarium Botanist in Derzhovar. Her work centres on salt-glass-powered vivariums.",
+            "Her approved specialisation is citrus cultivation in northern climates. The introduction summarises one personal preference with unusual efficiency: “I like oranges.”"
+          ]
+        },
+        {
+          "title": "Approved design",
+          "paragraphs": [
+            "Iskra's published design features silver-white hair gathered into a long braid, red eyes, and dark Ternovyan formalwear edged in deep red.",
+            "Botanical embroidery, red berries, citrus fruit, and greenhouse imagery connect her visual identity directly to her research. Her earlier history, abilities, and wider relationships remain open."
+          ]
+        }
+      ],
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1iRKGt0HNAkUL0ErrguYJ-6YgoGRRdWz-",
+        "folderId": "15MCQOzraZnKDYnxpQPrK4PLDdQCutRQS",
+        "portraitFileId": "10M5GTKMC7u6kurK9dWDTPHaeKm5mPshO",
+        "title": "11. Iskra approved character folder"
+      },
+      "related": ["ternovya", "salt-glass"]
+    },
+    {
+      "id": "tolya",
+      "title": "Tolya Nehoda",
+      "category": "Characters",
+      "status": "Confirmed",
+      "kicker": "Personal Guard of Prince Briar Ternov",
+      "summary": "A Ternovyan military official, trusted friend, and personal guard to Prince Briar Ternov.",
+      "image": "assets/wiki/characters/headshots/tolya.webp",
+      "imageFull": "assets/wiki/characters/originals/tolya-portrait.png",
+      "imageAlt": "Updated approved portrait of Tolya Nehoda",
+      "imageNote": "Updated approved character portrait. Select the image to open it at full resolution.",
+      "portraitSource": {
+        "provider": "google-drive",
+        "fileId": "16CFfUlxH5Fij2fMrx5B8gAU4sTeV1qkW",
+        "sourceName": "Salt Glass Horizon_ Tolya Nehoda.png",
+        "modifiedTime": "2026-12-21T23:36:59.647Z",
+        "md5Checksum": "30fc2dede110f21cd67bd1de90166053",
+        "sha256": "ae3e08754350d509dbbda45e5d86243465daa412f3e2b5ebd7228cfa9746615c"
+      },
+      "facts": [
+        { "label": "Canonical full name", "value": "Tolya Nehoda" },
+        { "label": "Origin", "value": "Derzhovar, Ternovya" },
+        { "label": "Occupation / role", "value": "Personal guard of Prince Briar Ternov and military official" },
+        { "label": "Race / kin", "value": "Human" },
+        { "label": "Pronouns", "value": "He/him" },
+        { "label": "Known relationship", "value": "Trusted military friend of Prince Briar Ternov" }
+      ],
+      "galleryTitle": "Approved character references",
+      "gallery": [
+        {
+          "title": "Tolya Nehoda introduction sheet",
+          "src": "assets/wiki/characters/tolya.webp",
+          "full": "assets/wiki/characters/originals/tolya-introduction.png",
+          "layout": "portrait",
+          "alt": "Approved illustrated introduction sheet for Tolya Nehoda"
+        },
+        {
+          "title": "Tolya Nehoda reference sheet",
+          "src": "assets/wiki/characters/tolya-reference.webp",
+          "full": "assets/wiki/characters/originals/tolya-reference.webp",
+          "layout": "wide",
+          "alt": "Approved design reference sheet for Tolya Nehoda"
+        }
+      ],
+      "sections": [
+        {
+          "title": "At Prince Briar's side",
+          "paragraphs": [
+            "Tolya Nehoda is a human military official from Derzhovar in Ternovya and serves as Prince Briar Ternov's personal guard.",
+            "Briar's approved profile also identifies Tolya as a trusted military friend who sometimes accompanies him as a personal guard. Tolya's own introduction carries the line, “Titles don't change who you are.”"
+          ]
+        },
+        {
+          "title": "Updated approved design",
+          "paragraphs": [
+            "Tolya's updated portrait establishes silver-white hair, red eyes, a black military cap, and a dark uniform with deep red panels, silver hardware, and restrained botanical embroidery.",
+            "His earlier history, military record, abilities, and relationships beyond Prince Briar remain open until supported by further approved material."
+          ]
+        }
+      ],
+      "source": {
+        "provider": "google-drive",
+        "rootFolderId": "1iRKGt0HNAkUL0ErrguYJ-6YgoGRRdWz-",
+        "folderId": "1LwlZjO9Q0KuNc03ZqwxOFXytphM6_eTr",
+        "portraitFileId": "16CFfUlxH5Fij2fMrx5B8gAU4sTeV1qkW",
+        "title": "6. Tolya approved character folder"
+      },
+      "related": ["ternovya", "briar"]
     },
     {
       "id": "claude",
