@@ -231,7 +231,7 @@
     "tags": ["ardessa", "forest court", "forest", "golden light", "visual reference"],
     "usage": "Use as a visual setting reference for scenes at Ardessa's Forest Court.",
     "credit": "Felix Greyson · Salt Glass Horizon",
-    "source": {"provider": "local-filesystem", "relativePath": "Ardessa/Places/Ardessa’s Forest Court in Golden Light.png", "modifiedTime": "2026-11-30T03:20:47.492Z", "sha256": "095193a0652a876800a84466fcb0a3be978103db7a295641635b944a44f9fe83"}
+    "source": {"provider": "local-filesystem", "relativePath": "Forest Court/Places/Ardessa’s Forest Court in Golden Light.png", "modifiedTime": "2026-11-30T03:20:47.492Z", "sha256": "095193a0652a876800a84466fcb0a3be978103db7a295641635b944a44f9fe83"}
   },
   {
     "id": "forest-court-ancient-oak-refuge",
