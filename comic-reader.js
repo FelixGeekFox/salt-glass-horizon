@@ -84,7 +84,7 @@ function preload(index) {
   const page = readerState.volume.pages[index];
   if (!page) return;
   const image = new Image();
-  image.src = page.src;
+  image.src = page.previewSrc || page.src;
 }
 
 function setFrame(frame, pageIndex) {
@@ -98,7 +98,7 @@ function setFrame(frame, pageIndex) {
   frame.figure.dataset.pageIndex = String(pageIndex);
   frame.link.href = page.src;
   frame.link.setAttribute("aria-label", `Open ${page.label} at full resolution`);
-  frame.image.src = page.src;
+  frame.image.src = readerEls.stage.classList.contains("is-actual-size") ? page.src : (page.previewSrc || page.src);
   frame.image.width = page.width;
   frame.image.height = page.height;
   frame.image.alt = `${readerState.volume.series} Volume ${readerState.volume.number}: ${readerState.volume.title}, ${page.label}`;
@@ -279,7 +279,7 @@ function move(direction) {
 
 async function openReader() {
   try {
-    const response = await fetch("assets/comics/manifest.json?v=11");
+    const response = await fetch("assets/comics/manifest.json?v=12");
     if (!response.ok) throw new Error(`Comic library returned ${response.status}`);
     const data = await response.json();
     const requestedVolume = new URLSearchParams(location.search).get("volume") || data.volumes[0]?.id;
@@ -306,6 +306,7 @@ readerEls.next.forEach(button => button.addEventListener("click", () => move(1))
 readerEls.select.addEventListener("change", event => turnTo(Number(event.target.value)));
 readerEls.fit.addEventListener("click", () => {
   const zoomed = readerEls.stage.classList.toggle("is-actual-size");
+  if (readerState.volume) visibleIndexes().forEach((page, i) => setFrame(readerEls.frames[i], page));
   readerEls.fit.setAttribute("aria-pressed", String(zoomed));
   readerEls.fit.textContent = zoomed ? "Fit book" : "Actual size";
 });
