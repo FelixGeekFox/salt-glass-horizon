@@ -32,6 +32,22 @@
       "sourceMd5": "1b64f5ea6fd9f3e3c210e0699bfe52dc",
       "asset": "assets/wiki/realm-cards/forest-court-20261231.webp",
       "sha256": "9deb38a4ade1dfedef9bba755819052e368b8462259858c61e78e91050bd6971"
+    },
+    {
+      "realm": "osyris",
+      "sourceFileId": "1aavu9hbBNd6FK1t1Y4cXDyUINR9UAozJ",
+      "sourceName": "Terraced Oasis City at Sunset-6.png",
+      "sourceMd5": "295f43ba953d523c8d5c5a4f7ed11309",
+      "asset": "assets/wiki/realm-cards/osyris-20270102.webp",
+      "sha256": "703a51f74be57096b6ea609616785056f26f617869ab388bc20d04653f7e6eb5"
+    },
+    {
+      "realm": "yunara",
+      "sourceFileId": "1sQd4s-idWPr4hImdqGs4toNaE0F5bVS5",
+      "sourceName": "Through the Torii to the Misty Valley-5.png",
+      "sourceMd5": "ec9d8a60b0028f7dd51045128db3f5f9",
+      "asset": "assets/wiki/realm-cards/yunara-20270102.webp",
+      "sha256": "a6f6cd1a266d363a22745d0110dd58197491fb6713ff9bb4bbfd714583db3de2"
     }
   ]
 }
