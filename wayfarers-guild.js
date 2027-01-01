@@ -54,8 +54,8 @@
     if (art.credit && !decorative) figure.append(make('figcaption', 'guild-credit', art.credit));
     return figure;
   }
-  let viewer;
-  function openArtwork(art) {
+  let viewer, viewerOpener;
+  function openArtwork(art, opener = document.activeElement) {
     if (!viewer) {
       viewer = make('dialog', 'guild-viewer');
       viewer.setAttribute('aria-label', 'Expanded illustration');
@@ -63,6 +63,9 @@
       close.type = 'button';
       close.addEventListener('click', () => viewer.close());
       viewer.append(close, make('div', 'guild-viewer-content'));
+      viewer.addEventListener('close', () => {
+        if (viewerOpener?.isConnected) viewerOpener.focus({ preventScroll: true });
+      });
       // Keep the global navigation's Escape handler from moving modal focus.
       viewer.addEventListener('keydown', event => { if (event.key === 'Escape') event.stopPropagation(); });
       viewer.addEventListener('click', event => { if (event.target === viewer) viewer.close(); });
@@ -73,9 +76,25 @@
     image.alt = art.alt || '';
     const content = viewer.querySelector('.guild-viewer-content');
     content.replaceChildren(image);
+    viewer.setAttribute('aria-label', art.title || 'Expanded illustration');
+    viewer.classList.toggle('guild-invitation-viewer', Boolean(art.invitation));
+    if (art.invitation) content.append(document.querySelector('[data-guild-invitation-text]').content.cloneNode(true));
     if (art.credit) content.append(make('p', 'guild-credit', art.credit));
+    viewerOpener = opener;
     viewer.showModal();
   }
+  const invitation = root.querySelector('[data-guild-invitation]');
+  invitation?.addEventListener('click', event => {
+    if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    if (typeof HTMLDialogElement === 'undefined' || !HTMLDialogElement.prototype.showModal) return;
+    event.preventDefault();
+    openArtwork({
+      src: invitation.href,
+      title: 'Invitation to the Wayfarer’s Guild',
+      alt: 'A parchment invitation decorated with gold compass stars, a red wax seal, and a glowing portal above Ardessa’s harbour. The complete letter is available under Read the invitation text.',
+      invitation: true
+    }, invitation);
+  });
   function expandable(item, kind) {
     const details = make('details', `guild-card guild-${kind}`);
     details.id = item.id;

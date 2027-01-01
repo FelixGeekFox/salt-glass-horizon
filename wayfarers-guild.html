@@ -7,8 +7,8 @@
   <link rel="icon" href="assets/site/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="home.css?v=2"><link rel="stylesheet" href="wayfarers-guild.css?v=10">
-  <script src="navigation.js?v=8" defer></script><script src="wayfarers-guild.js?v=8" defer></script>
+  <link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="home.css?v=2"><link rel="stylesheet" href="wayfarers-guild.css?v=11">
+  <script src="navigation.js?v=8" defer></script><script src="wayfarers-guild.js?v=9" defer></script>
   <link rel="alternate" type="application/rss+xml" title="Wayfarer’s Guild Challenges" href="guild-challenges.xml">
 
 </head>
@@ -32,7 +32,7 @@
       <blockquote>Every world has a doorway.</blockquote>
       <p>Your character doesn't need to come from Ardessa to visit the Guild. Bring an existing OC, a character from your own universe or someone you've only just imagined.</p>
       <p>Stay for an adventure, answer a single challenge or simply enjoy the stories. There's no membership requirement, ongoing commitment or expectation to know the lore.</p>
-      <p>The portal is always open.</p>
+      <p><a href="assets/wayfarers-guild/invitation-portrait.png" data-guild-invitation aria-haspopup="dialog">The portal is always open and you're invited.</a></p>
     </section>
       <nav class="guild-navigation" aria-label="Explore the Wayfarer’s Guild" data-guild-navigation>
         <a class="guild-nav-button" href="#wayfarers"><img src="assets/wayfarers-guild/navigation/meet-the-wayfarers-display.webp" alt="Meet the Wayfarers" width="1080" height="396"></a>
@@ -71,6 +71,21 @@
     </aside>
     <nav class="guild-return" aria-label="Return navigation"><a href="index.html">Back to home</a><a href="wiki.html">Back to Wiki</a><a href="lore.html?focus=search">Find an Entry</a><a href="#welcome">Back to top ↑</a></nav>
   </main>
+  <template data-guild-invitation-text>
+    <details class="guild-invitation-text">
+      <summary>Read the invitation text</summary>
+      <h2>Wayfarer’s Guild — Ardessa</h2>
+      <p>Dear Traveller,</p>
+      <p>We’ve kept a place for you at our table.</p>
+      <p>Here in Ardessa, the Wayfarer’s Guild guards a portal between worlds. Today, we’re opening it for you.</p>
+      <p>Come share a story from home, take a quest from the board, or simply sit by the fire and listen. Stay for an evening or a lifetime. The choice is yours.</p>
+      <p>When you’re ready, show this letter at the gate. Tiandra will see you through.</p>
+      <p>Under different skies, with the same purpose,</p>
+      <p>The Wayfarer’s Guild</p>
+      <p>P.S. If you’re going to the library, could you take a book back for me? I’m still banned.</p>
+      <p>Ygarr</p>
+    </details>
+  </template>
   <footer class="home-gateway-footer"><p><strong>Salt Glass Horizon</strong></p></footer>
 </body>
 </html>
