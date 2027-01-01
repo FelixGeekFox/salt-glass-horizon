@@ -59,8 +59,9 @@
     if (!viewer) {
       viewer = make('dialog', 'guild-viewer');
       viewer.setAttribute('aria-label', 'Expanded illustration');
-      const close = make('button', 'guild-button guild-viewer-close', 'Close illustration');
+      const close = make('button', 'guild-button guild-viewer-close', '×');
       close.type = 'button';
+      close.setAttribute('aria-label', 'Close illustration');
       close.addEventListener('click', () => viewer.close());
       viewer.append(close, make('div', 'guild-viewer-content'));
       viewer.addEventListener('close', () => {
