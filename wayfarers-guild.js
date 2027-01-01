@@ -109,7 +109,7 @@
         view.type = 'button';
         view.addEventListener('click', () => openArtwork(data.art[item.art || item.id]));
         body.append(view);
-      } else body.append(artwork(item.art || item.id, { expandable: true }));
+      } else if (kind !== 'profile') body.append(artwork(item.art || item.id, { expandable: true }));
     }
     if (item.notice) { body.append(make('h3', '', 'Library Notice'), make('blockquote', '', item.notice)); }
     for (const section of item.sections || []) {
@@ -187,7 +187,7 @@
     revealHash();
     window.addEventListener('hashchange', revealHash);
   }
-  fetch('wayfarers-guild-data.json?v=2')
+  fetch('wayfarers-guild-data.json?v=3')
     .then(response => { if (!response.ok) throw new Error('Guild data unavailable'); return response.json(); })
     .then(value => { data = value; render(); })
     .catch(() => {

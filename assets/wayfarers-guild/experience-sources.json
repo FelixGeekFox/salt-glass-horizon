@@ -235,6 +235,17 @@
         1086,
         1448
       ]
+    },
+    {
+      "path": "assets/wayfarers-guild/tiandra-blossoms.png",
+      "origin": "Approved Drive artwork supplied by Felix for the Tiandra dropdown",
+      "sourceFileId": "1dHr37uvIz6uyHb50EImMMErJAIhMQ1kL",
+      "sourceMd5": "1508cd408245fdb09324b84ee64ee74b",
+      "sha256": "65c8118afd482e9ba3934c79cda4a55a53bb7d9417c5551eff54d9aff3e4f9e9",
+      "dimensions": [
+        1122,
+        1402
+      ]
     }
   ]
 }

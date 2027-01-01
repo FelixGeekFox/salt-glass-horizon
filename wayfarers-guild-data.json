@@ -153,6 +153,13 @@
       "width": 1086,
       "height": 1448,
       "sourceId": "1R4jlUPGKHBMX3bUhmv2qsVuwnvw9IRzq"
+    },
+    "tiandra-blossoms": {
+      "src": "assets/wayfarers-guild/tiandra-blossoms.png",
+      "alt": "Tiandra, an orange dragonborn with a turquoise pendant, beneath pink blossoms.",
+      "width": 1122,
+      "height": 1402,
+      "sourceId": "1dHr37uvIz6uyHb50EImMMErJAIhMQ1kL"
     }
   },
   "navigation": [
@@ -256,7 +263,9 @@
           ]
         }
       ],
-      "gallery": [],
+      "gallery": [
+        "tiandra-blossoms"
+      ],
       "note": "Further background, relationships and reference sheets are still to be added."
     }
   ],
