@@ -53,7 +53,8 @@ class GuildFeedTests(unittest.TestCase):
     def test_rss_html_escape_dates_and_idempotence(self):
         posts = feed.parse_posts(self.listing(self.post), 'VerifiedAuthor')
         posts.append(dict(id='seed', title='Undated seed', url='https://www.reddit.com/r/PromptPunks/comments/seed/test/', published=None))
-        data = dict(source=dict(status='blocked'), posts=posts)
+        data = dict(source=dict(status='blocked'), posts=posts,
+                    board=dict(postId='abc123', title=self.post['title'], poster=None))
         with tempfile.TemporaryDirectory() as tmp, patch.object(feed, 'ROOT', Path(tmp)):
             page = Path(tmp) / 'wayfarers-guild.html'
             page.write_text('<head></head><div class="guild-grid" data-guild-quests></div>', encoding='utf-8')
@@ -68,6 +69,9 @@ class GuildFeedTests(unittest.TestCase):
             self.assertEqual(items[0].findtext('guid'), 'reddit:t3_abc123')
             self.assertIsNotNone(items[0].find('pubDate'))
             self.assertIsNone(items[1].find('pubDate'))
+            self.assertEqual(first.count(b'<article '), 1)
+            self.assertNotIn(b'Undated seed', first)
+            self.assertIn(b'Undated seed', (Path(tmp) / 'guild-challenges.xml').read_bytes())
 
 
 if __name__ == '__main__':

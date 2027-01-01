@@ -3,6 +3,10 @@
 `data/guild-challenges.json` is the single curated source. Run
 `python scripts/guild_feed.py` to regenerate the static RSS and the marked section
 of `wayfarers-guild.html`. No JavaScript or Reddit embedding is needed to read it.
+The visible board is manually pinned by `board.postId` to A Portal Home.
+Scheduled discovery may add RSS entries but must never add visible cards.
+Starter prompts and random quest selection are removed. A poster is included
+only when its exact approved source is available.
 
 The scheduled workflow checks the latest 100 public r/PromptPunks posts every six
 hours. This bounded window is not a historical backfill. It only accepts the

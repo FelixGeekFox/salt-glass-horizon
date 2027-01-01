@@ -17,7 +17,6 @@
   };
   const paragraphs = (parent, values = []) => values.forEach(value => parent.append(make('p', '', value)));
   let data;
-  let lastQuest = -1;
   let lastAdvice = -1;
   const randomIndex = (length, previous) => {
     if (length < 2) return 0;
@@ -159,21 +158,10 @@
       anchor.append(artwork(item.art, { decorative: true }), make('span', '', item.title));
       return anchor;
     }));
-    for (const [key, kind] of [['locations', 'location'], ['profiles', 'profile'], ['quests', 'quest'], ['destinations', 'destination'], ['archives', 'archive']]) {
+    for (const [key, kind] of [['locations', 'location'], ['profiles', 'profile'], ['destinations', 'destination'], ['archives', 'archive']]) {
       root.querySelector(`[data-guild-${key}]`).replaceChildren(...data[key].map(item => expandable(item, kind)));
     }
     root.querySelector('[data-guild-portal]').replaceChildren(artwork('portal', { expandable: true }));
-    const random = root.querySelector('[data-guild-random]');
-    random.disabled = !data.quests.length;
-    random.addEventListener('click', () => {
-      lastQuest = randomIndex(data.quests.length, lastQuest);
-      const item = data.quests[lastQuest];
-      const selected = document.getElementById(item.id);
-      selected.open = true;
-      selected.querySelector('summary').focus({ preventScroll: true });
-      selected.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
-      root.querySelector('[data-guild-quest-status]').textContent = `Your quest: ${item.title}. ${item.prompt}`;
-    });
     const advice = root.querySelector('[data-guild-advice]');
     advice.disabled = !data.advice.length;
     if (data.art['chibi-ygarr']) advice.prepend(artwork('chibi-ygarr', { decorative: true }));

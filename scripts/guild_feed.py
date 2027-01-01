@@ -89,18 +89,14 @@ def render(data):
         ET.SubElement(channel, key).text = value
     ET.SubElement(channel, '{http://www.w3.org/2005/Atom}link',
                   href=BASE + 'guild-challenges.xml', rel='self', type='application/rss+xml')
-    rows = []
     for p in data['posts']:
         item = ET.SubElement(channel, 'item')
         ET.SubElement(item, 'title').text = p['title']
         ET.SubElement(item, 'link').text = p['url']
         ET.SubElement(item, 'guid', isPermaLink='false').text = 'reddit:t3_' + p['id']
-        date = ''
         if p['published']:
             dt = datetime.fromisoformat(p['published'])
             ET.SubElement(item, 'pubDate').text = format_datetime(dt)
-            date = f' <time datetime="{escape(p["published"], quote=True)}">{dt:%d %b %Y}</time>'
-        rows.append(f'<li><a href="{escape(p["url"], quote=True)}">{escape(p["title"])}</a>{date}</li>')
     ET.indent(rss)
     (ROOT / 'guild-challenges.xml').write_bytes(ET.tostring(rss, encoding='utf-8', xml_declaration=True) + b'\n')
     status = {
@@ -108,12 +104,27 @@ def render(data):
         'empty': 'The latest check found no matching posts. Previously listed challenges remain available.',
         'blocked': 'Automatic checks are scheduled, but Reddit is currently unavailable to the updater. Curated challenge links remain available.'
     }[data['source']['status']]
+    # Visible board selection is manual. Discovery updates RSS, never this selection.
+    board = data['board']
+    selected = next(p for p in data['posts'] if p['id'] == board['postId'])
+    poster = board.get('poster')
+    art = ''
+    if poster:
+        src = poster['src']
+        if not re.fullmatch(r'assets/wayfarers-guild/[a-z0-9-]+\.(png|jpg|webp)', src):
+            raise ValueError('Poster must be a local approved Guild asset')
+        art = (f'<figure class="guild-art"><a href="{escape(src, quote=True)}" aria-label="View full A Portal Home poster">'
+               f'<img src="{escape(src, quote=True)}" alt="{escape(poster["alt"], quote=True)}" '
+               f'width="{int(poster["width"])}" height="{int(poster["height"])}" loading="lazy"></a></figure>')
+    card = ('<article class="guild-card guild-challenge" id="a-portal-home">' + art
+            + '<div class="guild-card-body"><h3>' + escape(board['title']) + '</h3>'
+            + '<a class="guild-button" href="' + escape(selected['url'], quote=True)
+            + '">Open the challenge on Reddit</a></div></article>')
     block = '\n'.join([START,
         '<section id="latest-challenges" aria-labelledby="latest-challenges-title">',
-        '<h3 id="latest-challenges-title">Latest Guild Challenges</h3>',
-        '<p>Follow the adventures on r/PromptPunks and open a post to join in.</p>',
+        '<h3 id="latest-challenges-title" class="sr-only">Current Guild Challenge</h3>',
+        card,
         '<p><a class="guild-button" href="guild-challenges.xml">Subscribe via RSS</a></p>',
-        '<ul>' + ''.join(rows) + '</ul>',
         '<p class="guild-note">' + status + '</p>', '</section>', END])
     page = ROOT / 'wayfarers-guild.html'
     html = page.read_text(encoding='utf-8')

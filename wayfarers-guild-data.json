@@ -269,56 +269,6 @@
       "note": "Further background, relationships and reference sheets are still to be added."
     }
   ],
-  "quests": [
-    {
-      "id": "overdue",
-      "title": "Overdue",
-      "symbol": "📚",
-      "prompt": "What would your character borrow from the Guild library?",
-      "art": "library",
-      "note": "Guild illustration accompanying this prompt; original community challenge artwork is still to be added."
-    },
-    {
-      "id": "small-problem",
-      "title": "A Small Problem",
-      "symbol": "🐉",
-      "prompt": "A baby dragon has followed you home. What now?",
-      "art": "guildhall",
-      "note": "Guild illustration accompanying this prompt; original community challenge artwork is still to be added."
-    },
-    {
-      "id": "affordable",
-      "title": "Suspiciously Affordable",
-      "symbol": "💰",
-      "prompt": "Would you purchase the obviously cursed sword?",
-      "art": "compass",
-      "note": "Guild illustration accompanying this prompt; original community challenge artwork is still to be added."
-    },
-    {
-      "id": "delivery",
-      "title": "Special Delivery",
-      "symbol": "📦",
-      "prompt": "Tiandra needs something delivered across dimensions.",
-      "art": "invitation",
-      "note": "Guild illustration accompanying this prompt; original community challenge artwork is still to be added."
-    },
-    {
-      "id": "uncharted",
-      "title": "Uncharted Territory",
-      "symbol": "🌿",
-      "prompt": "Introduce a creature native to your world.",
-      "art": "portal",
-      "note": "Guild illustration accompanying this prompt; original community challenge artwork is still to be added."
-    },
-    {
-      "id": "first-round",
-      "title": "First Round's On Us",
-      "symbol": "🍺",
-      "prompt": "What does your character order at the tavern?",
-      "art": "great-hall",
-      "note": "Guild illustration accompanying this prompt; original community challenge artwork is still to be added."
-    }
-  ],
   "destinations": [
     {
       "id": "candlekeep",
