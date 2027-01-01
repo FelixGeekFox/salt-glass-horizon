@@ -1,0 +1,236 @@
+{
+  "sourceProvenance": "source-manifest.json",
+  "method": "Uniform scaling only; premultiplied-alpha Lanczos; color-only UnsharpMask radius 0.6, percent 20, threshold 3 on upscales; lossless WebP. All nonzero-alpha pixels retained. Originals unchanged.",
+  "normalization": "Equal painted-frame area at alpha >=128; centered on identical transparent 1080x396 canvases. Original frame aspect ratios preserved.",
+  "targetFrameArea": 286000,
+  "assets": [
+    {
+      "source": "assets/wayfarers-guild/navigation/meet-the-wayfarers.webp",
+      "sourceSha256": "7f1810d5de615de75cf69cb650eb43ad7ed0e9c98e849b4e49ced8e00c5472e1",
+      "sourceDimensions": [
+        360,
+        132
+      ],
+      "sourceFrameAlpha128": [
+        3,
+        13,
+        357,
+        119
+      ],
+      "scale": 2.760758722142277,
+      "resampledDimensions": [
+        994,
+        364
+      ],
+      "path": "assets/wayfarers-guild/navigation/meet-the-wayfarers-display.webp",
+      "dimensions": [
+        1080,
+        396
+      ],
+      "frameAlpha128": [
+        51,
+        51,
+        1029,
+        345
+      ],
+      "allAlphaBounds": [
+        43,
+        41,
+        1037,
+        355
+      ],
+      "sha256": "5a7466bd1eccb9b7c24e829dd9a3808a318caa54eca70876cfe35044904ecf2a",
+      "bytes": 253202
+    },
+    {
+      "source": "assets/wayfarers-guild/navigation/quest-board.webp",
+      "sourceSha256": "e2c578bec2aee2013e50b2dbecaa86f11b0dc1a6fda82e90ce0db52c238dd722",
+      "sourceDimensions": [
+        360,
+        132
+      ],
+      "sourceFrameAlpha128": [
+        3,
+        13,
+        357,
+        119
+      ],
+      "scale": 2.760758722142277,
+      "resampledDimensions": [
+        994,
+        364
+      ],
+      "path": "assets/wayfarers-guild/navigation/quest-board-display.webp",
+      "dimensions": [
+        1080,
+        396
+      ],
+      "frameAlpha128": [
+        51,
+        51,
+        1029,
+        344
+      ],
+      "allAlphaBounds": [
+        43,
+        43,
+        1037,
+        355
+      ],
+      "sha256": "476ed53223f18de846fd584b35d99a87bf353a01c048269d7241607e80010fe4",
+      "bytes": 199788
+    },
+    {
+      "source": "assets/wayfarers-guild/navigation/explore-the-guild.webp",
+      "sourceSha256": "cb08ccad4f8abdf1fa209e27e07645f4e123077446cd791d48cf1d289bda9f14",
+      "sourceDimensions": [
+        360,
+        132
+      ],
+      "sourceFrameAlpha128": [
+        3,
+        13,
+        357,
+        119
+      ],
+      "scale": 2.760758722142277,
+      "resampledDimensions": [
+        994,
+        364
+      ],
+      "path": "assets/wayfarers-guild/navigation/explore-the-guild-display.webp",
+      "dimensions": [
+        1080,
+        396
+      ],
+      "frameAlpha128": [
+        51,
+        52,
+        1029,
+        344
+      ],
+      "allAlphaBounds": [
+        43,
+        43,
+        1037,
+        352
+      ],
+      "sha256": "388ea833d30f1c09fd8f8ab7623c10dd0d183fe869215f6d953beff51e8a1390",
+      "bytes": 232740
+    },
+    {
+      "source": "assets/wayfarers-guild/navigation/ygarrs-wisdom.webp",
+      "sourceSha256": "fe6783d95ce8451166525743d13f2fc6d0e4e8d69f25088ec8a1a9c2013dcb67",
+      "sourceDimensions": [
+        360,
+        132
+      ],
+      "sourceFrameAlpha128": [
+        3,
+        13,
+        357,
+        120
+      ],
+      "scale": 2.7478276968519464,
+      "resampledDimensions": [
+        989,
+        363
+      ],
+      "path": "assets/wayfarers-guild/navigation/ygarrs-wisdom-display.webp",
+      "dimensions": [
+        1080,
+        396
+      ],
+      "frameAlpha128": [
+        54,
+        51,
+        1027,
+        345
+      ],
+      "allAlphaBounds": [
+        46,
+        43,
+        1035,
+        352
+      ],
+      "sha256": "e8c8a5f88b9a8c38b17bf335addd6e8553d6663f839633c32aacfd64f899c9f6",
+      "bytes": 220462
+    },
+    {
+      "source": "assets/wayfarers-guild/navigation/sgh_wiki_reddit_chibi.png",
+      "sourceSha256": "191e8cf5493bf4e2e0a48858af53bc2465af6bb0cfb3543090afca5b2ea2c172",
+      "sourceDimensions": [
+        360,
+        132
+      ],
+      "sourceFrameAlpha128": [
+        9,
+        20,
+        351,
+        112
+      ],
+      "scale": 3.014921784877606,
+      "resampledDimensions": [
+        1085,
+        398
+      ],
+      "path": "assets/wayfarers-guild/navigation/reddit-display.webp",
+      "dimensions": [
+        1080,
+        396
+      ],
+      "frameAlpha128": [
+        24,
+        59,
+        1057,
+        338
+      ],
+      "allAlphaBounds": [
+        15,
+        50,
+        1066,
+        347
+      ],
+      "sha256": "b813d67b241d19300018b2613fc4c216e6b9b43b36af4f172502ca3881d765ee",
+      "bytes": 200426
+    },
+    {
+      "source": "assets/wayfarers-guild/assets-link.png",
+      "sourceSha256": "b0dd68d18bd1e9d0b7adbeefc541a03a2de98c437f0c9103f6b455a1664e8ad7",
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "sourceFrameAlpha128": [
+        32,
+        59,
+        2139,
+        645
+      ],
+      "scale": 0.48128457260096996,
+      "resampledDimensions": [
+        1045,
+        348
+      ],
+      "path": "assets/wayfarers-guild/navigation/guild-assets-display.webp",
+      "dimensions": [
+        1080,
+        396
+      ],
+      "frameAlpha128": [
+        34,
+        57,
+        1047,
+        339
+      ],
+      "allAlphaBounds": [
+        31,
+        29,
+        1054,
+        365
+      ],
+      "sha256": "815bd3704afcea73a93cfe68b1ba43a82a7ad76f7c65fe80be6e81fd08cf571f",
+      "bytes": 300088
+    }
+  ]
+}
