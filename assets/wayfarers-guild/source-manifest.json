@@ -1,0 +1,30 @@
+{
+  "updated": "2027-01-02",
+  "approvedBy": "Felix; supplied card and button links",
+  "assets": [
+    {
+      "role": "card",
+      "sourceFileId": "1ByZ_MI_gg5pi8aLeM3EGGHVHFQGvuR-n",
+      "sourceName": "file_00000000165091faa62bf2f6b7ec7e2f.png",
+      "sourceMd5": "290db5058e88d23ff0bf1724d1b81d84",
+      "sourceSha256": "6715ce00d87ab78a6eb4302b43d0e978df3762ef43e9d572c5c837f28372328f",
+      "path": "assets/wayfarers-guild/card-20270102.webp",
+      "width": 1254,
+      "height": 1254,
+      "conversion": "Lossless WebP, native dimensions and alpha preserved; no crop",
+      "sha256": "444850c4c46beb6f7cf9c4d2a46a32ae276246625eb4afeebd66e0ee5608fd23"
+    },
+    {
+      "role": "button",
+      "sourceFileId": "1aBqKUmAhEnc1kDJhj2T9S1TsKilXjILk",
+      "sourceName": "file_00000000ea7c91fa88a413842dbf5341.png",
+      "sourceMd5": "7f141d81ed3c9f1009cd0ace705c55d9",
+      "sourceSha256": "11e0194e937f1dee87b81f81b70952ff0df4b9d9d17d2853243b4b53aa8b4dea",
+      "path": "assets/wayfarers-guild/button-20270102.webp",
+      "width": 2172,
+      "height": 724,
+      "conversion": "Lossless WebP, native dimensions and alpha preserved; no crop",
+      "sha256": "3c8103b5d3346712667d70d1f9a80074032733cbb70ab13c4a43dba0ab6afca0"
+    }
+  ]
+}
