@@ -146,6 +146,13 @@
       "width": 1254,
       "height": 1254,
       "credit": "New illustration created with OpenAI image generation for this Guild page."
+    },
+    "ygarr-with-kitten": {
+      "src": "assets/wayfarers-guild/ygarr-with-kitten.png",
+      "alt": "Ygarr in brass goggles with a sleeping orange kitten on his head, beneath pink blossoms.",
+      "width": 1086,
+      "height": 1448,
+      "sourceId": "1R4jlUPGKHBMX3bUhmv2qsVuwnvw9IRzq"
     }
   },
   "navigation": [
@@ -231,7 +238,9 @@
           ]
         }
       ],
-      "gallery": [],
+      "gallery": [
+        "ygarr-with-kitten"
+      ],
       "note": "Further background, relationships and reference sheets are still to be added."
     },
     {

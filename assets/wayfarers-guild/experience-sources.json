@@ -224,6 +224,17 @@
         1254,
         1254
       ]
+    },
+    {
+      "path": "assets/wayfarers-guild/ygarr-with-kitten.png",
+      "origin": "Approved Drive artwork collection; identified by Felix as Ygarr illustration",
+      "sourceFileId": "1R4jlUPGKHBMX3bUhmv2qsVuwnvw9IRzq",
+      "sourceMd5": "8ab3b6e80c0626fa122eb7a1b1ccef0b",
+      "sha256": "2d2fd64d85d9f7f16ec0ce47129c604da0d198a4325f9022348af7abf6da92a1",
+      "dimensions": [
+        1086,
+        1448
+      ]
     }
   ]
 }

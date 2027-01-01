@@ -103,7 +103,14 @@
     if (item.prompt) body.append(make('p', 'guild-prompt', item.prompt));
     paragraphs(body, item.paragraphs);
     if (item.scenario) body.append(make('p', '', item.scenario));
-    if (data.art[item.art || item.id]) body.append(artwork(item.art || item.id, { expandable: true }));
+    if (data.art[item.art || item.id]) {
+      if (kind === 'location') {
+        const view = make('button', 'guild-button guild-location-view', `View full illustration: ${item.title}`);
+        view.type = 'button';
+        view.addEventListener('click', () => openArtwork(data.art[item.art || item.id]));
+        body.append(view);
+      } else body.append(artwork(item.art || item.id, { expandable: true }));
+    }
     if (item.notice) { body.append(make('h3', '', 'Library Notice'), make('blockquote', '', item.notice)); }
     for (const section of item.sections || []) {
       body.append(make('h3', '', section.title));
@@ -180,7 +187,7 @@
     revealHash();
     window.addEventListener('hashchange', revealHash);
   }
-  fetch('wayfarers-guild-data.json?v=1')
+  fetch('wayfarers-guild-data.json?v=2')
     .then(response => { if (!response.ok) throw new Error('Guild data unavailable'); return response.json(); })
     .then(value => { data = value; render(); })
     .catch(() => {
