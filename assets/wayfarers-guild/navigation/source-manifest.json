@@ -1,0 +1,63 @@
+{
+  "updated": "2027-01-02",
+  "approval": "Felix supplied originals and requested consolidated six-link navigation",
+  "assets": [
+    {
+      "sourceFileId": "1eEgA8ZxERWu1DazXC8Iz7vR0Skt_aC1F",
+      "sourceName": "meet-the-wayfarers.webp",
+      "sourceMd5": "9e7c78ae3738baaace8b06bdd16d0679",
+      "sourceSha256": "7f1810d5de615de75cf69cb650eb43ad7ed0e9c98e849b4e49ced8e00c5472e1",
+      "path": "assets/wayfarers-guild/navigation/meet-the-wayfarers.webp",
+      "width": 360,
+      "height": 132,
+      "conversion": "None; original bytes, dimensions and alpha preserved"
+    },
+    {
+      "sourceFileId": "1aFxeOwpxzy8M44TpN3n-Wp08w1hBB2Cq",
+      "sourceName": "quest-board.webp",
+      "sourceMd5": "1d4461c9fc5758ca3243970d4b126f41",
+      "sourceSha256": "e2c578bec2aee2013e50b2dbecaa86f11b0dc1a6fda82e90ce0db52c238dd722",
+      "path": "assets/wayfarers-guild/navigation/quest-board.webp",
+      "width": 360,
+      "height": 132,
+      "conversion": "None; original bytes, dimensions and alpha preserved"
+    },
+    {
+      "sourceFileId": "1ES3aW9GSMqfSXttbnHe7C0sHpvNPoRdl",
+      "sourceName": "explore-the-guild.webp",
+      "sourceMd5": "8443f9c1e19ef3e98c3e0b049fa3ab41",
+      "sourceSha256": "cb08ccad4f8abdf1fa209e27e07645f4e123077446cd791d48cf1d289bda9f14",
+      "path": "assets/wayfarers-guild/navigation/explore-the-guild.webp",
+      "width": 360,
+      "height": 132,
+      "conversion": "None; original bytes, dimensions and alpha preserved"
+    },
+    {
+      "sourceFileId": "1NqnkuMyH0GGbfWkB608XBW9dEJ7QfDH9",
+      "sourceName": "ygarrs-wisdom.webp",
+      "sourceMd5": "eba8ad1e32645675d9c69e4e54a2f354",
+      "sourceSha256": "fe6783d95ce8451166525743d13f2fc6d0e4e8d69f25088ec8a1a9c2013dcb67",
+      "path": "assets/wayfarers-guild/navigation/ygarrs-wisdom.webp",
+      "width": 360,
+      "height": 132,
+      "conversion": "None; original bytes, dimensions and alpha preserved"
+    },
+    {
+      "sourceFileId": "17s5NtrnnBlFYc_QfoN6xsu8tKRGY9URm",
+      "sourceName": "sgh_wiki_reddit_chibi.png",
+      "sourceMd5": "d50c31cd52ec5505c2921dc62827e69b",
+      "sourceSha256": "191e8cf5493bf4e2e0a48858af53bc2465af6bb0cfb3543090afca5b2ea2c172",
+      "path": "assets/wayfarers-guild/navigation/sgh_wiki_reddit_chibi.png",
+      "width": 360,
+      "height": 132,
+      "conversion": "None; original bytes, dimensions and alpha preserved"
+    }
+  ],
+  "existingAsset": {
+    "path": "assets/wayfarers-guild/assets-link.png",
+    "sourceFileId": "1Hk1YOKkbi5PawLa3FZu2BmP3ELHXd4dH",
+    "sourceMd5": "a32f736c2a647e62198f26e97ea7f632",
+    "provenance": "assets/wayfarers-guild/assets-link-source.json",
+    "change": "Moved existing exact image from bottom CTA into top navigation; no conversion"
+  }
+}

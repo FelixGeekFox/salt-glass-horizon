@@ -146,11 +146,6 @@
   }
   function render() {
     root.querySelector('[data-guild-banner]').replaceChildren(artwork('banner'));
-    root.querySelector('[data-guild-navigation]').replaceChildren(...data.navigation.map(item => {
-      const anchor = link('', `#${item.id}`, 'guild-nav-card');
-      anchor.append(artwork(item.art, { decorative: true }), make('span', '', item.title));
-      return anchor;
-    }));
     for (const [key, kind] of [['locations', 'location'], ['profiles', 'profile']]) {
       root.querySelector(`[data-guild-${key}]`).replaceChildren(...data[key].map(item => expandable(item, kind)));
     }
