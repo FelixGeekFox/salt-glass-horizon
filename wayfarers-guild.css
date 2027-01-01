@@ -19,7 +19,7 @@
 .guild-art img{width:100%;height:auto;display:block}
 .guild-art-pending{min-height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:radial-gradient(ellipse at center,#2d2750,#141c36);color:#c8bdd9;font-size:.8rem}
 .guild-art-mark{font-size:2.6rem;color:#d7b779}
-.guild-navigation{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.guild-navigation{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .guild-nav-card{text-decoration:none;border:1px solid #a98b51;background:#171b35;overflow:hidden;box-shadow:0 8px 24px #0004;transition:transform .2s,border-color .2s}
 .guild-nav-card:hover{transform:translateY(-4px);border-color:#ffe2a4}
 .guild-nav-card .guild-art{height:150px;background:radial-gradient(ellipse,#3a2b5a,#121b30)}
@@ -70,11 +70,6 @@
 .guild-actions,.guild-return{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}
 .guild-return{padding:40px 0 0;font-size:.85rem}
 .guild-return a{padding:10px;text-underline-offset:5px}
-.guild-advice{max-width:460px;margin:44px 0 0 auto;padding:22px;border:1px solid #b99c5b50;border-radius:12px;background:#171b35;text-align:center}
-.guild-advice .guild-button{flex-direction:column}
-.guild-advice .guild-art{max-width:100px}
-.guild-advice p:empty{display:none}
-.guild-advice p{font-family:var(--serif);font-size:1.35rem}
 .guild-image-button{display:block;width:100%;padding:0;border:0;background:transparent;cursor:zoom-in;color:inherit}
 .guild-viewer{max-width:min(1100px,94vw);max-height:94vh;padding:18px;border:1px solid #d3b477;background:#0c142a;color:#fff3dc}
 .guild-viewer::backdrop{background:#030614e8}
@@ -86,3 +81,11 @@
 @media(max-width:900px){.guild-navigation{grid-template-columns:repeat(2,minmax(0,1fr))}.guild-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.guild-portal-layout{grid-template-columns:1fr}.guild-portal-art .guild-art img{max-height:290px}}
 @media(max-width:580px){.guild-page{padding:115px 18px 32px}.guild-banner{margin-inline:-18px}.guild-grid{grid-template-columns:1fr}.guild-navigation{gap:12px}.guild-nav-card .guild-art{height:110px}.guild-nav-card>span{font-size:.8rem;padding:14px 6px}.guild-section{padding:52px 0}.guild-quest-board{margin:0;padding:40px 12px}.guild-advice{margin-inline:auto}.guild-card summary>.guild-art{aspect-ratio:3/2}.guild-profile summary>.guild-art{aspect-ratio:1/1}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.guild-page:before,.guild-page *, .guild-page *:before{animation:none!important;transition:none!important}}
+
+.guild-scene{max-width:960px;margin:48px auto 0;text-align:center;scroll-margin-top:110px}
+.guild-scene-window{display:grid;grid-template-columns:38% 1fr;align-items:center;min-height:280px;padding:26px 40px 24px 24px;background:url('assets/wayfarers-guild/scene/background-quotes.png') center/100% 100% no-repeat}
+.guild-scene-sprite{display:block;width:100%;max-width:280px;height:auto;align-self:end;justify-self:center}
+.guild-page .guild-scene-quote{font-family:var(--serif);font-size:clamp(1.3rem,2.5vw,1.9rem);line-height:1.45;color:#fff3dc;margin:0;padding:18px 12px;text-wrap:pretty;overflow-wrap:anywhere;text-shadow:0 2px 4px #080d2c}
+.guild-scene>.guild-button{margin-top:16px}
+.guild-welcome .guild-participation{padding:0 0 40px;border:0}
+@media(max-width:580px){.guild-scene-window{grid-template-columns:1fr;padding:26px 24px 30px;background-size:auto 100%;border:1px solid #c9a76c;border-radius:12px}.guild-scene-sprite{max-width:180px;grid-row:2}.guild-page .guild-scene-quote{min-height:8.5em;padding:10px 0;font-size:1.35rem}.guild-scene{margin-top:32px}}

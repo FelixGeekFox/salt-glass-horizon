@@ -204,19 +204,14 @@
       "art": "nav-wayfarers"
     },
     {
-      "id": "explore",
-      "title": "Explore the Guild",
-      "art": "nav-explore"
-    },
-    {
       "id": "quests",
       "title": "Quest Board",
       "art": "nav-quests"
     },
     {
-      "id": "portal",
-      "title": "Beyond the Portal",
-      "art": "nav-portal"
+      "id": "explore",
+      "title": "Explore the Guild",
+      "art": "nav-explore"
     }
   ],
   "locations": [
@@ -443,30 +438,86 @@
       "note": "Download the complete Ygarr reaction sticker sheet as one PNG, alongside the Guild decorative artwork."
     }
   ],
-  "advice": [
+  "scene": [
     {
-      "text": "Technically, they only banned me from one library. There are infinite libraries.",
-      "label": "Felix’s supplied Ygarr quote."
+      "sprite": "ygarr-wave.webp",
+      "quotes": [
+        "“Hi! I’m Ygarr. The G’s silent. I’m working on it.”",
+        "“First time through a portal? You stuck the landing beautifully.”",
+        "“Oh, good! You’re here. I’ve been waving at my reflection for ages.”",
+        "“Come sit with us. I saved you the chair that doesn’t wobble.”",
+        "“Heading home? Wave when you get there. I’ll keep the portal open.”"
+      ]
     },
     {
-      "text": "Check for traps before dramatically announcing that there are no traps.",
-      "label": "Playful page dialogue written for this feature; not established character lore."
+      "sprite": "ygarr-advice.webp",
+      "quotes": [
+        "“Always check a chest for teeth. Then check the lid.”",
+        "“If a sword whispers your name, ask how it knows you.”",
+        "“Count your party before you leave. Count them again if you hear giggling.”",
+        "“Keep a spare biscuit in your pocket. Diplomacy comes up a lot.”",
+        "“If someone says it’s Guild policy, ask to see the page. Works both ways, sadly.”"
+      ]
     },
     {
-      "text": "A ten-foot pole is excellent equipment. A friend with a ten-foot pole is excellent planning.",
-      "label": "Playful page dialogue written for this feature; not established character lore."
+      "sprite": "ygarr-thinking.webp",
+      "quotes": [
+        "“If I reach through a portal and tap my own shoulder, who started it?”",
+        "“Do you think a mimic ever gets attached to being a bookshelf?”",
+        "“If every world has a north, which one is my compass pointing at?”",
+        "“Hang on. If Tiandra took a shortcut, why did she pack lunch?”",
+        "“Would you still recognise your sky if all the stars moved?”"
+      ]
     },
     {
-      "text": "Save one healing potion for later. Then remember that this might be later.",
-      "label": "Playful page dialogue written for this feature; not established character lore."
+      "sprite": "ygarr-unimpressed.webp",
+      "quotes": [
+        "“Yes, I read the sign. I’m questioning the sign.”",
+        "“I can see the trap. I’m admiring the workmanship.”",
+        "“‘Because I said so’ is a very short book. I didn’t enjoy it.”",
+        "“A hundred gold for a cursed sword? It’s already got someone living in it.”",
+        "“Funny how the rules about sharing stop at the captain’s biscuit tin.”"
+      ]
     },
     {
-      "text": "Before you press the mysterious button, make sure everyone has finished their snacks.",
-      "label": "Playful page dialogue written for this feature; not established character lore."
+      "sprite": "ygarr-reading.webp",
+      "quotes": [
+        "“I’m allowed to read. I just have to do it outside.”",
+        "“Someone’s drawn a little dragon in every margin. He gets bigger as you go.”",
+        "“Page forty says the ruin’s empty. Page forty-one is a list of teeth.”",
+        "“Two maps, same island, different coastlines. When was the tide in?”",
+        "“Wait. The villain wrote the footnotes.”"
+      ]
     },
     {
-      "text": "Write down which portal you came through. “The glowy one” is rarely specific enough.",
-      "label": "Playful page dialogue written for this feature; not established character lore."
+      "sprite": "ygarr-laughing.webp",
+      "quotes": [
+        "“Tiandra beat me here by an hour. I was carrying the map!”",
+        "“The tavern’s got a drink named after me! They serve it with a lid.”",
+        "“He said, ‘Draw your sword!’ So I did. Got the shading just right.”",
+        "“You should’ve seen the librarian’s face when the dragon said ‘Bless me.’”",
+        "“To whoever put little boots on the table legs. I see you. I love your work.”"
+      ]
+    },
+    {
+      "sprite": "ygarr-sheepish.webp",
+      "quotes": [
+        "“In my defence, the dragon did cover his mouth.”",
+        "“Whim fixed the library. I’m giving him a little longer to fix his opinion of me.”",
+        "“I know where the armoury is now. I owe someone a door.”",
+        "“I thought the second click would undo the first one.”",
+        "“Could you tell Tiandra I’m fine before you tell her where I am?”"
+      ]
+    },
+    {
+      "sprite": "ygarr-bird.webp",
+      "quotes": [
+        "“He brought me a shiny button. I think we’re friends now.”",
+        "“Go on. Tell him about your world. He’s very good at keeping secrets.”",
+        "“I was going to leave at sunrise, but he fell asleep on my hand.”",
+        "“Some mornings I come up here just to hear what the harbour sounds like.”",
+        "“You can stay a little longer. We’ve got room on the ledge.”"
+      ]
     }
   ]
 }

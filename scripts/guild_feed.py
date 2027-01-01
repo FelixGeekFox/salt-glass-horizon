@@ -99,11 +99,6 @@ def render(data):
             ET.SubElement(item, 'pubDate').text = format_datetime(dt)
     ET.indent(rss)
     (ROOT / 'guild-challenges.xml').write_bytes(ET.tostring(rss, encoding='utf-8', xml_declaration=True) + b'\n')
-    status = {
-        'verified': 'Automatic discovery has verified matching posts. Previously listed challenges stay available between checks.',
-        'empty': 'The latest check found no matching posts. Previously listed challenges remain available.',
-        'blocked': 'Automatic checks are scheduled, but Reddit is currently unavailable to the updater. Curated challenge links remain available.'
-    }[data['source']['status']]
     # Visible board selection is manual. Discovery updates RSS, never this selection.
     board = data['board']
     selected = next(p for p in data['posts'] if p['id'] == board['postId'])
@@ -124,8 +119,7 @@ def render(data):
         '<section id="latest-challenges" aria-labelledby="latest-challenges-title">',
         '<h3 id="latest-challenges-title" class="sr-only">Current Guild Challenge</h3>',
         card,
-        '<p><a class="guild-button" href="guild-challenges.xml">Subscribe via RSS</a></p>',
-        '<p class="guild-note">' + status + '</p>', '</section>', END])
+        '</section>', END])
     page = ROOT / 'wayfarers-guild.html'
     html = page.read_text(encoding='utf-8')
     if START not in html:

@@ -70,6 +70,8 @@ class GuildFeedTests(unittest.TestCase):
             self.assertIsNotNone(items[0].find('pubDate'))
             self.assertIsNone(items[1].find('pubDate'))
             self.assertEqual(first.count(b'<article '), 1)
+            self.assertNotIn(b'Subscribe via RSS', first)
+            self.assertNotIn(b'Automatic checks', first)
             self.assertNotIn(b'Undated seed', first)
             self.assertIn(b'Undated seed', (Path(tmp) / 'guild-challenges.xml').read_bytes())
 

@@ -17,13 +17,6 @@
   };
   const paragraphs = (parent, values = []) => values.forEach(value => parent.append(make('p', '', value)));
   let data;
-  let lastAdvice = -1;
-  const randomIndex = (length, previous) => {
-    if (length < 2) return 0;
-    if (previous < 0) return Math.floor(Math.random() * length);
-    const selected = Math.floor(Math.random() * (length - 1));
-    return selected >= previous && previous >= 0 ? selected + 1 : selected;
-  };
   function link(label, href, className = 'guild-button') {
     const url = safeURL(href);
     if (!url) return null;
@@ -158,24 +151,57 @@
       anchor.append(artwork(item.art, { decorative: true }), make('span', '', item.title));
       return anchor;
     }));
-    for (const [key, kind] of [['locations', 'location'], ['profiles', 'profile'], ['destinations', 'destination'], ['archives', 'archive']]) {
+    for (const [key, kind] of [['locations', 'location'], ['profiles', 'profile']]) {
       root.querySelector(`[data-guild-${key}]`).replaceChildren(...data[key].map(item => expandable(item, kind)));
     }
-    root.querySelector('[data-guild-portal]').replaceChildren(artwork('portal', { expandable: true }));
-    const advice = root.querySelector('[data-guild-advice]');
-    advice.disabled = !data.advice.length;
-    if (data.art['chibi-ygarr']) advice.prepend(artwork('chibi-ygarr', { decorative: true }));
-    advice.addEventListener('click', () => {
-      lastAdvice = randomIndex(data.advice.length, lastAdvice);
-      const selected = data.advice[lastAdvice];
-      root.querySelector('[data-guild-advice-output]').textContent = `“${selected.text}”`;
-      root.querySelector('[data-guild-advice-credit]').textContent = selected.label;
-    });
+    const button = root.querySelector('[data-scene-next]');
+    const sprite = root.querySelector('[data-scene-sprite]');
+    const quote = root.querySelector('[data-scene-quote]');
+    const shuffle = values => {
+      const result = [...values];
+      for (let i = result.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [result[i], result[j]] = [result[j], result[i]];
+      }
+      return result;
+    };
+    let queue = [], previousSprite, previousQuotes = {};
+    function refill() {
+      const lines = data.scene.map(group => {
+        const choices = shuffle(group.quotes);
+        if (choices[0] === previousQuotes[group.sprite]) [choices[0], choices[1]] = [choices[1], choices[0]];
+        return choices;
+      });
+      let last = previousSprite;
+      for (let round = 0; round < 5; round++) {
+        const order = shuffle(data.scene.map((_, index) => index));
+        if (data.scene[order[0]].sprite === last) [order[0], order[1]] = [order[1], order[0]];
+        for (const index of order) queue.push({ sprite: data.scene[index].sprite, text: lines[index][round] });
+        last = data.scene[order.at(-1)].sprite;
+      }
+    }
+    // Preload the eight small transparent sprites; retain the same button/focus.
+    data.scene.forEach(group => { const image = new Image(); image.src = 'assets/wayfarers-guild/scene/' + group.sprite; });
+    function nextScene() {
+      if (!queue.length) refill();
+      const selected = queue.shift();
+      previousSprite = selected.sprite;
+      previousQuotes[selected.sprite] = selected.text;
+      sprite.src = 'assets/wayfarers-guild/scene/' + selected.sprite;
+      quote.textContent = selected.text;
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        sprite.getAnimations().forEach(animation => animation.cancel());
+        sprite.animate([{ opacity: 0, transform: 'translateY(16px)' }, { opacity: 1, transform: 'translateY(0)' }], { duration: 260, easing: 'ease-out' });
+      }
+    }
+    nextScene();
+    button.disabled = false;
+    button.addEventListener('click', nextScene);
     root.querySelector('[data-guild-loading]').hidden = true;
     revealHash();
     window.addEventListener('hashchange', revealHash);
   }
-  fetch('wayfarers-guild-data.json?v=5')
+  fetch('wayfarers-guild-data.json?v=6')
     .then(response => { if (!response.ok) throw new Error('Guild data unavailable'); return response.json(); })
     .then(value => { data = value; render(); })
     .catch(() => {

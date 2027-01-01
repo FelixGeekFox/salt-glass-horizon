@@ -7,8 +7,8 @@
   <link rel="icon" href="assets/site/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="home.css?v=2"><link rel="stylesheet" href="wayfarers-guild.css?v=1">
-  <script src="navigation.js?v=8" defer></script><script src="wayfarers-guild.js?v=5" defer></script>
+  <link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="home.css?v=2"><link rel="stylesheet" href="wayfarers-guild.css?v=6">
+  <script src="navigation.js?v=8" defer></script><script src="wayfarers-guild.js?v=6" defer></script>
   <link rel="alternate" type="application/rss+xml" title="Wayfarer’s Guild Challenges" href="guild-challenges.xml">
 
 </head>
@@ -27,8 +27,16 @@
         <p>The Wayfarer’s Guild is home to the portal and the guardians entrusted with its protection. Here, travellers from distant lands and entirely different universes gather to exchange stories, discover new places and occasionally get themselves into trouble.</p>
         <p>Wherever you come from, there's a place for you here.</p>
       </div>
+    <section class="guild-section guild-participation" id="participate" aria-labelledby="participate-title">
+      <h2 id="participate-title">Bring Your Character</h2>
+      <blockquote>Every world has a doorway.</blockquote>
+      <p>Your character doesn't need to come from Ardessa to visit the Guild. Bring an existing OC, a character from your own universe or someone you've only just imagined.</p>
+      <p>Stay for an adventure, answer a single challenge or simply enjoy the stories. There's no membership requirement, ongoing commitment or expectation to know the lore.</p>
+      <p>The portal is always open.</p>
+      <div class="guild-actions"><a class="guild-button" href="https://www.reddit.com/r/SaltGlassHorizon/">Visit the Community</a><a class="guild-button" href="#quests">Explore the Challenges</a></div>
+    </section>
       <nav class="guild-navigation" aria-label="Explore the Wayfarer’s Guild" data-guild-navigation>
-        <a href="#wayfarers">Meet the Wayfarers</a><a href="#explore">Explore the Guild</a><a href="#quests">Quest Board</a><a href="#portal">Beyond the Portal</a>
+        <a href="#wayfarers">Meet the Wayfarers</a><a href="#quests">Quest Board</a><a href="#explore">Explore the Guild</a>
       </nav>
     </section>
     <p class="guild-note" role="status" data-guild-loading>Opening the Guild collections…</p>
@@ -37,39 +45,27 @@
       <header class="guild-section-header"><span class="guild-eyebrow">01 · Familiar faces</span><h2 id="wayfarers-title">Meet the Wayfarers</h2></header>
       <div class="guild-grid guild-pair" data-guild-profiles></div>
     </section>
-    <section class="guild-section" id="explore" aria-labelledby="explore-title">
-      <header class="guild-section-header"><span class="guild-eyebrow">02 · Step inside</span><h2 id="explore-title">Explore the Guild</h2><p>Open a location to read its lore or view the full illustration.</p></header>
-      <div class="guild-grid" data-guild-locations></div>
-    </section>
     <section class="guild-section guild-quest-board" id="quests" aria-labelledby="quests-title">
-      <header class="guild-section-header"><span class="guild-eyebrow">03 · Your next adventure</span><h2 id="quests-title">The Quest Board</h2><p>Step through the portal and join the current adventure.</p></header>
+      <header class="guild-section-header"><span class="guild-eyebrow">02 · Your next adventure</span><h2 id="quests-title">The Quest Board</h2><p>Step through the portal and join the current adventure.</p></header>
 <!-- guild-feed:start -->
 <section id="latest-challenges" aria-labelledby="latest-challenges-title">
 <h3 id="latest-challenges-title" class="sr-only">Current Guild Challenge</h3>
 <article class="guild-card guild-challenge" id="a-portal-home"><figure class="guild-art"><a href="assets/wayfarers-guild/a-portal-home.png" aria-label="View full A Portal Home poster"><img src="assets/wayfarers-guild/a-portal-home.png" alt="Ygarr and Tiandra welcome travellers beside a glowing portal. Where does the portal to your character?s world open?" width="1448" height="1086" loading="lazy"></a></figure><div class="guild-card-body"><h3>A Portal Home</h3><a class="guild-button" href="https://www.reddit.com/r/PromptPunks/comments/1yysiva/wayfarers_guild_a_portal_home/">Open the challenge on Reddit</a></div></article>
-<p><a class="guild-button" href="guild-challenges.xml">Subscribe via RSS</a></p>
-<p class="guild-note">Automatic checks are scheduled, but Reddit is currently unavailable to the updater. Curated challenge links remain available.</p>
 </section>
 <!-- guild-feed:end -->
     </section>
-    <section class="guild-section" id="portal" aria-labelledby="portal-title">
-      <header class="guild-section-header"><span class="guild-eyebrow">04 · Other skies</span><h2 id="portal-title">Beyond the Portal</h2><p class="guild-crossover-label">Crossover adventures · Separate from the main Salt Glass Horizon storyline</p></header>
-      <div class="guild-portal-layout"><div class="guild-portal-art" data-guild-portal></div><div data-guild-destinations></div></div>
+    <section class="guild-section" id="explore" aria-labelledby="explore-title">
+      <header class="guild-section-header"><span class="guild-eyebrow">03 · Step inside</span><h2 id="explore-title">Explore the Guild</h2><p>Open a location to read its lore or view the full illustration.</p></header>
+      <div class="guild-grid" data-guild-locations></div>
     </section>
-    <section class="guild-section guild-participation" id="participate" aria-labelledby="participate-title">
-      <span class="guild-eyebrow">05 · A place for you</span><h2 id="participate-title">Bring Your Character</h2>
-      <blockquote>Every world has a doorway.</blockquote>
-      <p>Your character doesn't need to come from Ardessa to visit the Guild. Bring an existing OC, a character from your own universe or someone you've only just imagined.</p>
-      <p>Stay for an adventure, answer a single challenge or simply enjoy the stories. There's no membership requirement, ongoing commitment or expectation to know the lore.</p>
-      <p>The portal is always open.</p>
-      <div class="guild-actions"><a class="guild-button" href="https://www.reddit.com/r/SaltGlassHorizon/">Visit the Community</a><a class="guild-button" href="#quests">Explore the Challenges</a></div>
-    </section>
-    <section class="guild-section" id="archives" aria-labelledby="archives-title">
-      <header class="guild-section-header"><span class="guild-eyebrow">06 · Stories worth keeping</span><h2 id="archives-title">The Guild Archives</h2><p><a href="wayfarers-guild-assets.html">Browse and download Guild artwork in Assets</a></p></header>
-      <div class="guild-grid" data-guild-archives></div>
-    </section>
-    <aside class="guild-advice" aria-label="Ygarr’s adventuring advice"><button class="guild-button" type="button" data-guild-advice disabled>Ask Ygarr for advice</button><p data-guild-advice-output role="status" aria-live="polite"></p><small class="guild-note" data-guild-advice-credit></small></aside>
-    <nav class="guild-return" aria-label="Return navigation"><a href="index.html">Back to home</a><a href="wiki.html">Back to Wiki</a><a href="lore.html?focus=search">Find an Entry</a><a href="#welcome">Back to top ↑</a></nav>
+    <aside class="guild-scene" id="ygarr-scene" aria-label="A moment with Ygarr">
+      <div class="guild-scene-window">
+        <img class="guild-scene-sprite" data-scene-sprite src="assets/wayfarers-guild/scene/ygarr-wave.webp" alt="" width="384" height="384">
+        <p class="guild-scene-quote" data-scene-quote role="status" aria-live="polite" aria-atomic="true"></p>
+      </div>
+      <button class="guild-button" type="button" data-scene-next disabled>Visit Ygarr</button>
+    </aside>
+    <nav class="guild-return" aria-label="Return navigation"><a href="wayfarers-guild-assets.html">Guild artwork &amp; downloads</a><a href="index.html">Back to home</a><a href="wiki.html">Back to Wiki</a><a href="lore.html?focus=search">Find an Entry</a><a href="#welcome">Back to top ↑</a></nav>
   </main>
   <footer class="home-gateway-footer"><p><strong>Salt Glass Horizon</strong></p></footer>
 </body>
