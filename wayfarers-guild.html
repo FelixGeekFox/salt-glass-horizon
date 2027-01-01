@@ -9,6 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="navigation.css?v=3"><link rel="stylesheet" href="home.css?v=2"><link rel="stylesheet" href="wayfarers-guild.css?v=1">
   <script src="navigation.js?v=8" defer></script><script src="wayfarers-guild.js?v=1" defer></script>
+  <link rel="alternate" type="application/rss+xml" title="Wayfarer’s Guild Challenges" href="guild-challenges.xml">
 </head>
 <body class="guild-body">
   <a class="skip-link" href="#guild">Skip to Wayfarer’s Guild</a>
@@ -42,6 +43,15 @@
     <section class="guild-section guild-quest-board" id="quests" aria-labelledby="quests-title">
       <header class="guild-section-header"><span class="guild-eyebrow">03 · Your next adventure</span><h2 id="quests-title">The Quest Board</h2><p>Choose a challenge for your character, or let chance decide.</p><button class="guild-button" type="button" data-guild-random disabled>Give Me a Random Quest</button><p class="sr-only" role="status" aria-live="polite" data-guild-quest-status></p></header>
       <div class="guild-grid" data-guild-quests></div>
+<!-- guild-feed:start -->
+<section id="latest-challenges" aria-labelledby="latest-challenges-title">
+<h3 id="latest-challenges-title">Latest Guild Challenges</h3>
+<p>Follow the adventures on r/PromptPunks and open a post to join in.</p>
+<p><a class="guild-button" href="guild-challenges.xml">Subscribe via RSS</a></p>
+<ul><li><a href="https://www.reddit.com/r/PromptPunks/comments/1yysiva/wayfarers_guild_a_portal_home/">🧭 Wayfarers Guild | A Portal Home</a></li></ul>
+<p class="guild-note">Automatic checks are scheduled, but Reddit is currently unavailable to the updater. Curated challenge links remain available.</p>
+</section>
+<!-- guild-feed:end -->
     </section>
     <section class="guild-section" id="portal" aria-labelledby="portal-title">
       <header class="guild-section-header"><span class="guild-eyebrow">04 · Other skies</span><h2 id="portal-title">Beyond the Portal</h2><p class="guild-crossover-label">Crossover adventures · Separate from the main Salt Glass Horizon storyline</p></header>

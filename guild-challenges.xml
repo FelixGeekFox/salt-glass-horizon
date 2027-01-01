@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Wayfarer’s Guild Challenges</title>
+    <link>https://felixgeekfox.github.io/salt-glass-horizon/wayfarers-guild.html#latest-challenges</link>
+    <description>Challenge links from r/PromptPunks. Open each post on Reddit to participate.</description>
+    <language>en</language>
+    <atom:link href="https://felixgeekfox.github.io/salt-glass-horizon/guild-challenges.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>🧭 Wayfarers Guild | A Portal Home</title>
+      <link>https://www.reddit.com/r/PromptPunks/comments/1yysiva/wayfarers_guild_a_portal_home/</link>
+      <guid isPermaLink="false">reddit:t3_1yysiva</guid>
+    </item>
+  </channel>
+</rss>
