@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2027-01-02",
   "entries": [
+    {
+      "id": "wayfarers-guild",
+      "title": "The Wayfarer’s Guild",
+      "category": "World Guide",
+      "status": "Confirmed",
+      "kicker": "Different skies. Same purpose.",
+      "summary": "The Wayfarer’s Guild is home to the portal and the guardians entrusted with its protection. Here, travellers from distant lands and entirely different universes gather to exchange stories, discover new places and occasionally get themselves into trouble.",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Ardessa"
+        },
+        {
+          "label": "Gateway",
+          "value": "Guild locations, Ygarr Bane, Tiandra Bane, quests and crossover adventures"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Explore the Guild",
+          "paragraphs": [
+            "Visit the Guildhall, Portal Chamber, Great Hall, Library, Armoury and Courier’s Office. Meet the Wayfarers, choose a quest, bring your character, or explore the Guild Archives.",
+            "Candlekeep and other crossover adventures are labelled separately from the main Salt Glass Horizon storyline."
+          ]
+        }
+      ],
+      "externalLink": {
+        "label": "Enter the Wayfarer’s Guild →",
+        "href": "wayfarers-guild.html"
+      },
+      "related": []
+    },
     {
       "id": "world-overview",
       "title": "Salt Glass Horizon",

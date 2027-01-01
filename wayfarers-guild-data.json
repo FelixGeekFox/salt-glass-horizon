@@ -1,0 +1,437 @@
+{
+  "title": "The Wayfarer’s Guild",
+  "tagline": "Different skies. Same purpose.",
+  "welcome": {
+    "quote": "Beyond the familiar shores of Ardessa lies a doorway to countless worlds.",
+    "paragraphs": [
+      "The Wayfarer’s Guild is home to the portal and the guardians entrusted with its protection. Here, travellers from distant lands and entirely different universes gather to exchange stories, discover new places and occasionally get themselves into trouble.",
+      "Wherever you come from, there's a place for you here."
+    ]
+  },
+  "art": {
+    "guildhall": {
+      "src": "assets/wayfarers-guild/guildhall.webp",
+      "alt": "The Guildhall’s blue doors overlook Ardessa’s sunlit harbour.",
+      "width": 816,
+      "height": 459,
+      "sourceId": "1URIY5qE2_N3gpu3ykKUThQN-WER6Cvzm"
+    },
+    "portal-chamber": {
+      "src": "assets/wayfarers-guild/portal-chamber.webp",
+      "alt": "A golden ring frames the portal to other worlds in the Guild’s marble chamber.",
+      "width": 816,
+      "height": 459,
+      "sourceId": "1N5RTCmP5lqvbBXrB2QSh27ItSxQuCijC"
+    },
+    "pennant": {
+      "src": "assets/wayfarers-guild/pennant.webp",
+      "alt": "Navy Guild pennant embroidered in gold.",
+      "width": 640,
+      "height": 640,
+      "sourceId": "1hkQNSjrvDptJ2goEl_w1dz-L5xkjSxFq",
+      "full": "assets/wayfarers-guild/pennant.png"
+    },
+    "banner": {
+      "src": "assets/wayfarers-guild/banner.webp",
+      "alt": "Wayfarers Guild, flanked by Ygarr and Tiandra at the portal.",
+      "width": 1620,
+      "height": 540,
+      "sourceId": "1yvDTQRDyylt0r19z07Hm8x3pqV4F_SER",
+      "full": "assets/wayfarers-guild/banner.png"
+    },
+    "compass": {
+      "src": "assets/wayfarers-guild/compass.webp",
+      "alt": "Golden compass rose.",
+      "width": 640,
+      "height": 640,
+      "sourceId": "1-MIWAPogs5-KYpAta9eTOFi1UNfnlYKg",
+      "full": "assets/wayfarers-guild/compass.png"
+    },
+    "invitation": {
+      "src": "assets/wayfarers-guild/invitation.webp",
+      "alt": "A sealed invitation tied with navy ribbon.",
+      "width": 640,
+      "height": 640,
+      "sourceId": "115ToSDzREfrTUZFEZzSogj-goZ-zRiiK",
+      "full": "assets/wayfarers-guild/invitation.png"
+    },
+    "great-hall": {
+      "src": "assets/wayfarers-guild/great-hall.webp",
+      "alt": "Long tables lead to a roaring fire beneath the Guild’s compass banners.",
+      "width": 816,
+      "height": 459,
+      "sourceId": "1E9DxiCzFLiZY0c17OwGZ_FBQxkDXfXMP"
+    },
+    "candlekeep": {
+      "src": "assets/wayfarers-guild/candlekeep.webp",
+      "alt": "Ygarr steps through the portal towards Candlekeep on the coast of Faerûn.",
+      "width": 1664,
+      "height": 936,
+      "sourceId": "1KSyZO04WbpY8SAal5Bc9P9JRyBqnKdMV"
+    },
+    "tiandra": {
+      "src": "assets/wayfarers-guild/tiandra-bane.webp",
+      "alt": "Tiandra Bane, an orange dragonborn courier in a teal coat.",
+      "width": 878,
+      "height": 878,
+      "sourceId": "1qOT34ao15FnhfdCiSCxOCvnlRkQNVxV7"
+    },
+    "ygarr": {
+      "src": "assets/wayfarers-guild/ygarr-bane.webp",
+      "alt": "Ygarr Bane, a blue dragonborn paladin wearing brass goggles.",
+      "width": 878,
+      "height": 878,
+      "sourceId": "1wUGnkNg8nXgpCXnE-2_X8eo5el2WGqrQ"
+    },
+    "library": {
+      "src": "assets/wayfarers-guild/library.webp",
+      "alt": "An illuminated book lies open beneath the library’s stained-glass window.",
+      "width": 816,
+      "height": 459,
+      "sourceId": "1DHdlfHcVdzrylraHq-5-ZeY5JG2kGynZ"
+    },
+    "portal": {
+      "src": "assets/wayfarers-guild/portal.webp",
+      "alt": "Violet portal in a golden frame.",
+      "width": 640,
+      "height": 640,
+      "sourceId": "10C6wm4gMInAN-5IrTUye-Lh86trn4ODc",
+      "full": "assets/wayfarers-guild/portal.png"
+    },
+    "nav-explore": {
+      "src": "assets/wayfarers-guild/guildhall.webp",
+      "alt": "The Guildhall’s blue doors overlook Ardessa’s sunlit harbour.",
+      "width": 816,
+      "height": 459,
+      "sourceId": "1URIY5qE2_N3gpu3ykKUThQN-WER6Cvzm"
+    },
+    "nav-wayfarers": {
+      "src": "assets/wayfarers-guild/banner.webp",
+      "alt": "Wayfarers Guild, flanked by Ygarr and Tiandra at the portal.",
+      "width": 1620,
+      "height": 540,
+      "sourceId": "1yvDTQRDyylt0r19z07Hm8x3pqV4F_SER"
+    },
+    "nav-quests": {
+      "src": "assets/wayfarers-guild/invitation.webp",
+      "alt": "A sealed invitation tied with navy ribbon.",
+      "width": 640,
+      "height": 640,
+      "sourceId": "115ToSDzREfrTUZFEZzSogj-goZ-zRiiK"
+    },
+    "nav-portal": {
+      "src": "assets/wayfarers-guild/portal.webp",
+      "alt": "Violet portal in a golden frame.",
+      "width": 640,
+      "height": 640,
+      "sourceId": "10C6wm4gMInAN-5IrTUye-Lh86trn4ODc"
+    },
+    "armoury": {
+      "src": "assets/wayfarers-guild/armoury.webp",
+      "alt": "The Guild armoury, with weapons and equipment displayed in a vaulted interior.",
+      "width": 1536,
+      "height": 1024,
+      "credit": "New illustration created with OpenAI image generation for this Guild page."
+    },
+    "courier-office": {
+      "src": "assets/wayfarers-guild/courier-office.webp",
+      "alt": "The Guild courier office, with letters, parcels and a desk ready for deliveries.",
+      "width": 1536,
+      "height": 1024,
+      "credit": "New illustration created with OpenAI image generation for this Guild page."
+    },
+    "chibi-ygarr": {
+      "src": "assets/wayfarers-guild/chibi-ygarr.webp",
+      "alt": "Chibi Ygarr, a blue dragonborn paladin wearing brass goggles.",
+      "width": 1254,
+      "height": 1254,
+      "credit": "New illustration created with OpenAI image generation for this Guild page."
+    }
+  },
+  "navigation": [
+    {
+      "id": "explore",
+      "title": "Explore the Guild",
+      "art": "nav-explore"
+    },
+    {
+      "id": "wayfarers",
+      "title": "Meet the Wayfarers",
+      "art": "nav-wayfarers"
+    },
+    {
+      "id": "quests",
+      "title": "Quest Board",
+      "art": "nav-quests"
+    },
+    {
+      "id": "portal",
+      "title": "Beyond the Portal",
+      "art": "nav-portal"
+    }
+  ],
+  "locations": [
+    {
+      "id": "guildhall",
+      "title": "The Guildhall",
+      "summary": "History, purpose and establishment of the Guild.",
+      "paragraphs": [
+        "The Wayfarer’s Guild is home to the portal and the guardians entrusted with its protection."
+      ],
+      "note": "The Guild’s establishment and history are still to be added."
+    },
+    {
+      "id": "portal-chamber",
+      "title": "The Portal Chamber",
+      "summary": "How interdimensional travel works and who guards it.",
+      "paragraphs": [
+        "Beyond the familiar shores of Ardessa lies a doorway to countless worlds."
+      ],
+      "note": "Detailed portal lore is still to be added."
+    },
+    {
+      "id": "great-hall",
+      "title": "The Great Hall",
+      "summary": "Food, stories, gatherings and meeting fellow travellers.",
+      "paragraphs": [
+        "Here, travellers from distant lands and entirely different universes gather to exchange stories, discover new places and occasionally get themselves into trouble."
+      ]
+    },
+    {
+      "id": "library",
+      "title": "The Library",
+      "summary": "Knowledge collected from countless worlds.",
+      "paragraphs": [],
+      "notice": "Ygarr Bane remains prohibited from entering the premises. This includes entering through windows, portals or other dimensions."
+    },
+    {
+      "id": "armoury",
+      "title": "The Armoury",
+      "summary": "Equipment, enchanted weapons and questionable acquisitions.",
+      "paragraphs": []
+    },
+    {
+      "id": "courier-office",
+      "title": "The Courier's Office",
+      "summary": "Deliveries, messages and Tiandra's operations.",
+      "paragraphs": []
+    }
+  ],
+  "profiles": [
+    {
+      "id": "ygarr",
+      "title": "Ygarr Bane",
+      "role": "Dragonborn • Paladin",
+      "summary": "Curious, impulsive and absolutely convinced that every mysterious button deserves to be pressed.",
+      "sections": [
+        {
+          "title": "Fun facts and quotes",
+          "paragraphs": [
+            "“Technically, they only banned me from one library. There are infinite libraries.”"
+          ]
+        }
+      ],
+      "gallery": [],
+      "note": "Further background, relationships and reference sheets are still to be added."
+    },
+    {
+      "id": "tiandra",
+      "title": "Tiandra Bane",
+      "role": "Dragonborn • Rogue • Courier",
+      "summary": "Resourceful, mischievous and usually responsible for getting Ygarr out of whatever he's just gotten himself into.",
+      "sections": [
+        {
+          "title": "Guild responsibilities",
+          "paragraphs": [
+            "Deliveries, messages and Tiandra's operations."
+          ]
+        }
+      ],
+      "gallery": [],
+      "note": "Further background, relationships and reference sheets are still to be added."
+    }
+  ],
+  "quests": [
+    {
+      "id": "overdue",
+      "title": "Overdue",
+      "symbol": "📚",
+      "prompt": "What would your character borrow from the Guild library?",
+      "art": "library",
+      "note": "Guild illustration accompanying this prompt; original community challenge artwork is still to be added."
+    },
+    {
+      "id": "small-problem",
+      "title": "A Small Problem",
+      "symbol": "🐉",
+      "prompt": "A baby dragon has followed you home. What now?",
+      "art": "guildhall",
+      "note": "Guild illustration accompanying this prompt; original community challenge artwork is still to be added."
+    },
+    {
+      "id": "affordable",
+      "title": "Suspiciously Affordable",
+      "symbol": "💰",
+      "prompt": "Would you purchase the obviously cursed sword?",
+      "art": "compass",
+      "note": "Guild illustration accompanying this prompt; original community challenge artwork is still to be added."
+    },
+    {
+      "id": "delivery",
+      "title": "Special Delivery",
+      "symbol": "📦",
+      "prompt": "Tiandra needs something delivered across dimensions.",
+      "art": "invitation",
+      "note": "Guild illustration accompanying this prompt; original community challenge artwork is still to be added."
+    },
+    {
+      "id": "uncharted",
+      "title": "Uncharted Territory",
+      "symbol": "🌿",
+      "prompt": "Introduce a creature native to your world.",
+      "art": "portal",
+      "note": "Guild illustration accompanying this prompt; original community challenge artwork is still to be added."
+    },
+    {
+      "id": "first-round",
+      "title": "First Round's On Us",
+      "symbol": "🍺",
+      "prompt": "What does your character order at the tavern?",
+      "art": "great-hall",
+      "note": "Guild illustration accompanying this prompt; original community challenge artwork is still to be added."
+    }
+  ],
+  "destinations": [
+    {
+      "id": "candlekeep",
+      "title": "Candlekeep",
+      "label": "Crossover adventure",
+      "summary": "Ygarr steps through the portal towards Candlekeep on the coast of Faerûn.",
+      "paragraphs": [],
+      "note": "Travel journal still to be added."
+    }
+  ],
+  "participation": {
+    "quote": "Every world has a doorway.",
+    "paragraphs": [
+      "Your character doesn't need to come from Ardessa to visit the Guild. Bring an existing OC, a character from your own universe or someone you've only just imagined.",
+      "Stay for an adventure, answer a single challenge or simply enjoy the stories. There's no membership requirement, ongoing commitment or expectation to know the lore.",
+      "The portal is always open."
+    ],
+    "links": [
+      {
+        "label": "Visit the Community",
+        "href": "https://www.reddit.com/r/SaltGlassHorizon/"
+      },
+      {
+        "label": "Explore the Challenges",
+        "href": "#quests"
+      }
+    ]
+  },
+  "archives": [
+    {
+      "id": "guild-illustrations",
+      "title": "Guild illustrations",
+      "art": "guildhall",
+      "gallery": [
+        "banner",
+        "guildhall",
+        "portal-chamber",
+        "great-hall",
+        "library",
+        "ygarr",
+        "tiandra",
+        "candlekeep",
+        "armoury",
+        "courier-office"
+      ],
+      "summary": "Explore the Guild artwork. The Candlekeep illustration depicts a crossover adventure."
+    },
+    {
+      "id": "library-incident",
+      "title": "Ygarr's library incident"
+    },
+    {
+      "id": "meeting-whim",
+      "title": "Meeting Whim"
+    },
+    {
+      "id": "new-adventurers",
+      "title": "Welcoming new adventurers"
+    },
+    {
+      "id": "travelling-merchant",
+      "title": "The travelling merchant"
+    },
+    {
+      "id": "bane-adventures",
+      "title": "Ygarr and Tiandra's adventures"
+    },
+    {
+      "id": "resources",
+      "title": "Reaction stickers and community resources",
+      "gallery": [
+        "compass",
+        "pennant",
+        "invitation",
+        "portal"
+      ],
+      "links": [
+        {
+          "label": "Download compass (PNG)",
+          "href": "assets/wayfarers-guild/compass.png",
+          "download": true
+        },
+        {
+          "label": "Download pennant (PNG)",
+          "href": "assets/wayfarers-guild/pennant.png",
+          "download": true
+        },
+        {
+          "label": "Download invitation (PNG)",
+          "href": "assets/wayfarers-guild/invitation.png",
+          "download": true
+        },
+        {
+          "label": "Download portal (PNG)",
+          "href": "assets/wayfarers-guild/portal.png",
+          "download": true
+        },
+        {
+          "label": "Download banner (PNG)",
+          "href": "assets/wayfarers-guild/banner.png",
+          "download": true
+        }
+      ],
+      "art": "pennant",
+      "note": "Guild artwork downloads are available below. Reaction stickers are still to be added."
+    }
+  ],
+  "advice": [
+    {
+      "text": "Technically, they only banned me from one library. There are infinite libraries.",
+      "label": "Felix’s supplied Ygarr quote."
+    },
+    {
+      "text": "Check for traps before dramatically announcing that there are no traps.",
+      "label": "Playful page dialogue written for this feature; not established character lore."
+    },
+    {
+      "text": "A ten-foot pole is excellent equipment. A friend with a ten-foot pole is excellent planning.",
+      "label": "Playful page dialogue written for this feature; not established character lore."
+    },
+    {
+      "text": "Save one healing potion for later. Then remember that this might be later.",
+      "label": "Playful page dialogue written for this feature; not established character lore."
+    },
+    {
+      "text": "Before you press the mysterious button, make sure everyone has finished their snacks.",
+      "label": "Playful page dialogue written for this feature; not established character lore."
+    },
+    {
+      "text": "Write down which portal you came through. “The glowy one” is rarely specific enough.",
+      "label": "Playful page dialogue written for this feature; not established character lore."
+    }
+  ]
+}

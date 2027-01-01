@@ -1,0 +1,229 @@
+{
+  "updated": "2027-01-02",
+  "copy": "Felix supplied the Guild plan, introduction, character summaries, six prompts and library quote. New advice is explicitly labelled as playful page dialogue. Missing history, biographies and community sources are not inferred.",
+  "assets": [
+    {
+      "path": "assets/wayfarers-guild/guildhall.webp",
+      "origin": "Approved Drive artwork collection",
+      "sourceFileId": "1URIY5qE2_N3gpu3ykKUThQN-WER6Cvzm",
+      "sourceMd5": "842303f5f46cd96f0881571d390c5035",
+      "sha256": "3aff029e508b56e714a39287fb8eda784e6ce4818487c7a8c3feffc4f3bcc767",
+      "dimensions": [
+        816,
+        459
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/compass.png",
+      "origin": "Approved Drive artwork collection",
+      "sourceFileId": "1tmwNPsFRwifJlAfkvP59heZ2p-dEtRcB",
+      "sourceMd5": "00aa54000187d5fa8d5782760f28f156",
+      "sha256": "bf90e6264fbfa1160b3b0decc863e9a300a5289120341d7aa23a7953950b4b7a",
+      "dimensions": [
+        640,
+        640
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/invitation.png",
+      "origin": "Approved Drive artwork collection",
+      "sourceFileId": "1MLOqwBCcXYVZYj0C97YbZnXqs6GN3Rxq",
+      "sourceMd5": "5dc5a47d647034c3df80ad35335064b5",
+      "sha256": "37079f47fdf57fc6e42c831b75692beebcd1eb2c4943cdd8503ee1faa627bc72",
+      "dimensions": [
+        640,
+        640
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/portal-chamber.webp",
+      "origin": "Approved Drive artwork collection",
+      "sourceFileId": "1N5RTCmP5lqvbBXrB2QSh27ItSxQuCijC",
+      "sourceMd5": "7f7801ad97009311b0b4333a9ffdee74",
+      "sha256": "e3fe38a66284c80cfde769f56cb21b58f4cac831c1cb866c77833fbd84ef9367",
+      "dimensions": [
+        816,
+        459
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/pennant.webp",
+      "origin": "Approved Drive artwork collection",
+      "sourceFileId": "1hkQNSjrvDptJ2goEl_w1dz-L5xkjSxFq",
+      "sourceMd5": "88af987629d766bce9b5ce64c86b635b",
+      "sha256": "3614fffdd4c4a2a4c27f202a676b52a5d656d862af9a57aff2eb6fe10dcf8fb0",
+      "dimensions": [
+        640,
+        640
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/banner.webp",
+      "origin": "Approved Drive artwork collection",
+      "sourceFileId": "1yvDTQRDyylt0r19z07Hm8x3pqV4F_SER",
+      "sourceMd5": "74deedc033ccc08f30fe8d21da82abf9",
+      "sha256": "cab4afe4893889530598599834daf104e3f079e3934fad02ebfba15c60ee051a",
+      "dimensions": [
+        1620,
+        540
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/compass.webp",
+      "origin": "Approved Drive artwork collection",
+      "sourceFileId": "1-MIWAPogs5-KYpAta9eTOFi1UNfnlYKg",
+      "sourceMd5": "77810bfcd58f91a35308080eb5832668",
+      "sha256": "f086c8761dd9cb2d7c1eec21145f79de45caee281442578a1e43f19805936da1",
+      "dimensions": [
+        640,
+        640
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/invitation.webp",
+      "origin": "Approved Drive artwork collection",
+      "sourceFileId": "115ToSDzREfrTUZFEZzSogj-goZ-zRiiK",
+      "sourceMd5": "8634423a21a9ca5013d0c9fe18b217a6",
+      "sha256": "7ba072fed3de487c8a79996e2a576cd5e9c248e421b4bc2b7104a44b74a3f3f4",
+      "dimensions": [
+        640,
+        640
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/banner.png",
+      "origin": "Approved Drive artwork collection",
+      "sourceFileId": "1sq6NLITVMx7FrOCQiwHUfZPuzFlN6U4G",
+      "sourceMd5": "f33b1b6ad9f42bb91248ae97a1178ef5",
+      "sha256": "1ee5334459fbfb186d98af52a086252055644cec8bfbb9dc35d2f5b6e4edba49",
+      "dimensions": [
+        1620,
+        540
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/great-hall.webp",
+      "origin": "Approved Drive artwork collection",
+      "sourceFileId": "1E9DxiCzFLiZY0c17OwGZ_FBQxkDXfXMP",
+      "sourceMd5": "1507f05e99ea6e713d10fe35571c0742",
+      "sha256": "1c21d4caae66470023ce72e4e5bf1f4ae2ca8ed0624e74726f2719e0b892b354",
+      "dimensions": [
+        816,
+        459
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/candlekeep.webp",
+      "origin": "Approved Drive artwork collection",
+      "sourceFileId": "1KSyZO04WbpY8SAal5Bc9P9JRyBqnKdMV",
+      "sourceMd5": "621cc1bec335414a084daf8f8c79ed49",
+      "sha256": "cd4f01928ae3a184ad95fff2319c223ffa25cf18f30d74080a7955160ed7e02a",
+      "dimensions": [
+        1664,
+        936
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/tiandra-bane.webp",
+      "origin": "Approved Drive artwork collection",
+      "sourceFileId": "1qOT34ao15FnhfdCiSCxOCvnlRkQNVxV7",
+      "sourceMd5": "faf6e0f95c1226c4999639dd828b5290",
+      "sha256": "b3523745e78dc36650e7ef412ce8075397e0d49e2258a53b931cf5c317ba5292",
+      "dimensions": [
+        878,
+        878
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/ygarr-bane.webp",
+      "origin": "Approved Drive artwork collection",
+      "sourceFileId": "1wUGnkNg8nXgpCXnE-2_X8eo5el2WGqrQ",
+      "sourceMd5": "8bd73f8e21272c92e4cc8cc244da57a3",
+      "sha256": "d5ee52d2394acfc89d78e0d21a1be928ed444fa27e0d0f3183b89b1452e5fe31",
+      "dimensions": [
+        878,
+        878
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/library.webp",
+      "origin": "Approved Drive artwork collection",
+      "sourceFileId": "1DHdlfHcVdzrylraHq-5-ZeY5JG2kGynZ",
+      "sourceMd5": "ec002a207a12ee41d6c48c89be0dba74",
+      "sha256": "fbb6dd4ade243da51a03e26a59ad0ad09fa52a78b19431b623c9c02fb2a10777",
+      "dimensions": [
+        816,
+        459
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/portal.webp",
+      "origin": "Approved Drive artwork collection",
+      "sourceFileId": "10C6wm4gMInAN-5IrTUye-Lh86trn4ODc",
+      "sourceMd5": "811e420c1d9839e6d3616b5cc06fac14",
+      "sha256": "8aa90ca4727369360f1c2c0d54d6f95851a992e171f42061a44a75d807d8c8bf",
+      "dimensions": [
+        640,
+        640
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/portal.png",
+      "origin": "Approved Drive artwork collection",
+      "sourceFileId": "1-KAYW7liy6vyQYgxeKA1vtANJKlBwGVp",
+      "sourceMd5": "c8c1aa4e78184f9444ee31e7dc9daffd",
+      "sha256": "93e0b9b708bb0be3c6f8652414552e2ed54e31e68af3d74294ead7c18a091c73",
+      "dimensions": [
+        640,
+        640
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/pennant.png",
+      "origin": "Approved Drive artwork collection",
+      "sourceFileId": "1Fw7amyY8pXuXlb1e7TnB5wlzXSsRWuHH",
+      "sourceMd5": "408cbee135c83417d575d6e4d5efd33b",
+      "sha256": "97b8085f811221931214b9b6d38aa66291ecce3c8cd1f5d7172cb20f43977f7b",
+      "dimensions": [
+        640,
+        640
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/armoury.webp",
+      "origin": "New OpenAI imagegen illustration, approved 2027-01-02",
+      "references": [
+        "great-hall.webp"
+      ],
+      "sha256": "8db4190bc911cfa33cb1459562affe74ea644409f9134618a5da23282effaf8b",
+      "dimensions": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/courier-office.webp",
+      "origin": "New OpenAI imagegen illustration, approved 2027-01-02",
+      "references": [
+        "great-hall.webp"
+      ],
+      "sha256": "91483708b93fd4671568567f4a1c9d12fd62722ffe94078b41a24d040ded2fcf",
+      "dimensions": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/chibi-ygarr.webp",
+      "origin": "New OpenAI imagegen illustration, approved 2027-01-02",
+      "references": [
+        "ygarr-bane.webp"
+      ],
+      "sha256": "05b4996297e530ef7382e32360b6fbbec9ee780c414597cd6b0b926b0779748c",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    }
+  ]
+}
