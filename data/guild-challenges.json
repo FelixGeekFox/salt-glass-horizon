@@ -16,6 +16,11 @@
   "board": {
     "postId": "1yysiva",
     "title": "A Portal Home",
-    "poster": null
+    "poster": {
+      "src": "assets/wayfarers-guild/a-portal-home.png",
+      "alt": "Ygarr and Tiandra welcome travellers beside a glowing portal. Where does the portal to your character?s world open?",
+      "width": 1448,
+      "height": 1086
+    }
   }
 }
