@@ -160,18 +160,53 @@
       "width": 1122,
       "height": 1402,
       "sourceId": "1dHr37uvIz6uyHb50EImMMErJAIhMQ1kL"
+    },
+    "ygarr-reference-sheet": {
+      "src": "assets/wayfarers-guild/ygarr-reference-sheet.png",
+      "alt": "Ygarr Bane character reference sheet, with labelled character views, expressions and design details.",
+      "width": 1222,
+      "height": 1287,
+      "sourceId": "1G4nLYyE3KLzPyC0lt8PTns_1LV1PKaL6"
+    },
+    "tiandra-reference-sheet": {
+      "src": "assets/wayfarers-guild/tiandra-reference-sheet.png",
+      "alt": "Tiandra Bane character reference sheet, with labelled character views, expressions and design details.",
+      "width": 1122,
+      "height": 1402,
+      "sourceId": "1mDcNJCAfZS-3sfOmrOZtFcpJc_z8RT5b"
+    },
+    "ygarr-sticker-sheet": {
+      "src": "assets/wayfarers-guild/ygarr-sticker-sheet.png",
+      "alt": "Composite sheet of chibi Ygarr poses and reactions. One complete sheet.",
+      "width": 1417,
+      "height": 1110,
+      "sourceId": "1Naw5o884cZ5vYYoOMiw0KHoSmcBxHcL5"
+    },
+    "ygarr-stone-steps": {
+      "src": "assets/wayfarers-guild/ygarr-stone-steps.png",
+      "alt": "Ygarr seated on stone steps beside a mug.",
+      "width": 1024,
+      "height": 1536,
+      "sourceId": "1HiIPeMNXEeM1_tKC7NMB_4XM2kYvKLJP"
+    },
+    "ygarr-waving": {
+      "src": "assets/wayfarers-guild/ygarr-waving.png",
+      "alt": "Ygarr waves beneath Guild banners.",
+      "width": 1024,
+      "height": 1536,
+      "sourceId": "1g--mlGC53emWG7Ud69R8lB3rsNsvxv0h"
     }
   },
   "navigation": [
     {
-      "id": "explore",
-      "title": "Explore the Guild",
-      "art": "nav-explore"
-    },
-    {
       "id": "wayfarers",
       "title": "Meet the Wayfarers",
       "art": "nav-wayfarers"
+    },
+    {
+      "id": "explore",
+      "title": "Explore the Guild",
+      "art": "nav-explore"
     },
     {
       "id": "quests",
@@ -246,9 +281,21 @@
         }
       ],
       "gallery": [
-        "ygarr-with-kitten"
+        "ygarr-with-kitten",
+        "ygarr-reference-sheet"
       ],
-      "note": "Further background, relationships and reference sheets are still to be added."
+      "note": "Further background and relationships are still to be added.",
+      "links": [
+        {
+          "label": "Open Ygarr Bane reference sheet at full resolution",
+          "href": "assets/wayfarers-guild/ygarr-reference-sheet.png"
+        },
+        {
+          "label": "Download Ygarr Bane reference sheet (PNG)",
+          "href": "assets/wayfarers-guild/ygarr-reference-sheet.png",
+          "download": true
+        }
+      ]
     },
     {
       "id": "tiandra",
@@ -264,9 +311,21 @@
         }
       ],
       "gallery": [
-        "tiandra-blossoms"
+        "tiandra-blossoms",
+        "tiandra-reference-sheet"
       ],
-      "note": "Further background, relationships and reference sheets are still to be added."
+      "note": "Further background and relationships are still to be added.",
+      "links": [
+        {
+          "label": "Open Tiandra Bane reference sheet at full resolution",
+          "href": "assets/wayfarers-guild/tiandra-reference-sheet.png"
+        },
+        {
+          "label": "Download Tiandra Bane reference sheet (PNG)",
+          "href": "assets/wayfarers-guild/tiandra-reference-sheet.png",
+          "download": true
+        }
+      ]
     }
   ],
   "destinations": [
@@ -312,7 +371,9 @@
         "tiandra",
         "candlekeep",
         "armoury",
-        "courier-office"
+        "courier-office",
+        "ygarr-stone-steps",
+        "ygarr-waving"
       ],
       "summary": "Explore the Guild artwork. The Candlekeep illustration depicts a crossover adventure."
     },
@@ -343,7 +404,8 @@
         "compass",
         "pennant",
         "invitation",
-        "portal"
+        "portal",
+        "ygarr-sticker-sheet"
       ],
       "links": [
         {
@@ -370,10 +432,15 @@
           "label": "Download banner (PNG)",
           "href": "assets/wayfarers-guild/banner.png",
           "download": true
+        },
+        {
+          "label": "Download Ygarr reaction sticker sheet (PNG)",
+          "href": "assets/wayfarers-guild/ygarr-sticker-sheet.png",
+          "download": true
         }
       ],
       "art": "pennant",
-      "note": "Guild artwork downloads are available below. Reaction stickers are still to be added."
+      "note": "Download the complete Ygarr reaction sticker sheet as one PNG, alongside the Guild decorative artwork."
     }
   ],
   "advice": [

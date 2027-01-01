@@ -175,7 +175,7 @@
     revealHash();
     window.addEventListener('hashchange', revealHash);
   }
-  fetch('wayfarers-guild-data.json?v=3')
+  fetch('wayfarers-guild-data.json?v=5')
     .then(response => { if (!response.ok) throw new Error('Guild data unavailable'); return response.json(); })
     .then(value => { data = value; render(); })
     .catch(() => {

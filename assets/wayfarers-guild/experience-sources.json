@@ -246,6 +246,61 @@
         1122,
         1402
       ]
+    },
+    {
+      "path": "assets/wayfarers-guild/ygarr-reference-sheet.png",
+      "origin": "Approved Guild character reference sheet supplied by Felix",
+      "sourceFileId": "1G4nLYyE3KLzPyC0lt8PTns_1LV1PKaL6",
+      "sourceMd5": "08c0231f2453aa47349e9bafd6fd986a",
+      "sha256": "1bc0a07ca8415b202b27c4bc6b7b7b2b9819067acdddd3bacc91a0aea77b6a58",
+      "dimensions": [
+        1222,
+        1287
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/tiandra-reference-sheet.png",
+      "origin": "Approved Guild character reference sheet supplied by Felix",
+      "sourceFileId": "1mDcNJCAfZS-3sfOmrOZtFcpJc_z8RT5b",
+      "sourceMd5": "2fa35fba470daf2a35cb3ed482700186",
+      "sha256": "e3ff904c828041b691c9259bdd3c17557ba092ff0aa1197011af111ace3f7a58",
+      "dimensions": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/ygarr-sticker-sheet.png",
+      "origin": "Approved Guild artwork identified by Felix",
+      "sourceFileId": "1Naw5o884cZ5vYYoOMiw0KHoSmcBxHcL5",
+      "sourceMd5": "023ea21bccc7d547514cb1412e52d351",
+      "sha256": "e4d59d7b4644fa3f881b87aee21993928db5616ac47eaf1ec1cd170161d99d4c",
+      "dimensions": [
+        1417,
+        1110
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/ygarr-stone-steps.png",
+      "origin": "Approved Guild artwork identified by Felix",
+      "sourceFileId": "1HiIPeMNXEeM1_tKC7NMB_4XM2kYvKLJP",
+      "sourceMd5": "79d8ba5490061743af3ded911d53a348",
+      "sha256": "5033703b20442ff08013f662946a7131f59906ff0aa253d835e8edf1abac1f76",
+      "dimensions": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "path": "assets/wayfarers-guild/ygarr-waving.png",
+      "origin": "Approved Guild artwork identified by Felix",
+      "sourceFileId": "1g--mlGC53emWG7Ud69R8lB3rsNsvxv0h",
+      "sourceMd5": "126ffb21e73eeaa292cdce7b15da4b6e",
+      "sha256": "191177fde6d377ba33c6d104d6957f439077db13cf1486576b76f073f0fa8efc",
+      "dimensions": [
+        1024,
+        1536
+      ]
     }
   ]
 }
