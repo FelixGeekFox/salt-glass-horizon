@@ -284,11 +284,6 @@
         {
           "label": "Open Ygarr Bane reference sheet at full resolution",
           "href": "assets/wayfarers-guild/ygarr-reference-sheet.png"
-        },
-        {
-          "label": "Download Ygarr Bane reference sheet (PNG)",
-          "href": "assets/wayfarers-guild/ygarr-reference-sheet.png",
-          "download": true
         }
       ]
     },
@@ -314,11 +309,6 @@
         {
           "label": "Open Tiandra Bane reference sheet at full resolution",
           "href": "assets/wayfarers-guild/tiandra-reference-sheet.png"
-        },
-        {
-          "label": "Download Tiandra Bane reference sheet (PNG)",
-          "href": "assets/wayfarers-guild/tiandra-reference-sheet.png",
-          "download": true
         }
       ]
     }

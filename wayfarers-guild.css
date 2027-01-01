@@ -89,3 +89,5 @@
 .guild-scene>.guild-button{margin-top:16px}
 .guild-welcome .guild-participation{padding:0 0 40px;border:0}
 @media(max-width:580px){.guild-scene-window{grid-template-columns:1fr;padding:26px 24px 30px;background-size:auto 100%;border:1px solid #c9a76c;border-radius:12px}.guild-scene-sprite{max-width:180px;grid-row:2}.guild-page .guild-scene-quote{min-height:8.5em;padding:10px 0;font-size:1.35rem}.guild-scene{margin-top:32px}}
+
+.guild-assets-link{display:block;max-width:560px;margin:36px auto 0;border-radius:16px}.guild-assets-link img{display:block;width:100%;height:auto}.guild-assets-link:hover{filter:brightness(1.12)}
